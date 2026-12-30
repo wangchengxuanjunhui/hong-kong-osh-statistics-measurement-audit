@@ -1,0 +1,4968 @@
+{
+  "summary": {
+    "generated_at": "2026-12-31",
+    "groups": {
+      "structure": {
+        "total": 32,
+        "pass": 32,
+        "fail": 0
+      },
+      "table1": {
+        "total": 64,
+        "pass": 64,
+        "fail": 0
+      },
+      "table2": {
+        "total": 34,
+        "pass": 34,
+        "fail": 0
+      },
+      "table3": {
+        "total": 147,
+        "pass": 147,
+        "fail": 0
+      },
+      "table4": {
+        "total": 107,
+        "pass": 107,
+        "fail": 0
+      },
+      "narrative": {
+        "total": 197,
+        "pass": 197,
+        "fail": 0
+      },
+      "figures": {
+        "total": 138,
+        "pass": 138,
+        "fail": 0
+      },
+      "supplementary": {
+        "total": 4,
+        "pass": 4,
+        "fail": 0
+      },
+      "p0_v02": {
+        "total": 13,
+        "pass": 13,
+        "fail": 0
+      },
+      "a1_a9_v02": {
+        "total": 24,
+        "pass": 24,
+        "fail": 0
+      },
+      "b1_b14_v02": {
+        "total": 30,
+        "pass": 30,
+        "fail": 0
+      },
+      "c_p1_p2_v03": {
+        "total": 26,
+        "pass": 26,
+        "fail": 0
+      }
+    },
+    "total": 816,
+    "pass": 816,
+    "fail": 0
+  },
+  "checks": [
+    {
+      "group": "structure",
+      "name": "title line is sentence case measurement audit",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "structure",
+      "name": "abstract present",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "structure",
+      "name": "abstract <= 200 words",
+      "pass": true,
+      "detail": "193"
+    },
+    {
+      "group": "structure",
+      "name": "abstract >= 180 words",
+      "pass": true,
+      "detail": "193"
+    },
+    {
+      "group": "structure",
+      "name": "keyword count 3-6",
+      "pass": true,
+      "detail": "6"
+    },
+    {
+      "group": "structure",
+      "name": "keywords alphabetical case-insensitive",
+      "pass": true,
+      "detail": "['Compensation claims data quality', 'Data revisions', 'Denominator verification', 'Pneumoconiosis', 'Surveillance completeness', 'Underreporting']"
+    },
+    {
+      "group": "structure",
+      "name": "keywords do not repeat title words",
+      "pass": true,
+      "detail": "[]"
+    },
+    {
+      "group": "structure",
+      "name": "body words <= 5000",
+      "pass": true,
+      "detail": "4843"
+    },
+    {
+      "group": "structure",
+      "name": "body words >= 4500",
+      "pass": true,
+      "detail": "4843"
+    },
+    {
+      "group": "structure",
+      "name": "body word count matches meta",
+      "pass": true,
+      "detail": "(4843, 4843)"
+    },
+    {
+      "group": "structure",
+      "name": "no unresolved citation tokens",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "structure",
+      "name": "no first person pronouns in body",
+      "pass": true,
+      "detail": "[]"
+    },
+    {
+      "group": "structure",
+      "name": "no Chinese characters in manuscript",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "structure",
+      "name": "no TODO/TBD placeholders",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "structure",
+      "name": "main manuscript anonymous (no author name)",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "structure",
+      "name": "title page has author name",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "structure",
+      "name": "title page has only corresponding school email",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "structure",
+      "name": "title page has ORCID",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "structure",
+      "name": "title page word count matches",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "structure",
+      "name": "title page abstract count matches",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "structure",
+      "name": "title page titled Not to Review",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "structure",
+      "name": "34 references",
+      "pass": true,
+      "detail": "34"
+    },
+    {
+      "group": "structure",
+      "name": "reference numbering 1..34",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "structure",
+      "name": "all 34 references cited in text",
+      "pass": true,
+      "detail": "[]"
+    },
+    {
+      "group": "structure",
+      "name": "no citation out of range",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "structure",
+      "name": "JOEH self-citations >= 3",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "structure",
+      "name": "JOEH self-citations in numbered list",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "structure",
+      "name": "references include DOI or URL",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "structure",
+      "name": "no old erroneous 40.39 in manuscript",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "structure",
+      "name": "no old 1,397 error",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "structure",
+      "name": "no 1,14 typo",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "structure",
+      "name": "manuscript sha matches meta",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "table1",
+      "name": "10 data rows",
+      "pass": true,
+      "detail": "10"
+    },
+    {
+      "group": "table1",
+      "name": "columns 6",
+      "pass": true,
+      "detail": "['Year', 'Industrial accident deaths', 'Work fatalities', 'Occupational injury deaths', 'Work minus industrial difference', 'Occupational injuries']"
+    },
+    {
+      "group": "table1",
+      "name": "2016 year",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "table1",
+      "name": "2016 industrial deaths",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "table1",
+      "name": "2016 work fatalities",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "table1",
+      "name": "2016 occupational injury deaths",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "table1",
+      "name": "2016 difference",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "table1",
+      "name": "2016 occupational injuries",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "table1",
+      "name": "2017 year",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "table1",
+      "name": "2017 industrial deaths",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "table1",
+      "name": "2017 work fatalities",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "table1",
+      "name": "2017 occupational injury deaths",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "table1",
+      "name": "2017 difference",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "table1",
+      "name": "2017 occupational injuries",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "table1",
+      "name": "2018 year",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "table1",
+      "name": "2018 industrial deaths",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "table1",
+      "name": "2018 work fatalities",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "table1",
+      "name": "2018 occupational injury deaths",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "table1",
+      "name": "2018 difference",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "table1",
+      "name": "2018 occupational injuries",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "table1",
+      "name": "2019 year",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "table1",
+      "name": "2019 industrial deaths",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "table1",
+      "name": "2019 work fatalities",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "table1",
+      "name": "2019 occupational injury deaths",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "table1",
+      "name": "2019 difference",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "table1",
+      "name": "2019 occupational injuries",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "table1",
+      "name": "2020 year",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "table1",
+      "name": "2020 industrial deaths",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "table1",
+      "name": "2020 work fatalities",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "table1",
+      "name": "2020 occupational injury deaths",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "table1",
+      "name": "2020 difference",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "table1",
+      "name": "2020 occupational injuries",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "table1",
+      "name": "2021 year",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "table1",
+      "name": "2021 industrial deaths",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "table1",
+      "name": "2021 work fatalities",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "table1",
+      "name": "2021 occupational injury deaths",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "table1",
+      "name": "2021 difference",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "table1",
+      "name": "2021 occupational injuries",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "table1",
+      "name": "2022 year",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "table1",
+      "name": "2022 industrial deaths",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "table1",
+      "name": "2022 work fatalities",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "table1",
+      "name": "2022 occupational injury deaths",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "table1",
+      "name": "2022 difference",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "table1",
+      "name": "2022 occupational injuries",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "table1",
+      "name": "2023 year",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "table1",
+      "name": "2023 industrial deaths",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "table1",
+      "name": "2023 work fatalities",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "table1",
+      "name": "2023 occupational injury deaths",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "table1",
+      "name": "2023 difference",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "table1",
+      "name": "2023 occupational injuries",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "table1",
+      "name": "2024 year",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "table1",
+      "name": "2024 industrial deaths",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "table1",
+      "name": "2024 work fatalities",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "table1",
+      "name": "2024 occupational injury deaths",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "table1",
+      "name": "2024 difference",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "table1",
+      "name": "2024 occupational injuries",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "table1",
+      "name": "2025 year",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "table1",
+      "name": "2025 industrial deaths",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "table1",
+      "name": "2025 work fatalities",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "table1",
+      "name": "2025 occupational injury deaths",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "table1",
+      "name": "2025 difference",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "table1",
+      "name": "2025 occupational injuries",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "table1",
+      "name": "2025 three deaths 22/33/273",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "table1",
+      "name": "gap sequence 16..11",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "table2",
+      "name": "2A 10 rows",
+      "pass": true,
+      "detail": "10"
+    },
+    {
+      "group": "table2",
+      "name": "2A columns 6",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "table2",
+      "name": "2A 2016 row",
+      "pass": true,
+      "detail": "['2016', '10883', '18', '635930', '17.1', '0.028']"
+    },
+    {
+      "group": "table2",
+      "name": "2A 2017 row",
+      "pass": true,
+      "detail": "['2017', '11077', '29', '645498', '17.2', '0.045']"
+    },
+    {
+      "group": "table2",
+      "name": "2A 2018 row",
+      "pass": true,
+      "detail": "['2018', '10602', '16', '643592', '16.5', '0.025']"
+    },
+    {
+      "group": "table2",
+      "name": "2A 2019 row",
+      "pass": true,
+      "detail": "['2019', '9254', '22', '626457', '14.8', '0.035']"
+    },
+    {
+      "group": "table2",
+      "name": "2A 2020 row",
+      "pass": true,
+      "detail": "['2020', '7202', '21', '581307', '12.4', '0.036']"
+    },
+    {
+      "group": "table2",
+      "name": "2A 2021 row",
+      "pass": true,
+      "detail": "['2021', '8865', '25', '584255', '15.2', '0.043']"
+    },
+    {
+      "group": "table2",
+      "name": "2A 2022 row",
+      "pass": true,
+      "detail": "['2022', '7762', '25', '576843', '13.5', '0.043']"
+    },
+    {
+      "group": "table2",
+      "name": "2A 2023 row",
+      "pass": true,
+      "detail": "['2023', '8134', '24', '590955', '13.8', '0.041']"
+    },
+    {
+      "group": "table2",
+      "name": "2A 2024 row",
+      "pass": true,
+      "detail": "['2024', '7371', '22', '598137', '12.3', '0.037']"
+    },
+    {
+      "group": "table2",
+      "name": "2A 2025 row",
+      "pass": true,
+      "detail": "['2025', '6486', '22', '581925', '11.1', '0.038']"
+    },
+    {
+      "group": "table2",
+      "name": "2B 5 rows",
+      "pass": true,
+      "detail": "5"
+    },
+    {
+      "group": "table2",
+      "name": "2B columns 5",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "table2",
+      "name": "2B Manufacturing accidents 2025",
+      "pass": true,
+      "detail": "686 (10.58%)"
+    },
+    {
+      "group": "table2",
+      "name": "2B Manufacturing deaths 2025",
+      "pass": true,
+      "detail": "0 (0.00%)"
+    },
+    {
+      "group": "table2",
+      "name": "2B Manufacturing accidents 2024",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "table2",
+      "name": "2B Manufacturing deaths 2024",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "table2",
+      "name": "2B Construction accidents 2025",
+      "pass": true,
+      "detail": "2,425 (37.39%)"
+    },
+    {
+      "group": "table2",
+      "name": "2B Construction deaths 2025",
+      "pass": true,
+      "detail": "21 (95.45%)"
+    },
+    {
+      "group": "table2",
+      "name": "2B Construction accidents 2024",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "table2",
+      "name": "2B Construction deaths 2024",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "table2",
+      "name": "2B Food and Beverage Services accidents 2025",
+      "pass": true,
+      "detail": "2,823 (43.52%)"
+    },
+    {
+      "group": "table2",
+      "name": "2B Food and Beverage Services deaths 2025",
+      "pass": true,
+      "detail": "0 (0.00%)"
+    },
+    {
+      "group": "table2",
+      "name": "2B Food and Beverage Services accidents 2024",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "table2",
+      "name": "2B Food and Beverage Services deaths 2024",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "table2",
+      "name": "2B Other Industries accidents 2025",
+      "pass": true,
+      "detail": "552 (8.51%)"
+    },
+    {
+      "group": "table2",
+      "name": "2B Other Industries deaths 2025",
+      "pass": true,
+      "detail": "1 (4.55%)"
+    },
+    {
+      "group": "table2",
+      "name": "2B Other Industries accidents 2024",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "table2",
+      "name": "2B Other Industries deaths 2024",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "table2",
+      "name": "2B Total accidents 2025",
+      "pass": true,
+      "detail": "6,486 (100.00%)"
+    },
+    {
+      "group": "table2",
+      "name": "2B Total deaths 2025",
+      "pass": true,
+      "detail": "22 (100.00%)"
+    },
+    {
+      "group": "table2",
+      "name": "2B Total accidents 2024",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "table2",
+      "name": "2B Total deaths 2024",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "table3",
+      "name": "10 rows",
+      "pass": true,
+      "detail": "10"
+    },
+    {
+      "group": "table3",
+      "name": "10 columns",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "table3",
+      "name": "2016 year",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "table3",
+      "name": "2016 total injuries",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "table3",
+      "name": "2016 deaths",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "table3",
+      "name": "2016 nonfatal",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "table3",
+      "name": "2016 annual average",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "table3",
+      "name": "2016 published rate",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "table3",
+      "name": "2016 total recomputation",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "table3",
+      "name": "2016 nonfatal recomputation",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "table3",
+      "name": "2016 total match flag",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "table3",
+      "name": "2016 nonfatal match flag",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "table3",
+      "name": "2016 total recompute arithmetic",
+      "pass": true,
+      "detail": "(Decimal('11.99938473295682613455796300'), 12.0)"
+    },
+    {
+      "group": "table3",
+      "name": "2016 nonfatal recompute arithmetic",
+      "pass": true,
+      "detail": "(Decimal('11.93128265565895553219508930'), 11.9)"
+    },
+    {
+      "group": "table3",
+      "name": "2016 flag arithmetic",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "table3",
+      "name": "2016 flag arithmetic nonfatal",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "table3",
+      "name": "2017 year",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "table3",
+      "name": "2017 total injuries",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "table3",
+      "name": "2017 deaths",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "table3",
+      "name": "2017 nonfatal",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "table3",
+      "name": "2017 annual average",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "table3",
+      "name": "2017 published rate",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "table3",
+      "name": "2017 total recomputation",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "table3",
+      "name": "2017 nonfatal recomputation",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "table3",
+      "name": "2017 total match flag",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "table3",
+      "name": "2017 nonfatal match flag",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "table3",
+      "name": "2017 total recompute arithmetic",
+      "pass": true,
+      "detail": "(Decimal('11.83308839505664438075671024'), 11.8)"
+    },
+    {
+      "group": "table3",
+      "name": "2017 nonfatal recompute arithmetic",
+      "pass": true,
+      "detail": "(Decimal('11.75770148293860508142658274'), 11.8)"
+    },
+    {
+      "group": "table3",
+      "name": "2017 flag arithmetic",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "table3",
+      "name": "2017 flag arithmetic nonfatal",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "table3",
+      "name": "2018 year",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "table3",
+      "name": "2018 total injuries",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "table3",
+      "name": "2018 deaths",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "table3",
+      "name": "2018 nonfatal",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "table3",
+      "name": "2018 annual average",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "table3",
+      "name": "2018 published rate",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "table3",
+      "name": "2018 total recomputation",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "table3",
+      "name": "2018 nonfatal recomputation",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "table3",
+      "name": "2018 total match flag",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "table3",
+      "name": "2018 nonfatal match flag",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "table3",
+      "name": "2018 total recompute arithmetic",
+      "pass": true,
+      "detail": "(Decimal('11.81168888857505491775187078'), 11.8)"
+    },
+    {
+      "group": "table3",
+      "name": "2018 nonfatal recompute arithmetic",
+      "pass": true,
+      "detail": "(Decimal('11.74009095236914450811807288'), 11.7)"
+    },
+    {
+      "group": "table3",
+      "name": "2018 flag arithmetic",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "table3",
+      "name": "2018 flag arithmetic nonfatal",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "table3",
+      "name": "2019 year",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "table3",
+      "name": "2019 total injuries",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "table3",
+      "name": "2019 deaths",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "table3",
+      "name": "2019 nonfatal",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "table3",
+      "name": "2019 annual average",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "table3",
+      "name": "2019 published rate",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "table3",
+      "name": "2019 total recomputation",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "table3",
+      "name": "2019 nonfatal recomputation",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "table3",
+      "name": "2019 total match flag",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "table3",
+      "name": "2019 nonfatal match flag",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "table3",
+      "name": "2019 total recompute arithmetic",
+      "pass": true,
+      "detail": "(Decimal('10.87180574353277296944710706'), 10.9)"
+    },
+    {
+      "group": "table3",
+      "name": "2019 nonfatal recompute arithmetic",
+      "pass": true,
+      "detail": "(Decimal('10.78945360097559176753081570'), 10.8)"
+    },
+    {
+      "group": "table3",
+      "name": "2019 flag arithmetic",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "table3",
+      "name": "2019 flag arithmetic nonfatal",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "table3",
+      "name": "2020 year",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "table3",
+      "name": "2020 total injuries",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "table3",
+      "name": "2020 deaths",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "table3",
+      "name": "2020 nonfatal",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "table3",
+      "name": "2020 annual average",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "table3",
+      "name": "2020 published rate",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "table3",
+      "name": "2020 total recomputation",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "table3",
+      "name": "2020 nonfatal recomputation",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "table3",
+      "name": "2020 total match flag",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "table3",
+      "name": "2020 nonfatal match flag",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "table3",
+      "name": "2020 total recompute arithmetic",
+      "pass": true,
+      "detail": "(Decimal('9.363990301865022638042871832'), 9.4)"
+    },
+    {
+      "group": "table3",
+      "name": "2020 nonfatal recompute arithmetic",
+      "pass": true,
+      "detail": "(Decimal('9.283215659234565333611787230'), 9.3)"
+    },
+    {
+      "group": "table3",
+      "name": "2020 flag arithmetic",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "table3",
+      "name": "2020 flag arithmetic nonfatal",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "table3",
+      "name": "2021 year",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "table3",
+      "name": "2021 total injuries",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "table3",
+      "name": "2021 deaths",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "table3",
+      "name": "2021 nonfatal",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "table3",
+      "name": "2021 annual average",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "table3",
+      "name": "2021 published rate",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "table3",
+      "name": "2021 total recomputation",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "table3",
+      "name": "2021 nonfatal recomputation",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "table3",
+      "name": "2021 total match flag",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "table3",
+      "name": "2021 nonfatal match flag",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "table3",
+      "name": "2021 total recompute arithmetic",
+      "pass": true,
+      "detail": "(Decimal('10.55037324180297798214236368'), 10.6)"
+    },
+    {
+      "group": "table3",
+      "name": "2021 nonfatal recompute arithmetic",
+      "pass": true,
+      "detail": "(Decimal('10.45924252180185530711269206'), 10.5)"
+    },
+    {
+      "group": "table3",
+      "name": "2021 flag arithmetic",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "table3",
+      "name": "2021 flag arithmetic nonfatal",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "table3",
+      "name": "2022 year",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "table3",
+      "name": "2022 total injuries",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "table3",
+      "name": "2022 deaths",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "table3",
+      "name": "2022 nonfatal",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "table3",
+      "name": "2022 annual average",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "table3",
+      "name": "2022 published rate",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "table3",
+      "name": "2022 total recomputation",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "table3",
+      "name": "2022 nonfatal recomputation",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "table3",
+      "name": "2022 total match flag",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "table3",
+      "name": "2022 nonfatal match flag",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "table3",
+      "name": "2022 total recompute arithmetic",
+      "pass": true,
+      "detail": "(Decimal('11.19622462159078613571358277'), 11.2)"
+    },
+    {
+      "group": "table3",
+      "name": "2022 nonfatal recompute arithmetic",
+      "pass": true,
+      "detail": "(Decimal('11.10323156128531092456951817'), 11.1)"
+    },
+    {
+      "group": "table3",
+      "name": "2022 flag arithmetic",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "table3",
+      "name": "2022 flag arithmetic nonfatal",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "table3",
+      "name": "2023 year",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "table3",
+      "name": "2023 total injuries",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "table3",
+      "name": "2023 deaths",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "table3",
+      "name": "2023 nonfatal",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "table3",
+      "name": "2023 annual average",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "table3",
+      "name": "2023 published rate",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "table3",
+      "name": "2023 total recomputation",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "table3",
+      "name": "2023 nonfatal recomputation",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "table3",
+      "name": "2023 total match flag",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "table3",
+      "name": "2023 nonfatal match flag",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "table3",
+      "name": "2023 total recompute arithmetic",
+      "pass": true,
+      "detail": "(Decimal('10.14349694095535032789191335'), 10.1)"
+    },
+    {
+      "group": "table3",
+      "name": "2023 nonfatal recompute arithmetic",
+      "pass": true,
+      "detail": "(Decimal('10.04500970150962686938508666'), 10.0)"
+    },
+    {
+      "group": "table3",
+      "name": "2023 flag arithmetic",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "table3",
+      "name": "2023 flag arithmetic nonfatal",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "table3",
+      "name": "2024 year",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "table3",
+      "name": "2024 total injuries",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "table3",
+      "name": "2024 deaths",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "table3",
+      "name": "2024 nonfatal",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "table3",
+      "name": "2024 annual average",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "table3",
+      "name": "2024 published rate",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "table3",
+      "name": "2024 total recomputation",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "table3",
+      "name": "2024 nonfatal recomputation",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "table3",
+      "name": "2024 total match flag",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "table3",
+      "name": "2024 nonfatal match flag",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "table3",
+      "name": "2024 total recompute arithmetic",
+      "pass": true,
+      "detail": "(Decimal('9.882593258511569960052728809'), 9.9)"
+    },
+    {
+      "group": "table3",
+      "name": "2024 nonfatal recompute arithmetic",
+      "pass": true,
+      "detail": "(Decimal('9.802460389925847737533078555'), 9.8)"
+    },
+    {
+      "group": "table3",
+      "name": "2024 flag arithmetic",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "table3",
+      "name": "2024 flag arithmetic nonfatal",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "table3",
+      "name": "2025 year",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "table3",
+      "name": "2025 total injuries",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "table3",
+      "name": "2025 deaths",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "table3",
+      "name": "2025 nonfatal",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "table3",
+      "name": "2025 annual average",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "table3",
+      "name": "2025 published rate",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "table3",
+      "name": "2025 total recomputation",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "table3",
+      "name": "2025 nonfatal recomputation",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "table3",
+      "name": "2025 total match flag",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "table3",
+      "name": "2025 nonfatal match flag",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "table3",
+      "name": "2025 total recompute arithmetic",
+      "pass": true,
+      "detail": "(Decimal('9.154670440110824811847910941'), 9.2)"
+    },
+    {
+      "group": "table3",
+      "name": "2025 nonfatal recompute arithmetic",
+      "pass": true,
+      "detail": "(Decimal('9.059877152413109842242961967'), 9.1)"
+    },
+    {
+      "group": "table3",
+      "name": "2025 flag arithmetic",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "table3",
+      "name": "2025 flag arithmetic nonfatal",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "table3",
+      "name": "total matches 4",
+      "pass": true,
+      "detail": "4"
+    },
+    {
+      "group": "table3",
+      "name": "nonfatal matches 7",
+      "pass": true,
+      "detail": "7"
+    },
+    {
+      "group": "table3",
+      "name": "industrial 20/20",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "table3",
+      "name": "subindustry 60/60",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "table3",
+      "name": "work fatality 10/10",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "table4",
+      "name": "4A 10 rows",
+      "pass": true,
+      "detail": "10"
+    },
+    {
+      "group": "table4",
+      "name": "4A 6 cols",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "table4",
+      "name": "4A 2016 year",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "table4",
+      "name": "4A 2016 total",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "table4",
+      "name": "4A 2016 excluded",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "table4",
+      "name": "4A 2016 residual",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "table4",
+      "name": "4A 2016 industry total",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "table4",
+      "name": "4A 2016 match",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "table4",
+      "name": "4A 2016 residual arithmetic",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "table4",
+      "name": "4A 2017 year",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "table4",
+      "name": "4A 2017 total",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "table4",
+      "name": "4A 2017 excluded",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "table4",
+      "name": "4A 2017 residual",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "table4",
+      "name": "4A 2017 industry total",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "table4",
+      "name": "4A 2017 match",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "table4",
+      "name": "4A 2017 residual arithmetic",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "table4",
+      "name": "4A 2018 year",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "table4",
+      "name": "4A 2018 total",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "table4",
+      "name": "4A 2018 excluded",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "table4",
+      "name": "4A 2018 residual",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "table4",
+      "name": "4A 2018 industry total",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "table4",
+      "name": "4A 2018 match",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "table4",
+      "name": "4A 2018 residual arithmetic",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "table4",
+      "name": "4A 2019 year",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "table4",
+      "name": "4A 2019 total",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "table4",
+      "name": "4A 2019 excluded",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "table4",
+      "name": "4A 2019 residual",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "table4",
+      "name": "4A 2019 industry total",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "table4",
+      "name": "4A 2019 match",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "table4",
+      "name": "4A 2019 residual arithmetic",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "table4",
+      "name": "4A 2020 year",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "table4",
+      "name": "4A 2020 total",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "table4",
+      "name": "4A 2020 excluded",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "table4",
+      "name": "4A 2020 residual",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "table4",
+      "name": "4A 2020 industry total",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "table4",
+      "name": "4A 2020 match",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "table4",
+      "name": "4A 2020 residual arithmetic",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "table4",
+      "name": "4A 2021 year",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "table4",
+      "name": "4A 2021 total",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "table4",
+      "name": "4A 2021 excluded",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "table4",
+      "name": "4A 2021 residual",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "table4",
+      "name": "4A 2021 industry total",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "table4",
+      "name": "4A 2021 match",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "table4",
+      "name": "4A 2021 residual arithmetic",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "table4",
+      "name": "4A 2022 year",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "table4",
+      "name": "4A 2022 total",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "table4",
+      "name": "4A 2022 excluded",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "table4",
+      "name": "4A 2022 residual",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "table4",
+      "name": "4A 2022 industry total",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "table4",
+      "name": "4A 2022 match",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "table4",
+      "name": "4A 2022 residual arithmetic",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "table4",
+      "name": "4A 2023 year",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "table4",
+      "name": "4A 2023 total",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "table4",
+      "name": "4A 2023 excluded",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "table4",
+      "name": "4A 2023 residual",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "table4",
+      "name": "4A 2023 industry total",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "table4",
+      "name": "4A 2023 match",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "table4",
+      "name": "4A 2023 residual arithmetic",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "table4",
+      "name": "4A 2024 year",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "table4",
+      "name": "4A 2024 total",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "table4",
+      "name": "4A 2024 excluded",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "table4",
+      "name": "4A 2024 residual",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "table4",
+      "name": "4A 2024 industry total",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "table4",
+      "name": "4A 2024 match",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "table4",
+      "name": "4A 2024 residual arithmetic",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "table4",
+      "name": "4A 2025 year",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "table4",
+      "name": "4A 2025 total",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "table4",
+      "name": "4A 2025 excluded",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "table4",
+      "name": "4A 2025 residual",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "table4",
+      "name": "4A 2025 industry total",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "table4",
+      "name": "4A 2025 match",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "table4",
+      "name": "4A 2025 residual arithmetic",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "table4",
+      "name": "4B 10 rows",
+      "pass": true,
+      "detail": "10"
+    },
+    {
+      "group": "table4",
+      "name": "4B 3 cols",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "table4",
+      "name": "4B Occupational Deafness row",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "table4",
+      "name": "4B Occupational Deafness cases",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "table4",
+      "name": "4B Occupational Deafness share",
+      "pass": true,
+      "detail": "56.02%"
+    },
+    {
+      "group": "table4",
+      "name": "4B Silicosis row",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "table4",
+      "name": "4B Silicosis cases",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "table4",
+      "name": "4B Silicosis share",
+      "pass": true,
+      "detail": "26.81%"
+    },
+    {
+      "group": "table4",
+      "name": "4B Tenosynovitis of the Hand or Forearm row",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "table4",
+      "name": "4B Tenosynovitis of the Hand or Forearm cases",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "table4",
+      "name": "4B Tenosynovitis of the Hand or Forearm share",
+      "pass": true,
+      "detail": "3.92%"
+    },
+    {
+      "group": "table4",
+      "name": "4B Mesothelioma row",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "table4",
+      "name": "4B Mesothelioma cases",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "table4",
+      "name": "4B Mesothelioma share",
+      "pass": true,
+      "detail": "6.63%"
+    },
+    {
+      "group": "table4",
+      "name": "4B Tuberculosis row",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "table4",
+      "name": "4B Tuberculosis cases",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "table4",
+      "name": "4B Tuberculosis share",
+      "pass": true,
+      "detail": "1.20%"
+    },
+    {
+      "group": "table4",
+      "name": "4B Asbestosis row",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "table4",
+      "name": "4B Asbestosis cases",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "table4",
+      "name": "4B Asbestosis share",
+      "pass": true,
+      "detail": "2.71%"
+    },
+    {
+      "group": "table4",
+      "name": "4B Streptococcus suis Infection row",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "table4",
+      "name": "4B Streptococcus suis Infection cases",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "table4",
+      "name": "4B Streptococcus suis Infection share",
+      "pass": true,
+      "detail": "0.30%"
+    },
+    {
+      "group": "table4",
+      "name": "4B Compressed Air Illness row",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "table4",
+      "name": "4B Compressed Air Illness cases",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "table4",
+      "name": "4B Compressed Air Illness share",
+      "pass": true,
+      "detail": "1.20%"
+    },
+    {
+      "group": "table4",
+      "name": "4B Occupational Dermatitis row",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "table4",
+      "name": "4B Occupational Dermatitis cases",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "table4",
+      "name": "4B Occupational Dermatitis share",
+      "pass": true,
+      "detail": "0.30%"
+    },
+    {
+      "group": "table4",
+      "name": "4B Gas Poisoning row",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "table4",
+      "name": "4B Gas Poisoning cases",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "table4",
+      "name": "4B Gas Poisoning share",
+      "pass": true,
+      "detail": "0.90%"
+    },
+    {
+      "group": "table4",
+      "name": "4B cases sum 332",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "table4",
+      "name": "5 excluded sum 309",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "table4",
+      "name": "332-309=23",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "narrative",
+      "name": "percent 40.40% computed",
+      "pass": true,
+      "detail": "('40.40%', '40.40')"
+    },
+    {
+      "group": "narrative",
+      "name": "percent 40.40% in manuscript or abstract",
+      "pass": true,
+      "detail": "40.40%"
+    },
+    {
+      "group": "narrative",
+      "name": "percent 22.22% computed",
+      "pass": true,
+      "detail": "('22.22%', '22.22')"
+    },
+    {
+      "group": "narrative",
+      "name": "percent 22.22% in manuscript or abstract",
+      "pass": true,
+      "detail": "22.22%"
+    },
+    {
+      "group": "narrative",
+      "name": "percent 8.49% computed",
+      "pass": true,
+      "detail": "('8.49%', '8.49')"
+    },
+    {
+      "group": "narrative",
+      "name": "percent 8.49% in manuscript or abstract",
+      "pass": true,
+      "detail": "8.49%"
+    },
+    {
+      "group": "narrative",
+      "name": "percent 35.09% computed",
+      "pass": true,
+      "detail": "('35.09%', '35.09')"
+    },
+    {
+      "group": "narrative",
+      "name": "percent 35.09% in manuscript or abstract",
+      "pass": true,
+      "detail": "35.09%"
+    },
+    {
+      "group": "narrative",
+      "name": "percent 35.71% computed",
+      "pass": true,
+      "detail": "('35.71%', '35.71')"
+    },
+    {
+      "group": "narrative",
+      "name": "percent 35.71% in manuscript or abstract",
+      "pass": true,
+      "detail": "35.71%"
+    },
+    {
+      "group": "narrative",
+      "name": "percent 12.01% computed",
+      "pass": true,
+      "detail": "('12.01%', '12.01')"
+    },
+    {
+      "group": "narrative",
+      "name": "percent 12.01% in manuscript or abstract",
+      "pass": true,
+      "detail": "12.01%"
+    },
+    {
+      "group": "narrative",
+      "name": "percent 2.71% computed",
+      "pass": true,
+      "detail": "('2.71%', '2.71')"
+    },
+    {
+      "group": "narrative",
+      "name": "percent 2.71% in manuscript or abstract",
+      "pass": true,
+      "detail": "2.71%"
+    },
+    {
+      "group": "narrative",
+      "name": "percent 9.76% computed",
+      "pass": true,
+      "detail": "('9.76%', '9.76')"
+    },
+    {
+      "group": "narrative",
+      "name": "percent 9.76% in manuscript or abstract",
+      "pass": true,
+      "detail": "9.76%"
+    },
+    {
+      "group": "narrative",
+      "name": "percent 2.70% computed",
+      "pass": true,
+      "detail": "('2.70%', '2.70')"
+    },
+    {
+      "group": "narrative",
+      "name": "percent 2.70% in manuscript or abstract",
+      "pass": true,
+      "detail": "2.70%"
+    },
+    {
+      "group": "narrative",
+      "name": "percent 26.29% computed",
+      "pass": true,
+      "detail": "('26.29%', '26.29')"
+    },
+    {
+      "group": "narrative",
+      "name": "percent 26.29% in manuscript or abstract",
+      "pass": true,
+      "detail": "26.29%"
+    },
+    {
+      "group": "narrative",
+      "name": "percent 23.53% computed",
+      "pass": true,
+      "detail": "('23.53%', '23.53')"
+    },
+    {
+      "group": "narrative",
+      "name": "percent 23.53% in manuscript or abstract",
+      "pass": true,
+      "detail": "23.53%"
+    },
+    {
+      "group": "narrative",
+      "name": "percent 34.48% computed",
+      "pass": true,
+      "detail": "('34.48%', '34.48')"
+    },
+    {
+      "group": "narrative",
+      "name": "percent 34.48% in manuscript or abstract",
+      "pass": true,
+      "detail": "34.48%"
+    },
+    {
+      "group": "narrative",
+      "name": "percent 7.85% computed",
+      "pass": true,
+      "detail": "('7.85%', '7.85')"
+    },
+    {
+      "group": "narrative",
+      "name": "percent 7.85% in manuscript or abstract",
+      "pass": true,
+      "detail": "7.85%"
+    },
+    {
+      "group": "narrative",
+      "name": "percent 17.67% computed",
+      "pass": true,
+      "detail": "('17.67%', '17.67')"
+    },
+    {
+      "group": "narrative",
+      "name": "percent 17.67% in manuscript or abstract",
+      "pass": true,
+      "detail": "17.67%"
+    },
+    {
+      "group": "narrative",
+      "name": "percent 14.88% computed",
+      "pass": true,
+      "detail": "('14.88%', '14.88')"
+    },
+    {
+      "group": "narrative",
+      "name": "percent 14.88% in manuscript or abstract",
+      "pass": true,
+      "detail": "14.88%"
+    },
+    {
+      "group": "narrative",
+      "name": "percent 37.83% computed",
+      "pass": true,
+      "detail": "('37.83%', '37.83')"
+    },
+    {
+      "group": "narrative",
+      "name": "percent 37.83% in manuscript or abstract",
+      "pass": true,
+      "detail": "37.83%"
+    },
+    {
+      "group": "narrative",
+      "name": "percent 0.60% computed",
+      "pass": true,
+      "detail": "('0.60%', '0.60')"
+    },
+    {
+      "group": "narrative",
+      "name": "percent 0.60% in manuscript or abstract",
+      "pass": true,
+      "detail": "0.60%"
+    },
+    {
+      "group": "narrative",
+      "name": "percent 34.81% computed",
+      "pass": true,
+      "detail": "('34.81%', '34.81')"
+    },
+    {
+      "group": "narrative",
+      "name": "percent 34.81% in manuscript or abstract",
+      "pass": true,
+      "detail": "34.81%"
+    },
+    {
+      "group": "narrative",
+      "name": "percent 38.26% computed",
+      "pass": true,
+      "detail": "('38.26%', '38.26')"
+    },
+    {
+      "group": "narrative",
+      "name": "percent 38.26% in manuscript or abstract",
+      "pass": true,
+      "detail": "38.26%"
+    },
+    {
+      "group": "narrative",
+      "name": "percent 20.15% computed",
+      "pass": true,
+      "detail": "('20.15%', '20.15')"
+    },
+    {
+      "group": "narrative",
+      "name": "percent 20.15% in manuscript or abstract",
+      "pass": true,
+      "detail": "20.15%"
+    },
+    {
+      "group": "narrative",
+      "name": "percent 9.08% computed",
+      "pass": true,
+      "detail": "('9.08%', '9.08')"
+    },
+    {
+      "group": "narrative",
+      "name": "percent 9.08% in manuscript or abstract",
+      "pass": true,
+      "detail": "9.08%"
+    },
+    {
+      "group": "narrative",
+      "name": "percent 7.67% computed",
+      "pass": true,
+      "detail": "('7.67%', '7.67')"
+    },
+    {
+      "group": "narrative",
+      "name": "percent 7.67% in manuscript or abstract",
+      "pass": true,
+      "detail": "7.67%"
+    },
+    {
+      "group": "narrative",
+      "name": "percent 13.58% computed",
+      "pass": true,
+      "detail": "('13.58%', '13.58')"
+    },
+    {
+      "group": "narrative",
+      "name": "percent 13.58% in manuscript or abstract",
+      "pass": true,
+      "detail": "13.58%"
+    },
+    {
+      "group": "narrative",
+      "name": "percent 37.39% computed",
+      "pass": true,
+      "detail": "('37.39%', '37.39')"
+    },
+    {
+      "group": "narrative",
+      "name": "percent 37.39% in manuscript or abstract",
+      "pass": true,
+      "detail": "37.39%"
+    },
+    {
+      "group": "narrative",
+      "name": "percent 41.20% computed",
+      "pass": true,
+      "detail": "('41.20%', '41.20')"
+    },
+    {
+      "group": "narrative",
+      "name": "percent 41.20% in manuscript or abstract",
+      "pass": true,
+      "detail": "41.20%"
+    },
+    {
+      "group": "narrative",
+      "name": "percent 95.45% computed",
+      "pass": true,
+      "detail": "('95.45%', '95.45')"
+    },
+    {
+      "group": "narrative",
+      "name": "percent 95.45% in manuscript or abstract",
+      "pass": true,
+      "detail": "95.45%"
+    },
+    {
+      "group": "narrative",
+      "name": "percent 63.64% computed",
+      "pass": true,
+      "detail": "('63.64%', '63.64')"
+    },
+    {
+      "group": "narrative",
+      "name": "percent 63.64% in manuscript or abstract",
+      "pass": true,
+      "detail": "63.64%"
+    },
+    {
+      "group": "narrative",
+      "name": "percent 73.40% computed",
+      "pass": true,
+      "detail": "('73.40%', '73.40')"
+    },
+    {
+      "group": "narrative",
+      "name": "percent 73.40% in manuscript or abstract",
+      "pass": true,
+      "detail": "73.40%"
+    },
+    {
+      "group": "narrative",
+      "name": "percent 25.48% computed",
+      "pass": true,
+      "detail": "('25.48%', '25.48')"
+    },
+    {
+      "group": "narrative",
+      "name": "percent 25.48% in manuscript or abstract",
+      "pass": true,
+      "detail": "25.48%"
+    },
+    {
+      "group": "narrative",
+      "name": "percent 15.52% computed",
+      "pass": true,
+      "detail": "('15.52%', '15.52')"
+    },
+    {
+      "group": "narrative",
+      "name": "percent 15.52% in manuscript or abstract",
+      "pass": true,
+      "detail": "15.52%"
+    },
+    {
+      "group": "narrative",
+      "name": "percent 15.15% computed",
+      "pass": true,
+      "detail": "('15.15%', '15.15')"
+    },
+    {
+      "group": "narrative",
+      "name": "percent 15.15% in manuscript or abstract",
+      "pass": true,
+      "detail": "15.15%"
+    },
+    {
+      "group": "narrative",
+      "name": "percent 10.25% computed",
+      "pass": true,
+      "detail": "('10.25%', '10.25')"
+    },
+    {
+      "group": "narrative",
+      "name": "percent 10.25% in manuscript or abstract",
+      "pass": true,
+      "detail": "10.25%"
+    },
+    {
+      "group": "narrative",
+      "name": "percent 10.24% computed",
+      "pass": true,
+      "detail": "('10.24%', '10.24')"
+    },
+    {
+      "group": "narrative",
+      "name": "percent 10.24% in manuscript or abstract",
+      "pass": true,
+      "detail": "10.24%"
+    },
+    {
+      "group": "narrative",
+      "name": "percent 35.68% computed",
+      "pass": true,
+      "detail": "('35.68%', '35.68')"
+    },
+    {
+      "group": "narrative",
+      "name": "percent 35.68% in manuscript or abstract",
+      "pass": true,
+      "detail": "35.68%"
+    },
+    {
+      "group": "narrative",
+      "name": "percent 16.04% computed",
+      "pass": true,
+      "detail": "('16.04%', '16.04')"
+    },
+    {
+      "group": "narrative",
+      "name": "percent 16.04% in manuscript or abstract",
+      "pass": true,
+      "detail": "16.04%"
+    },
+    {
+      "group": "narrative",
+      "name": "percent 83.52% computed",
+      "pass": true,
+      "detail": "('83.52%', '83.52')"
+    },
+    {
+      "group": "narrative",
+      "name": "percent 83.52% in manuscript or abstract",
+      "pass": true,
+      "detail": "83.52%"
+    },
+    {
+      "group": "narrative",
+      "name": "percent 81.90% computed",
+      "pass": true,
+      "detail": "('81.90%', '81.90')"
+    },
+    {
+      "group": "narrative",
+      "name": "percent 81.90% in manuscript or abstract",
+      "pass": true,
+      "detail": "81.90%"
+    },
+    {
+      "group": "narrative",
+      "name": "percent 56.02% computed",
+      "pass": true,
+      "detail": "('56.02%', '56.02')"
+    },
+    {
+      "group": "narrative",
+      "name": "percent 56.02% in manuscript or abstract",
+      "pass": true,
+      "detail": "56.02%"
+    },
+    {
+      "group": "narrative",
+      "name": "percent 26.81% computed",
+      "pass": true,
+      "detail": "('26.81%', '26.81')"
+    },
+    {
+      "group": "narrative",
+      "name": "percent 26.81% in manuscript or abstract",
+      "pass": true,
+      "detail": "26.81%"
+    },
+    {
+      "group": "narrative",
+      "name": "percent 6.63% computed",
+      "pass": true,
+      "detail": "('6.63%', '6.63')"
+    },
+    {
+      "group": "narrative",
+      "name": "percent 6.63% in manuscript or abstract",
+      "pass": true,
+      "detail": "6.63%"
+    },
+    {
+      "group": "narrative",
+      "name": "percent 3.92% computed",
+      "pass": true,
+      "detail": "('3.92%', '3.92')"
+    },
+    {
+      "group": "narrative",
+      "name": "percent 3.92% in manuscript or abstract",
+      "pass": true,
+      "detail": "3.92%"
+    },
+    {
+      "group": "narrative",
+      "name": "percent 93.07% computed",
+      "pass": true,
+      "detail": "('93.07%', '93.07')"
+    },
+    {
+      "group": "narrative",
+      "name": "percent 93.07% in manuscript or abstract",
+      "pass": true,
+      "detail": "93.07%"
+    },
+    {
+      "group": "narrative",
+      "name": "percent 6.93% computed",
+      "pass": true,
+      "detail": "('6.93%', '6.93')"
+    },
+    {
+      "group": "narrative",
+      "name": "percent 6.93% in manuscript or abstract",
+      "pass": true,
+      "detail": "6.93%"
+    },
+    {
+      "group": "narrative",
+      "name": "value 10,883 present",
+      "pass": true,
+      "detail": "10,883"
+    },
+    {
+      "group": "narrative",
+      "name": "value 6,486 present",
+      "pass": true,
+      "detail": "6,486"
+    },
+    {
+      "group": "narrative",
+      "name": "value 7,371 present",
+      "pass": true,
+      "detail": "7,371"
+    },
+    {
+      "group": "narrative",
+      "name": "value 581,925 present",
+      "pass": true,
+      "detail": "581,925"
+    },
+    {
+      "group": "narrative",
+      "name": "value 635,930 present",
+      "pass": true,
+      "detail": "635,930"
+    },
+    {
+      "group": "narrative",
+      "name": "value 17.1 present",
+      "pass": true,
+      "detail": "17.1"
+    },
+    {
+      "group": "narrative",
+      "name": "value 11.1 present",
+      "pass": true,
+      "detail": "11.1"
+    },
+    {
+      "group": "narrative",
+      "name": "value 0.028 present",
+      "pass": true,
+      "detail": "0.028"
+    },
+    {
+      "group": "narrative",
+      "name": "value 0.038 present",
+      "pass": true,
+      "detail": "0.038"
+    },
+    {
+      "group": "narrative",
+      "name": "value 11.1458 present",
+      "pass": true,
+      "detail": "11.1458"
+    },
+    {
+      "group": "narrative",
+      "name": "value 11.146 present",
+      "pass": true,
+      "detail": "11.146"
+    },
+    {
+      "group": "narrative",
+      "name": "value 0.0378 present",
+      "pass": true,
+      "detail": "0.0378"
+    },
+    {
+      "group": "narrative",
+      "name": "value 35,768 present",
+      "pass": true,
+      "detail": "35,768"
+    },
+    {
+      "group": "narrative",
+      "name": "value 26,365 present",
+      "pass": true,
+      "detail": "26,365"
+    },
+    {
+      "group": "narrative",
+      "name": "value 28,612 present",
+      "pass": true,
+      "detail": "28,612"
+    },
+    {
+      "group": "narrative",
+      "name": "value 203 present",
+      "pass": true,
+      "detail": "203"
+    },
+    {
+      "group": "narrative",
+      "name": "value 286 present",
+      "pass": true,
+      "detail": "286"
+    },
+    {
+      "group": "narrative",
+      "name": "value 273 present",
+      "pass": true,
+      "detail": "273"
+    },
+    {
+      "group": "narrative",
+      "name": "value 232 present",
+      "pass": true,
+      "detail": "232"
+    },
+    {
+      "group": "narrative",
+      "name": "value 2,879,950.75 present",
+      "pass": true,
+      "detail": "2,879,950.75"
+    },
+    {
+      "group": "narrative",
+      "name": "value 9.1547 present",
+      "pass": true,
+      "detail": "9.1547"
+    },
+    {
+      "group": "narrative",
+      "name": "value 9.0599 present",
+      "pass": true,
+      "detail": "9.0599"
+    },
+    {
+      "group": "narrative",
+      "name": "value 2,897,252.7 present",
+      "pass": true,
+      "detail": "2,897,252.7"
+    },
+    {
+      "group": "narrative",
+      "name": "value 2,867,252.7 present",
+      "pass": true,
+      "detail": "2,867,252.7"
+    },
+    {
+      "group": "narrative",
+      "name": "value 17,302.0 present",
+      "pass": true,
+      "detail": "17,302.0"
+    },
+    {
+      "group": "narrative",
+      "name": "value 0.01146 present",
+      "pass": true,
+      "detail": "0.01146"
+    },
+    {
+      "group": "narrative",
+      "name": "value 0.011 present",
+      "pass": true,
+      "detail": "0.011"
+    },
+    {
+      "group": "narrative",
+      "name": "value 2,887,193 present",
+      "pass": true,
+      "detail": "2,887,193"
+    },
+    {
+      "group": "narrative",
+      "name": "value 2,870,948 present",
+      "pass": true,
+      "detail": "2,870,948"
+    },
+    {
+      "group": "narrative",
+      "name": "value 2,881,072 present",
+      "pass": true,
+      "detail": "2,881,072"
+    },
+    {
+      "group": "narrative",
+      "name": "value 2,880,590 present",
+      "pass": true,
+      "detail": "2,880,590"
+    },
+    {
+      "group": "narrative",
+      "name": "value 332 present",
+      "pass": true,
+      "detail": "332"
+    },
+    {
+      "group": "narrative",
+      "name": "value 309 present",
+      "pass": true,
+      "detail": "309"
+    },
+    {
+      "group": "narrative",
+      "name": "value 289 present",
+      "pass": true,
+      "detail": "289"
+    },
+    {
+      "group": "narrative",
+      "name": "value 266 present",
+      "pass": true,
+      "detail": "266"
+    },
+    {
+      "group": "narrative",
+      "name": "value 383 present",
+      "pass": true,
+      "detail": "383"
+    },
+    {
+      "group": "narrative",
+      "name": "value 359 present",
+      "pass": true,
+      "detail": "359"
+    },
+    {
+      "group": "narrative",
+      "name": "value 186 present",
+      "pass": true,
+      "detail": "186"
+    },
+    {
+      "group": "narrative",
+      "name": "value 89 present",
+      "pass": true,
+      "detail": "89"
+    },
+    {
+      "group": "narrative",
+      "name": "value 56.02% present",
+      "pass": true,
+      "detail": "56.02%"
+    },
+    {
+      "group": "narrative",
+      "name": "value 26.81% present",
+      "pass": true,
+      "detail": "26.81%"
+    },
+    {
+      "group": "narrative",
+      "name": "value 6.63% present",
+      "pass": true,
+      "detail": "6.63%"
+    },
+    {
+      "group": "narrative",
+      "name": "value 3.92% present",
+      "pass": true,
+      "detail": "3.92%"
+    },
+    {
+      "group": "narrative",
+      "name": "value 2.71% present",
+      "pass": true,
+      "detail": "2.71%"
+    },
+    {
+      "group": "narrative",
+      "name": "value 93.07% present",
+      "pass": true,
+      "detail": "93.07%"
+    },
+    {
+      "group": "narrative",
+      "name": "value 6.93% present",
+      "pass": true,
+      "detail": "6.93%"
+    },
+    {
+      "group": "narrative",
+      "name": "value 82 present",
+      "pass": true,
+      "detail": "82"
+    },
+    {
+      "group": "narrative",
+      "name": "value 54 present",
+      "pass": true,
+      "detail": "54"
+    },
+    {
+      "group": "narrative",
+      "name": "value 50 present",
+      "pass": true,
+      "detail": "50"
+    },
+    {
+      "group": "narrative",
+      "name": "value 48 present",
+      "pass": true,
+      "detail": "48"
+    },
+    {
+      "group": "narrative",
+      "name": "value 23 present",
+      "pass": true,
+      "detail": "23"
+    },
+    {
+      "group": "narrative",
+      "name": "value 41 present",
+      "pass": true,
+      "detail": "41"
+    },
+    {
+      "group": "narrative",
+      "name": "value 25 present",
+      "pass": true,
+      "detail": "25"
+    },
+    {
+      "group": "narrative",
+      "name": "value 87 present",
+      "pass": true,
+      "detail": "87"
+    },
+    {
+      "group": "narrative",
+      "name": "value 241 present",
+      "pass": true,
+      "detail": "241"
+    },
+    {
+      "group": "narrative",
+      "name": "value 13 present",
+      "pass": true,
+      "detail": "13"
+    },
+    {
+      "group": "narrative",
+      "name": "value 24 present",
+      "pass": true,
+      "detail": "24"
+    },
+    {
+      "group": "narrative",
+      "name": "value 15 present",
+      "pass": true,
+      "detail": "15"
+    },
+    {
+      "group": "narrative",
+      "name": "value 23 present",
+      "pass": true,
+      "detail": "23"
+    },
+    {
+      "group": "narrative",
+      "name": "value 18,359 present",
+      "pass": true,
+      "detail": "18,359"
+    },
+    {
+      "group": "narrative",
+      "name": "value 827 present",
+      "pass": true,
+      "detail": "827"
+    },
+    {
+      "group": "narrative",
+      "name": "value 910 present",
+      "pass": true,
+      "detail": "910"
+    },
+    {
+      "group": "narrative",
+      "name": "value 3.8 present",
+      "pass": true,
+      "detail": "3.8"
+    },
+    {
+      "group": "narrative",
+      "name": "value 1.1 present",
+      "pass": true,
+      "detail": "1.1"
+    },
+    {
+      "group": "narrative",
+      "name": "value 0.96 present",
+      "pass": true,
+      "detail": "0.96"
+    },
+    {
+      "group": "narrative",
+      "name": "value 3.83 present",
+      "pass": true,
+      "detail": "3.83"
+    },
+    {
+      "group": "narrative",
+      "name": "value 9.9 present",
+      "pass": true,
+      "detail": "9.9"
+    },
+    {
+      "group": "narrative",
+      "name": "value 70 present",
+      "pass": true,
+      "detail": "70"
+    },
+    {
+      "group": "narrative",
+      "name": "value 168,388,408 present",
+      "pass": true,
+      "detail": "168,388,408"
+    },
+    {
+      "group": "narrative",
+      "name": "value 19 present",
+      "pass": true,
+      "detail": "19"
+    },
+    {
+      "group": "narrative",
+      "name": "value 137 present",
+      "pass": true,
+      "detail": "137"
+    },
+    {
+      "group": "narrative",
+      "name": "value 58 present",
+      "pass": true,
+      "detail": "58"
+    },
+    {
+      "group": "narrative",
+      "name": "value 200 present",
+      "pass": true,
+      "detail": "200"
+    },
+    {
+      "group": "narrative",
+      "name": "value 34 present",
+      "pass": true,
+      "detail": "34"
+    },
+    {
+      "group": "narrative",
+      "name": "factor 12.4 computed",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "narrative",
+      "name": "weighted gap percentage 0.60",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "narrative",
+      "name": "industrial rate 2025 exact quotient 11.145766",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "narrative",
+      "name": "industrial rate 2025 displayed 11.1458 and 11.1462 absent",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "narrative",
+      "name": "industrial rate 2025 3dp 11.146 displayed",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "narrative",
+      "name": "industrial rate 2025 published 11.1 match text",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "narrative",
+      "name": "0.0378 4dp rounding",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "narrative",
+      "name": "2025 implied denominator 2,897,252.7",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "narrative",
+      "name": "gap 17,302.0",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "narrative",
+      "name": "work fatality rate 0.01146",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "narrative",
+      "name": "827-fold range",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "narrative",
+      "name": "5 type sum 4,761",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "narrative",
+      "name": "manufacturing subsectors 2025 sum 76",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "narrative",
+      "name": "manufacturing subsectors 2024 sum 69",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "narrative",
+      "name": "annual 2025 four sector sum 6486",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "narrative",
+      "name": "annual 2025 four sector deaths 22",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "narrative",
+      "name": "annual 2024 four sector sum 7371",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "narrative",
+      "name": "annual 2024 four sector deaths 22",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "narrative",
+      "name": "occ 2025 industry sum 26365",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "narrative",
+      "name": "occ 2025 deaths sum 273",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "narrative",
+      "name": "occ 2025 type sum 26365",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "narrative",
+      "name": "ind 2025 type sum 6486",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "narrative",
+      "name": "disease 2025 sum 332",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "narrative",
+      "name": "disease industry 2025 sum 23",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "narrative",
+      "name": "disease industry 2024 sum 23",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "narrative",
+      "name": "2016-2022 residual sequence",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "narrative",
+      "name": "stage2 check 137/137",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "narrative",
+      "name": "stage2 verify 58/58",
+      "pass": true,
+      "detail": "{'total': 58, 'pass': 58, 'fail': 0}"
+    },
+    {
+      "group": "narrative",
+      "name": "70 source files",
+      "pass": true,
+      "detail": "70"
+    },
+    {
+      "group": "narrative",
+      "name": "source bytes 168388408",
+      "pass": true,
+      "detail": "168388408"
+    },
+    {
+      "group": "narrative",
+      "name": "cross revisions 0",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "narrative",
+      "name": "cross adjacent 10",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "narrative",
+      "name": "cross overlap years 87",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "narrative",
+      "name": "stage1 metric-year cells 241",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "narrative",
+      "name": "STROBE 33/34",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "narrative",
+      "name": "STROBE reported 33",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "narrative",
+      "name": "STROBE N/A 1",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "figures",
+      "name": "Figure1 600_gray png exists",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "figures",
+      "name": "Figure1 600_gray tif exists",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "figures",
+      "name": "Figure1 600_gray pixels",
+      "pass": true,
+      "detail": "(3600, 2700)"
+    },
+    {
+      "group": "figures",
+      "name": "Figure1 600_gray mode L",
+      "pass": true,
+      "detail": "L"
+    },
+    {
+      "group": "figures",
+      "name": "Figure1 600_gray tif compression lzw",
+      "pass": true,
+      "detail": "tiff_lzw"
+    },
+    {
+      "group": "figures",
+      "name": "Figure1 600_gray png/tif pixel equal",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "figures",
+      "name": "Figure1 600_gray dpi",
+      "pass": true,
+      "detail": "(599.9988, 599.9988)"
+    },
+    {
+      "group": "figures",
+      "name": "Figure1 600_gray sha png",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "figures",
+      "name": "Figure1 600_gray sha tif",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "figures",
+      "name": "Figure1 1200_line png exists",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "figures",
+      "name": "Figure1 1200_line tif exists",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "figures",
+      "name": "Figure1 1200_line pixels",
+      "pass": true,
+      "detail": "(7200, 5400)"
+    },
+    {
+      "group": "figures",
+      "name": "Figure1 1200_line mode L",
+      "pass": true,
+      "detail": "L"
+    },
+    {
+      "group": "figures",
+      "name": "Figure1 1200_line tif compression lzw",
+      "pass": true,
+      "detail": "tiff_lzw"
+    },
+    {
+      "group": "figures",
+      "name": "Figure1 1200_line png/tif pixel equal",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "figures",
+      "name": "Figure1 1200_line dpi",
+      "pass": true,
+      "detail": "(1199.9976, 1199.9976)"
+    },
+    {
+      "group": "figures",
+      "name": "Figure1 1200_line sha png",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "figures",
+      "name": "Figure1 1200_line sha tif",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "figures",
+      "name": "Figure2 600_gray png exists",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "figures",
+      "name": "Figure2 600_gray tif exists",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "figures",
+      "name": "Figure2 600_gray pixels",
+      "pass": true,
+      "detail": "(3600, 2700)"
+    },
+    {
+      "group": "figures",
+      "name": "Figure2 600_gray mode L",
+      "pass": true,
+      "detail": "L"
+    },
+    {
+      "group": "figures",
+      "name": "Figure2 600_gray tif compression lzw",
+      "pass": true,
+      "detail": "tiff_lzw"
+    },
+    {
+      "group": "figures",
+      "name": "Figure2 600_gray png/tif pixel equal",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "figures",
+      "name": "Figure2 600_gray dpi",
+      "pass": true,
+      "detail": "(599.9988, 599.9988)"
+    },
+    {
+      "group": "figures",
+      "name": "Figure2 600_gray sha png",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "figures",
+      "name": "Figure2 600_gray sha tif",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "figures",
+      "name": "Figure2 1200_line png exists",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "figures",
+      "name": "Figure2 1200_line tif exists",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "figures",
+      "name": "Figure2 1200_line pixels",
+      "pass": true,
+      "detail": "(7200, 5400)"
+    },
+    {
+      "group": "figures",
+      "name": "Figure2 1200_line mode L",
+      "pass": true,
+      "detail": "L"
+    },
+    {
+      "group": "figures",
+      "name": "Figure2 1200_line tif compression lzw",
+      "pass": true,
+      "detail": "tiff_lzw"
+    },
+    {
+      "group": "figures",
+      "name": "Figure2 1200_line png/tif pixel equal",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "figures",
+      "name": "Figure2 1200_line dpi",
+      "pass": true,
+      "detail": "(1199.9976, 1199.9976)"
+    },
+    {
+      "group": "figures",
+      "name": "Figure2 1200_line sha png",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "figures",
+      "name": "Figure2 1200_line sha tif",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "figures",
+      "name": "Figure1 source rows 40",
+      "pass": true,
+      "detail": "40"
+    },
+    {
+      "group": "figures",
+      "name": "Figure2 source rows 60",
+      "pass": true,
+      "detail": "60"
+    },
+    {
+      "group": "figures",
+      "name": "Figure1 source Industrial accident deaths 2016",
+      "pass": true,
+      "detail": "(18, 18)"
+    },
+    {
+      "group": "figures",
+      "name": "Figure1 source Work fatalities 2016",
+      "pass": true,
+      "detail": "(34, 34)"
+    },
+    {
+      "group": "figures",
+      "name": "Figure1 source Occupational injury deaths 2016",
+      "pass": true,
+      "detail": "(203, 203)"
+    },
+    {
+      "group": "figures",
+      "name": "Figure1 source Industrial accident deaths 2017",
+      "pass": true,
+      "detail": "(29, 29)"
+    },
+    {
+      "group": "figures",
+      "name": "Figure1 source Work fatalities 2017",
+      "pass": true,
+      "detail": "(39, 39)"
+    },
+    {
+      "group": "figures",
+      "name": "Figure1 source Occupational injury deaths 2017",
+      "pass": true,
+      "detail": "(227, 227)"
+    },
+    {
+      "group": "figures",
+      "name": "Figure1 source Industrial accident deaths 2018",
+      "pass": true,
+      "detail": "(16, 16)"
+    },
+    {
+      "group": "figures",
+      "name": "Figure1 source Work fatalities 2018",
+      "pass": true,
+      "detail": "(24, 24)"
+    },
+    {
+      "group": "figures",
+      "name": "Figure1 source Occupational injury deaths 2018",
+      "pass": true,
+      "detail": "(218, 218)"
+    },
+    {
+      "group": "figures",
+      "name": "Figure1 source Industrial accident deaths 2019",
+      "pass": true,
+      "detail": "(22, 22)"
+    },
+    {
+      "group": "figures",
+      "name": "Figure1 source Work fatalities 2019",
+      "pass": true,
+      "detail": "(33, 33)"
+    },
+    {
+      "group": "figures",
+      "name": "Figure1 source Occupational injury deaths 2019",
+      "pass": true,
+      "detail": "(249, 249)"
+    },
+    {
+      "group": "figures",
+      "name": "Figure1 source Industrial accident deaths 2020",
+      "pass": true,
+      "detail": "(21, 21)"
+    },
+    {
+      "group": "figures",
+      "name": "Figure1 source Work fatalities 2020",
+      "pass": true,
+      "detail": "(26, 26)"
+    },
+    {
+      "group": "figures",
+      "name": "Figure1 source Occupational injury deaths 2020",
+      "pass": true,
+      "detail": "(234, 234)"
+    },
+    {
+      "group": "figures",
+      "name": "Figure1 source Industrial accident deaths 2021",
+      "pass": true,
+      "detail": "(25, 25)"
+    },
+    {
+      "group": "figures",
+      "name": "Figure1 source Work fatalities 2021",
+      "pass": true,
+      "detail": "(33, 33)"
+    },
+    {
+      "group": "figures",
+      "name": "Figure1 source Occupational injury deaths 2021",
+      "pass": true,
+      "detail": "(263, 263)"
+    },
+    {
+      "group": "figures",
+      "name": "Figure1 source Industrial accident deaths 2022",
+      "pass": true,
+      "detail": "(25, 25)"
+    },
+    {
+      "group": "figures",
+      "name": "Figure1 source Work fatalities 2022",
+      "pass": true,
+      "detail": "(32, 32)"
+    },
+    {
+      "group": "figures",
+      "name": "Figure1 source Occupational injury deaths 2022",
+      "pass": true,
+      "detail": "(266, 266)"
+    },
+    {
+      "group": "figures",
+      "name": "Figure1 source Industrial accident deaths 2023",
+      "pass": true,
+      "detail": "(24, 24)"
+    },
+    {
+      "group": "figures",
+      "name": "Figure1 source Work fatalities 2023",
+      "pass": true,
+      "detail": "(32, 32)"
+    },
+    {
+      "group": "figures",
+      "name": "Figure1 source Occupational injury deaths 2023",
+      "pass": true,
+      "detail": "(286, 286)"
+    },
+    {
+      "group": "figures",
+      "name": "Figure1 source Industrial accident deaths 2024",
+      "pass": true,
+      "detail": "(22, 22)"
+    },
+    {
+      "group": "figures",
+      "name": "Figure1 source Work fatalities 2024",
+      "pass": true,
+      "detail": "(28, 28)"
+    },
+    {
+      "group": "figures",
+      "name": "Figure1 source Occupational injury deaths 2024",
+      "pass": true,
+      "detail": "(232, 232)"
+    },
+    {
+      "group": "figures",
+      "name": "Figure1 source Industrial accident deaths 2025",
+      "pass": true,
+      "detail": "(22, 22)"
+    },
+    {
+      "group": "figures",
+      "name": "Figure1 source Work fatalities 2025",
+      "pass": true,
+      "detail": "(33, 33)"
+    },
+    {
+      "group": "figures",
+      "name": "Figure1 source Occupational injury deaths 2025",
+      "pass": true,
+      "detail": "(273, 273)"
+    },
+    {
+      "group": "figures",
+      "name": "Figure1 source Work minus industrial fatalities 2016",
+      "pass": true,
+      "detail": "(16, 16)"
+    },
+    {
+      "group": "figures",
+      "name": "Figure1 source Work minus industrial fatalities 2017",
+      "pass": true,
+      "detail": "(10, 10)"
+    },
+    {
+      "group": "figures",
+      "name": "Figure1 source Work minus industrial fatalities 2018",
+      "pass": true,
+      "detail": "(8, 8)"
+    },
+    {
+      "group": "figures",
+      "name": "Figure1 source Work minus industrial fatalities 2019",
+      "pass": true,
+      "detail": "(11, 11)"
+    },
+    {
+      "group": "figures",
+      "name": "Figure1 source Work minus industrial fatalities 2020",
+      "pass": true,
+      "detail": "(5, 5)"
+    },
+    {
+      "group": "figures",
+      "name": "Figure1 source Work minus industrial fatalities 2021",
+      "pass": true,
+      "detail": "(8, 8)"
+    },
+    {
+      "group": "figures",
+      "name": "Figure1 source Work minus industrial fatalities 2022",
+      "pass": true,
+      "detail": "(7, 7)"
+    },
+    {
+      "group": "figures",
+      "name": "Figure1 source Work minus industrial fatalities 2023",
+      "pass": true,
+      "detail": "(8, 8)"
+    },
+    {
+      "group": "figures",
+      "name": "Figure1 source Work minus industrial fatalities 2024",
+      "pass": true,
+      "detail": "(6, 6)"
+    },
+    {
+      "group": "figures",
+      "name": "Figure1 source Work minus industrial fatalities 2025",
+      "pass": true,
+      "detail": "(11, 11)"
+    },
+    {
+      "group": "figures",
+      "name": "Figure2A Industrial accidents (index) 2016",
+      "pass": true,
+      "detail": "('100.0000', Decimal('100'))"
+    },
+    {
+      "group": "figures",
+      "name": "Figure2A Industrial accident deaths (index) 2016",
+      "pass": true,
+      "detail": "('100.0000', Decimal('100'))"
+    },
+    {
+      "group": "figures",
+      "name": "Figure2A Industrial fatality rate (index) 2016",
+      "pass": true,
+      "detail": "('100.0000', Decimal('100'))"
+    },
+    {
+      "group": "figures",
+      "name": "Figure2A Industrial accidents (index) 2017",
+      "pass": true,
+      "detail": "('101.7826', Decimal('101.7825967104658641918588624'))"
+    },
+    {
+      "group": "figures",
+      "name": "Figure2A Industrial accident deaths (index) 2017",
+      "pass": true,
+      "detail": "('161.1111', Decimal('161.1111111111111111111111111'))"
+    },
+    {
+      "group": "figures",
+      "name": "Figure2A Industrial fatality rate (index) 2017",
+      "pass": true,
+      "detail": "('160.7143', Decimal('160.7142857142857142857142857'))"
+    },
+    {
+      "group": "figures",
+      "name": "Figure2A Industrial accidents (index) 2018",
+      "pass": true,
+      "detail": "('97.4180', Decimal('97.41799136267573279426628687'))"
+    },
+    {
+      "group": "figures",
+      "name": "Figure2A Industrial accident deaths (index) 2018",
+      "pass": true,
+      "detail": "('88.8889', Decimal('88.88888888888888888888888889'))"
+    },
+    {
+      "group": "figures",
+      "name": "Figure2A Industrial fatality rate (index) 2018",
+      "pass": true,
+      "detail": "('89.2857', Decimal('89.28571428571428571428571429'))"
+    },
+    {
+      "group": "figures",
+      "name": "Figure2A Industrial accidents (index) 2019",
+      "pass": true,
+      "detail": "('85.0317', Decimal('85.03170081778921253330883029'))"
+    },
+    {
+      "group": "figures",
+      "name": "Figure2A Industrial accident deaths (index) 2019",
+      "pass": true,
+      "detail": "('122.2222', Decimal('122.2222222222222222222222222'))"
+    },
+    {
+      "group": "figures",
+      "name": "Figure2A Industrial fatality rate (index) 2019",
+      "pass": true,
+      "detail": "('125.0000', Decimal('125.00'))"
+    },
+    {
+      "group": "figures",
+      "name": "Figure2A Industrial accidents (index) 2020",
+      "pass": true,
+      "detail": "('66.1766', Decimal('66.17660571533584489570890379'))"
+    },
+    {
+      "group": "figures",
+      "name": "Figure2A Industrial accident deaths (index) 2020",
+      "pass": true,
+      "detail": "('116.6667', Decimal('116.6666666666666666666666667'))"
+    },
+    {
+      "group": "figures",
+      "name": "Figure2A Industrial fatality rate (index) 2020",
+      "pass": true,
+      "detail": "('128.5714', Decimal('128.5714285714285714285714286'))"
+    },
+    {
+      "group": "figures",
+      "name": "Figure2A Industrial accidents (index) 2021",
+      "pass": true,
+      "detail": "('81.4573', Decimal('81.45731875402003124138564734'))"
+    },
+    {
+      "group": "figures",
+      "name": "Figure2A Industrial accident deaths (index) 2021",
+      "pass": true,
+      "detail": "('138.8889', Decimal('138.8888888888888888888888889'))"
+    },
+    {
+      "group": "figures",
+      "name": "Figure2A Industrial fatality rate (index) 2021",
+      "pass": true,
+      "detail": "('153.5714', Decimal('153.5714285714285714285714286'))"
+    },
+    {
+      "group": "figures",
+      "name": "Figure2A Industrial accidents (index) 2022",
+      "pass": true,
+      "detail": "('71.3222', Decimal('71.32224570430947349076541395'))"
+    },
+    {
+      "group": "figures",
+      "name": "Figure2A Industrial accident deaths (index) 2022",
+      "pass": true,
+      "detail": "('138.8889', Decimal('138.8888888888888888888888889'))"
+    },
+    {
+      "group": "figures",
+      "name": "Figure2A Industrial fatality rate (index) 2022",
+      "pass": true,
+      "detail": "('153.5714', Decimal('153.5714285714285714285714286'))"
+    },
+    {
+      "group": "figures",
+      "name": "Figure2A Industrial accidents (index) 2023",
+      "pass": true,
+      "detail": "('74.7404', Decimal('74.74042083984195534319580998'))"
+    },
+    {
+      "group": "figures",
+      "name": "Figure2A Industrial accident deaths (index) 2023",
+      "pass": true,
+      "detail": "('133.3333', Decimal('133.3333333333333333333333333'))"
+    },
+    {
+      "group": "figures",
+      "name": "Figure2A Industrial fatality rate (index) 2023",
+      "pass": true,
+      "detail": "('146.4286', Decimal('146.4285714285714285714285714'))"
+    },
+    {
+      "group": "figures",
+      "name": "Figure2A Industrial accidents (index) 2024",
+      "pass": true,
+      "detail": "('67.7295', Decimal('67.72948635486538638243131489'))"
+    },
+    {
+      "group": "figures",
+      "name": "Figure2A Industrial accident deaths (index) 2024",
+      "pass": true,
+      "detail": "('122.2222', Decimal('122.2222222222222222222222222'))"
+    },
+    {
+      "group": "figures",
+      "name": "Figure2A Industrial fatality rate (index) 2024",
+      "pass": true,
+      "detail": "('132.1429', Decimal('132.1428571428571428571428571'))"
+    },
+    {
+      "group": "figures",
+      "name": "Figure2A Industrial accidents (index) 2025",
+      "pass": true,
+      "detail": "('59.5975', Decimal('59.59753744371956262060093724'))"
+    },
+    {
+      "group": "figures",
+      "name": "Figure2A Industrial accident deaths (index) 2025",
+      "pass": true,
+      "detail": "('122.2222', Decimal('122.2222222222222222222222222'))"
+    },
+    {
+      "group": "figures",
+      "name": "Figure2A Industrial fatality rate (index) 2025",
+      "pass": true,
+      "detail": "('135.7143', Decimal('135.7142857142857142857142857'))"
+    },
+    {
+      "group": "figures",
+      "name": "Figure2B Published rate 2016",
+      "pass": true,
+      "detail": "('11.9', Decimal('11.9'))"
+    },
+    {
+      "group": "figures",
+      "name": "Figure2B Total-count recomputation 2016",
+      "pass": true,
+      "detail": "('11.9994', Decimal('11.9994'))"
+    },
+    {
+      "group": "figures",
+      "name": "Figure2B Non-fatal recomputation 2016",
+      "pass": true,
+      "detail": "('11.9313', Decimal('11.9313'))"
+    },
+    {
+      "group": "figures",
+      "name": "Figure2B Published rate 2017",
+      "pass": true,
+      "detail": "('11.8', Decimal('11.8'))"
+    },
+    {
+      "group": "figures",
+      "name": "Figure2B Total-count recomputation 2017",
+      "pass": true,
+      "detail": "('11.8331', Decimal('11.8331'))"
+    },
+    {
+      "group": "figures",
+      "name": "Figure2B Non-fatal recomputation 2017",
+      "pass": true,
+      "detail": "('11.7577', Decimal('11.7577'))"
+    },
+    {
+      "group": "figures",
+      "name": "Figure2B Published rate 2018",
+      "pass": true,
+      "detail": "('11.8', Decimal('11.8'))"
+    },
+    {
+      "group": "figures",
+      "name": "Figure2B Total-count recomputation 2018",
+      "pass": true,
+      "detail": "('11.8117', Decimal('11.8117'))"
+    },
+    {
+      "group": "figures",
+      "name": "Figure2B Non-fatal recomputation 2018",
+      "pass": true,
+      "detail": "('11.7401', Decimal('11.7401'))"
+    },
+    {
+      "group": "figures",
+      "name": "Figure2B Published rate 2019",
+      "pass": true,
+      "detail": "('10.8', Decimal('10.8'))"
+    },
+    {
+      "group": "figures",
+      "name": "Figure2B Total-count recomputation 2019",
+      "pass": true,
+      "detail": "('10.8718', Decimal('10.8718'))"
+    },
+    {
+      "group": "figures",
+      "name": "Figure2B Non-fatal recomputation 2019",
+      "pass": true,
+      "detail": "('10.7895', Decimal('10.7895'))"
+    },
+    {
+      "group": "figures",
+      "name": "Figure2B Published rate 2020",
+      "pass": true,
+      "detail": "('9.3', Decimal('9.3'))"
+    },
+    {
+      "group": "figures",
+      "name": "Figure2B Total-count recomputation 2020",
+      "pass": true,
+      "detail": "('9.3640', Decimal('9.364'))"
+    },
+    {
+      "group": "figures",
+      "name": "Figure2B Non-fatal recomputation 2020",
+      "pass": true,
+      "detail": "('9.2832', Decimal('9.2832'))"
+    },
+    {
+      "group": "figures",
+      "name": "Figure2B Published rate 2021",
+      "pass": true,
+      "detail": "('10.5', Decimal('10.5'))"
+    },
+    {
+      "group": "figures",
+      "name": "Figure2B Total-count recomputation 2021",
+      "pass": true,
+      "detail": "('10.5504', Decimal('10.5504'))"
+    },
+    {
+      "group": "figures",
+      "name": "Figure2B Non-fatal recomputation 2021",
+      "pass": true,
+      "detail": "('10.4592', Decimal('10.4592'))"
+    },
+    {
+      "group": "figures",
+      "name": "Figure2B Published rate 2022",
+      "pass": true,
+      "detail": "('11.2', Decimal('11.2'))"
+    },
+    {
+      "group": "figures",
+      "name": "Figure2B Total-count recomputation 2022",
+      "pass": true,
+      "detail": "('11.1962', Decimal('11.1962'))"
+    },
+    {
+      "group": "figures",
+      "name": "Figure2B Non-fatal recomputation 2022",
+      "pass": true,
+      "detail": "('11.1032', Decimal('11.1032'))"
+    },
+    {
+      "group": "figures",
+      "name": "Figure2B Published rate 2023",
+      "pass": true,
+      "detail": "('10.1', Decimal('10.1'))"
+    },
+    {
+      "group": "figures",
+      "name": "Figure2B Total-count recomputation 2023",
+      "pass": true,
+      "detail": "('10.1435', Decimal('10.1435'))"
+    },
+    {
+      "group": "figures",
+      "name": "Figure2B Non-fatal recomputation 2023",
+      "pass": true,
+      "detail": "('10.0450', Decimal('10.045'))"
+    },
+    {
+      "group": "figures",
+      "name": "Figure2B Published rate 2024",
+      "pass": true,
+      "detail": "('9.8', Decimal('9.8'))"
+    },
+    {
+      "group": "figures",
+      "name": "Figure2B Total-count recomputation 2024",
+      "pass": true,
+      "detail": "('9.8826', Decimal('9.8826'))"
+    },
+    {
+      "group": "figures",
+      "name": "Figure2B Non-fatal recomputation 2024",
+      "pass": true,
+      "detail": "('9.8025', Decimal('9.8025'))"
+    },
+    {
+      "group": "figures",
+      "name": "Figure2B Published rate 2025",
+      "pass": true,
+      "detail": "('9.1', Decimal('9.1'))"
+    },
+    {
+      "group": "figures",
+      "name": "Figure2B Total-count recomputation 2025",
+      "pass": true,
+      "detail": "('9.1547', Decimal('9.1547'))"
+    },
+    {
+      "group": "figures",
+      "name": "Figure2B Non-fatal recomputation 2025",
+      "pass": true,
+      "detail": "('9.0599', Decimal('9.0599'))"
+    },
+    {
+      "group": "supplementary",
+      "name": "S1-S7 present",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "supplementary",
+      "name": "19 panels listed in S1",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "supplementary",
+      "name": "S4 has 2016-2025 header",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "supplementary",
+      "name": "S4 22 disease rows",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "p0_v02",
+      "name": "P0-1: 11.1462 absent everywhere",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "p0_v02",
+      "name": "P0-1: 11.1458 present",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "p0_v02",
+      "name": "P0-1: displayed quotient sequence",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "p0_v02",
+      "name": "P0-2: Discussion 80 of 80 rate cells",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "p0_v02",
+      "name": "P0-2: 90 of 90 absent",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "p0_v02",
+      "name": "P0-2: Abstract 90 total cells",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "p0_v02",
+      "name": "P0-2: Results cell count 20+60+10",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "p0_v02",
+      "name": "P0-2: arithmetic 20+60+10=90",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "p0_v02",
+      "name": "P0-3 v0.3: main document repository link blinded",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "p0_v02",
+      "name": "P0-3 v0.3: permanent repository URL on Title Page",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "p0_v02",
+      "name": "P0-3: old corresponding-author availability clause removed",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "p0_v02",
+      "name": "P0-3 v0.3: accurate supplementary description",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "p0_v02",
+      "name": "P0-3 v0.3: data availability references 1, 2, 15, and 22-26",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "a1_a9_v02",
+      "name": "A1 v0.3: no-revision scope in Abstract",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "a1_a9_v02",
+      "name": "A1: no-revision scope in Results",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "a1_a9_v02",
+      "name": "A1: no-revision scope in Discussion",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "a1_a9_v02",
+      "name": "A1: no-revision scope in Conclusions",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "a1_a9_v02",
+      "name": "A1: old global claim absent",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "a1_a9_v02",
+      "name": "A2: bracket/solely removed",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "a1_a9_v02",
+      "name": "A2: same-order wording",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "a1_a9_v02",
+      "name": "A3: five most frequent absent",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "a1_a9_v02",
+      "name": "A3: five specified categories and 93.07%",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "a1_a9_v02",
+      "name": "A4: 2016-2022 residual basis",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "a1_a9_v02",
+      "name": "A4: Table 4A note five-code availability",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "a1_a9_v02",
+      "name": "A4: old not-reported wording absent",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "a1_a9_v02",
+      "name": "A4: STROBE 12d updated",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "a1_a9_v02",
+      "name": "A4: STROBE 13b updated",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "a1_a9_v02",
+      "name": "A5: prevention practice bridge",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "a1_a9_v02",
+      "name": "A6: gap consistent with unreported denominator rule",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "a1_a9_v02",
+      "name": "A6: gap not evidence rate wrong",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "a1_a9_v02",
+      "name": "A6: written confirmation outstanding",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "a1_a9_v02",
+      "name": "A7: ESAW geographic scope",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "a1_a9_v02",
+      "name": "A7: ILOSTAT no usable series and not quality judgement",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "a1_a9_v02",
+      "name": "A8: by design absent",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "a1_a9_v02",
+      "name": "A8 v0.3: neutral as printed wording",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "a1_a9_v02",
+      "name": "A9: overgeneralisation removed",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "a1_a9_v02",
+      "name": "A9: qualified yearbook scope",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "b1_b14_v02",
+      "name": "B1 v0.3: STROBE 1b 193 words limit 200",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "b1_b14_v02",
+      "name": "B2 v0.3: data statement refs 1, 2, 15, and 22-26",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "b1_b14_v02",
+      "name": "B3: page numbers location exact",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "b1_b14_v02",
+      "name": "B4: SG direct URL",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "b1_b14_v02",
+      "name": "B4: KR direct URL",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "b1_b14_v02",
+      "name": "B4 v0.3: duplicate provenance sentence removed",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "b1_b14_v02",
+      "name": "B5: AI declaration names models and roles",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "b1_b14_v02",
+      "name": "B6 v0.3: software entries open-source names only",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "b1_b14_v02",
+      "name": "B7: 12 value columns defined",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "b1_b14_v02",
+      "name": "B7: S7c 12 value columns defined",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "b1_b14_v02",
+      "name": "B8: Food and Beverage Services",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "b1_b14_v02",
+      "name": "B8: work-minus-industrial consistent",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "b1_b14_v02",
+      "name": "B8: omitted replaced by excluded",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "b1_b14_v02",
+      "name": "B8: S. suis defined",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "b1_b14_v02",
+      "name": "B9: total persons engaged explanation",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "b1_b14_v02",
+      "name": "B10: audited tables qualifier",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "b1_b14_v02",
+      "name": "B11: Table 3 note implied denominator",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "b1_b14_v02",
+      "name": "B12: frequency claims softened",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "b1_b14_v02",
+      "name": "B13: Conclusions coverage magnitude",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "b1_b14_v02",
+      "name": "B14: keyword standard",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "b1_b14_v02",
+      "name": "keywords 6 alphabetical no title repeats (v0.3)",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "b1_b14_v02",
+      "name": "abstract 193 words (v0.3)",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "b1_b14_v02",
+      "name": "body 4843 words (v0.3) within 4950",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "b1_b14_v02",
+      "name": "STROBE v3 33/34 97.1%",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "b1_b14_v02",
+      "name": "Supplementary S6 direct URLs",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "b1_b14_v02",
+      "name": "Supplementary S5 S. suis defined",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "b1_b14_v02",
+      "name": "Supplementary version 3",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "b1_b14_v02",
+      "name": "STROBE references v0.3 manuscript",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "b1_b14_v02",
+      "name": "STROBE v0.3 manuscript line count 269",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "b1_b14_v02",
+      "name": "STROBE v0.3 manuscript sha",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "c_p1_p2_v03",
+      "name": "C-P1-1: main text no GitHub username or URL",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "c_p1_p2_v03",
+      "name": "C-P1-1: main text double-anonymous repository statement",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "c_p1_p2_v03",
+      "name": "C-P1-1: title page carries permanent repository URL",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "c_p1_p2_v03",
+      "name": "C-P1-1: main text no author identifiers",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "c_p1_p2_v03",
+      "name": "C-P1-2: Results pending written confirmation sentence",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "c_p1_p2_v03",
+      "name": "C-P1-2: written confirmation still in Limitations and Future work",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "c_p1_p2_v03",
+      "name": "C-P2-1: abstract aligned examined wording",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "c_p1_p2_v03",
+      "name": "C-P2-2: sources listed in S1 and manifest",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "c_p1_p2_v03",
+      "name": "C-P2-2: S1b source manifest with 70 SHA-256",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "c_p1_p2_v03",
+      "name": "C-P2-3: ILOSTAT methods one query one fallback no retry",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "c_p1_p2_v03",
+      "name": "C-P2-3: ILOSTAT results no further retries",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "c_p1_p2_v03",
+      "name": "C-P2-4: approximate implied denominator in Results and Table 3 note",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "c_p1_p2_v03",
+      "name": "C-P2-5: Table 4B nonzero and zero category note",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "c_p1_p2_v03",
+      "name": "C-P2-6: duplicate Singapore/Korea sentence removed",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "c_p1_p2_v03",
+      "name": "C-P2-7: two derived JSON files named and 68+2=70",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "c_p1_p2_v03",
+      "name": "C-P2-8: parent table titles no year span",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "c_p1_p2_v03",
+      "name": "C-P2-9: abstract 190-195 and body <= 4950",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "c_p1_p2_v03",
+      "name": "C-P2-10: software entries no commercial addresses",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "c_p1_p2_v03",
+      "name": "C-P2-11: work-fatality precision does not confirm denominator rule",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "c_p1_p2_v03",
+      "name": "C-P2-12: abstract plain consistency checks wording",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "c_p1_p2_v03",
+      "name": "C-P2-13: per-1,000 rates correspond to per-100,000 wording",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "c_p1_p2_v03",
+      "name": "C-P2-14: designed exclusion absent neutral wording present",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "c_p1_p2_v03",
+      "name": "C-P2-15: Figure 1B caption number of deaths",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "c_p1_p2_v03",
+      "name": "C-P2-16: unsearched databases may have missed regional studies",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "c_p1_p2_v03",
+      "name": "C-P2-17: STROBE 13c remains Reported",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "c_p1_p2_v03",
+      "name": "C-P2-18: 80 of 80 retained and 6 keywords",
+      "pass": true,
+      "detail": ""
+    }
+  ]
+}
