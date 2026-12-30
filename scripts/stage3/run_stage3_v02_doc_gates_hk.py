@@ -24,6 +24,7 @@ docs = [
     ("argument_chain_v02", S3 / "论证链自检.md"),
     ("ai_use_record_v02", S3 / "AI使用记录.md"),
     ("v02_record", S3 / "阶段3_v0.2_门B_v1裁决落实与文本修订记录_20261231.md"),
+    ("repo_sync_record", S3 / "公开仓库同步记录_HK_v0.2_20261231.md"),
 ]
 
 

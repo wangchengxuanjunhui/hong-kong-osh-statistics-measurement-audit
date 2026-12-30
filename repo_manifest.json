@@ -241,7 +241,7 @@
     },
     "gates/Quality_gate_report.md": {
       "bytes": 326,
-      "sha256": "77df7f9efdb4dcb11f9d6830c36c6c09f91d8b703b1fa78554da30120ad0d09e"
+      "sha256": "465969d1a15888b136a12bcc5b700ebb2a74add560ed8ec2251932633d245cb0"
     },
     "gates/gateB_hk_v1_meta.json": {
       "bytes": 5416,
@@ -249,11 +249,11 @@
     },
     "gates/paper_quality_gate_stage3_v02.txt": {
       "bytes": 339,
-      "sha256": "b22c9d2f1b48dbbfbaf365686adec3643092c8ec0c223afaeb760774696aeb94"
+      "sha256": "1535e2c8b95932795d0c07501a508041d5d425f028ebe8cea1f70dcb807ee314"
     },
     "gates/stage3_v02_doc_gates_hk.json": {
-      "bytes": 117851,
-      "sha256": "e217d9f8f886b65ff78f28ea3c3f60175cb00b1fa0ef70535b43ac99df374c27"
+      "bytes": 123633,
+      "sha256": "a510e28f8702f34a836f5c25f6164336f60f7450a162bf26c48e32af95b6aedb"
     },
     "gates/stage3_v02_numbers_reconciliation.json": {
       "bytes": 108685,
@@ -296,8 +296,8 @@
       "sha256": "19f5727790c5daa42847924c543c8132923abbd194ec95b4aad758d15760d810"
     },
     "scripts/stage3/run_stage3_v02_doc_gates_hk.py": {
-      "bytes": 3345,
-      "sha256": "aa31ff68cafce6d823f8ebd157905d10519af93cfe0a8a7cd2a581c5193c7f13"
+      "bytes": 3502,
+      "sha256": "8beb91959387de4f61ea4c7f36642cc1c0f54b6fddb8294e1bd17265d4f805e9"
     }
   }
 }

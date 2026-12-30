@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-31 03:36:07",
+  "generated_at": "2026-12-31 03:39:28",
   "documents": {
     "manuscript_v02": {
       "path": "C:\\Users\\ThinkBook\\Desktop\\MyAIWork\\论文流水线\\阶段3-B-香港劳工处职业安全及健康统计测量审计\\Manuscript_draft_v0.2_HK.md",
@@ -3875,7 +3875,7 @@
     },
     "v02_record": {
       "path": "C:\\Users\\ThinkBook\\Desktop\\MyAIWork\\论文流水线\\阶段3-B-香港劳工处职业安全及健康统计测量审计\\阶段3_v0.2_门B_v1裁决落实与文本修订记录_20261231.md",
-      "bytes": 9892,
+      "bytes": 9933,
       "writing_check": {
         "cmd": [
           "C:\\Python314\\python.exe",
@@ -4095,6 +4095,207 @@
               "reason": "未达密度门控（单次/低频不处理）"
             }
           ]
+        }
+      ],
+      "writing_gate_rc": 0
+    },
+    "repo_sync_record": {
+      "path": "C:\\Users\\ThinkBook\\Desktop\\MyAIWork\\论文流水线\\阶段3-B-香港劳工处职业安全及健康统计测量审计\\公开仓库同步记录_HK_v0.2_20261231.md",
+      "bytes": 4470,
+      "writing_check": {
+        "cmd": [
+          "C:\\Python314\\python.exe",
+          "-X",
+          "utf8",
+          "C:\\Users\\ThinkBook\\Desktop\\MyAIWork\\_ops\\scripts\\writing_check.py",
+          "C:\\Users\\ThinkBook\\Desktop\\MyAIWork\\论文流水线\\阶段3-B-香港劳工处职业安全及健康统计测量审计\\公开仓库同步记录_HK_v0.2_20261231.md"
+        ],
+        "returncode": 0,
+        "stdout": "字数: 2664\n引号对数: 0\n破折号: 0 (要求 0)\n分号: 0 (要求 0)\n省略号: 0 (上限 5)\nAI腔词: 无\n结论: 通过\n",
+        "stderr": ""
+      },
+      "gate_text": {
+        "ok": true,
+        "target": "C:\\Users\\ThinkBook\\Desktop\\MyAIWork\\论文流水线\\阶段3-B-香港劳工处职业安全及健康统计测量审计\\公开仓库同步记录_HK_v0.2_20261231.md",
+        "kind": "md",
+        "chars": 2900,
+        "fail": 0,
+        "warn": 1,
+        "findings": [
+          {
+            "level": "WARN",
+            "check": "T6",
+            "msg": "未完成标记出现 1 次（交出去之前必须清掉或写明理由）"
+          }
+        ],
+        "seed_claims": []
+      },
+      "gate_text_rc": 0,
+      "writing_gate": [
+        {
+          "file": "C:\\Users\\ThinkBook\\Desktop\\MyAIWork\\论文流水线\\阶段3-B-香港劳工处职业安全及健康统计测量审计\\公开仓库同步记录_HK_v0.2_20261231.md",
+          "chars": 2900,
+          "level": "PASS",
+          "reason": "无阻断项、无警告项",
+          "ai": {
+            "available": true,
+            "ai_score": 53.0,
+            "risk": "low",
+            "paragraphs": [
+              {
+                "index": 0,
+                "score": 10.7,
+                "len": 35
+              },
+              {
+                "index": 1,
+                "score": 5.0,
+                "len": 15
+              },
+              {
+                "index": 2,
+                "score": 11.0,
+                "len": 66
+              },
+              {
+                "index": 3,
+                "score": 23.0,
+                "len": 82
+              },
+              {
+                "index": 4,
+                "score": 24.0,
+                "len": 105
+              },
+              {
+                "index": 5,
+                "score": 38.0,
+                "len": 118
+              },
+              {
+                "index": 6,
+                "score": 3.0,
+                "len": 9
+              },
+              {
+                "index": 7,
+                "score": 24.0,
+                "len": 154
+              },
+              {
+                "index": 8,
+                "score": 28.5,
+                "len": 160
+              },
+              {
+                "index": 9,
+                "score": 22.5,
+                "len": 122
+              },
+              {
+                "index": 10,
+                "score": 3.0,
+                "len": 9
+              },
+              {
+                "index": 11,
+                "score": 32.9,
+                "len": 195
+              },
+              {
+                "index": 12,
+                "score": 28.5,
+                "len": 163
+              },
+              {
+                "index": 13,
+                "score": 34.9,
+                "len": 150
+              },
+              {
+                "index": 14,
+                "score": 16.0,
+                "len": 116
+              },
+              {
+                "index": 15,
+                "score": 16.0,
+                "len": 131
+              },
+              {
+                "index": 16,
+                "score": 19.0,
+                "len": 213
+              },
+              {
+                "index": 17,
+                "score": 3.7,
+                "len": 11
+              },
+              {
+                "index": 18,
+                "score": 23.0,
+                "len": 76
+              },
+              {
+                "index": 19,
+                "score": 19.0,
+                "len": 228
+              },
+              {
+                "index": 20,
+                "score": 23.0,
+                "len": 57
+              },
+              {
+                "index": 21,
+                "score": 16.0,
+                "len": 75
+              },
+              {
+                "index": 22,
+                "score": 16.0,
+                "len": 103
+              },
+              {
+                "index": 23,
+                "score": 23.0,
+                "len": 56
+              },
+              {
+                "index": 24,
+                "score": 4.3,
+                "len": 13
+              },
+              {
+                "index": 25,
+                "score": 16.0,
+                "len": 129
+              },
+              {
+                "index": 26,
+                "score": 14.5,
+                "len": 68
+              },
+              {
+                "index": 27,
+                "score": 3.7,
+                "len": 11
+              },
+              {
+                "index": 28,
+                "score": 23.0,
+                "len": 56
+              },
+              {
+                "index": 29,
+                "score": 16.0,
+                "len": 133
+              }
+            ]
+          },
+          "findings": [],
+          "suppressed": []
         }
       ],
       "writing_gate_rc": 0
