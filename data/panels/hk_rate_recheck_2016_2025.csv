@@ -1,0 +1,111 @@
+year,metric,numerator,denominator_source,denominator,published_rate,recomputed_rate,match
+2016,industrial_accident_rate_per_1000,10883,report_employment_size,635930,17.1,17.1,1
+2016,industrial_fatality_rate_per_1000,18,report_employment_size,635930,0.028,0.028,1
+2017,industrial_accident_rate_per_1000,11077,report_employment_size,645498,17.2,17.2,1
+2017,industrial_fatality_rate_per_1000,29,report_employment_size,645498,0.045,0.045,1
+2018,industrial_accident_rate_per_1000,10602,report_employment_size,643592,16.5,16.5,1
+2018,industrial_fatality_rate_per_1000,16,report_employment_size,643592,0.025,0.025,1
+2019,industrial_accident_rate_per_1000,9254,report_employment_size,626457,14.8,14.8,1
+2019,industrial_fatality_rate_per_1000,22,report_employment_size,626457,0.035,0.035,1
+2020,industrial_accident_rate_per_1000,7202,report_employment_size,581307,12.4,12.4,1
+2020,industrial_fatality_rate_per_1000,21,report_employment_size,581307,0.036,0.036,1
+2021,industrial_accident_rate_per_1000,8865,report_employment_size,584255,15.2,15.2,1
+2021,industrial_fatality_rate_per_1000,25,report_employment_size,584255,0.043,0.043,1
+2022,industrial_accident_rate_per_1000,7762,report_employment_size,576843,13.5,13.5,1
+2022,industrial_fatality_rate_per_1000,25,report_employment_size,576843,0.043,0.043,1
+2023,industrial_accident_rate_per_1000,8134,report_employment_size,590955,13.8,13.8,1
+2023,industrial_fatality_rate_per_1000,24,report_employment_size,590955,0.041,0.041,1
+2024,industrial_accident_rate_per_1000,7371,report_employment_size,598137,12.3,12.3,1
+2024,industrial_fatality_rate_per_1000,22,report_employment_size,598137,0.037,0.037,1
+2025,industrial_accident_rate_per_1000,6486,report_employment_size,581925,11.1,11.1,1
+2025,industrial_fatality_rate_per_1000,22,report_employment_size,581925,0.038,0.038,1
+2016,Construction_accident_rate_per_1000,3720,report_employment_size,107799,34.5,34.5,1
+2016,Construction_fatality_rate_per_1000,10,report_employment_size,107799,0.093,0.093,1
+2017,Construction_accident_rate_per_1000,3902,report_employment_size,118674,32.9,32.9,1
+2017,Construction_fatality_rate_per_1000,22,report_employment_size,118674,0.185,0.185,1
+2018,Construction_accident_rate_per_1000,3541,report_employment_size,111849,31.7,31.7,1
+2018,Construction_fatality_rate_per_1000,14,report_employment_size,111849,0.125,0.125,1
+2019,Construction_accident_rate_per_1000,2947,report_employment_size,101750,29.0,29.0,1
+2019,Construction_fatality_rate_per_1000,16,report_employment_size,101750,0.157,0.157,1
+2020,Construction_accident_rate_per_1000,2532,report_employment_size,97182,26.1,26.1,1
+2020,Construction_fatality_rate_per_1000,18,report_employment_size,97182,0.185,0.185,1
+2021,Construction_accident_rate_per_1000,3109,report_employment_size,105430,29.5,29.5,1
+2021,Construction_fatality_rate_per_1000,23,report_employment_size,105430,0.218,0.218,1
+2022,Construction_accident_rate_per_1000,3046,report_employment_size,104663,29.1,29.1,1
+2022,Construction_fatality_rate_per_1000,17,report_employment_size,104663,0.162,0.162,1
+2023,Construction_accident_rate_per_1000,3097,report_employment_size,112313,27.6,27.6,1
+2023,Construction_fatality_rate_per_1000,20,report_employment_size,112313,0.178,0.178,1
+2024,Construction_accident_rate_per_1000,3037,report_employment_size,122524,24.8,24.8,1
+2024,Construction_fatality_rate_per_1000,14,report_employment_size,122524,0.114,0.114,1
+2025,Construction_accident_rate_per_1000,2425,report_employment_size,114005,21.3,21.3,1
+2025,Construction_fatality_rate_per_1000,21,report_employment_size,114005,0.184,0.184,1
+2016,Food and beverage services_accident_rate_per_1000,4975,report_employment_size,242584,20.5,20.5,1
+2016,Food and beverage services_fatality_rate_per_1000,0,report_employment_size,242584,0.0,0.0,1
+2017,Food and beverage services_accident_rate_per_1000,4990,report_employment_size,243204,20.5,20.5,1
+2017,Food and beverage services_fatality_rate_per_1000,0,report_employment_size,243204,0.0,0.0,1
+2018,Food and beverage services_accident_rate_per_1000,5047,report_employment_size,250035,20.2,20.2,1
+2018,Food and beverage services_fatality_rate_per_1000,0,report_employment_size,250035,0.0,0.0,1
+2019,Food and beverage services_accident_rate_per_1000,4425,report_employment_size,244266,18.1,18.1,1
+2019,Food and beverage services_fatality_rate_per_1000,0,report_employment_size,244266,0.0,0.0,1
+2020,Food and beverage services_accident_rate_per_1000,3124,report_employment_size,210975,14.8,14.8,1
+2020,Food and beverage services_fatality_rate_per_1000,0,report_employment_size,210975,0.0,0.0,1
+2021,Food and beverage services_accident_rate_per_1000,3999,report_employment_size,213953,18.7,18.7,1
+2021,Food and beverage services_fatality_rate_per_1000,0,report_employment_size,213953,0.0,0.0,1
+2022,Food and beverage services_accident_rate_per_1000,3243,report_employment_size,216721,15.0,15.0,1
+2022,Food and beverage services_fatality_rate_per_1000,0,report_employment_size,216721,0.0,0.0,1
+2023,Food and beverage services_accident_rate_per_1000,3524,report_employment_size,224318,15.7,15.7,1
+2023,Food and beverage services_fatality_rate_per_1000,0,report_employment_size,224318,0.0,0.0,1
+2024,Food and beverage services_accident_rate_per_1000,3105,report_employment_size,222745,13.9,13.9,1
+2024,Food and beverage services_fatality_rate_per_1000,0,report_employment_size,222745,0.0,0.0,1
+2025,Food and beverage services_accident_rate_per_1000,2823,report_employment_size,217999,12.9,12.9,1
+2025,Food and beverage services_fatality_rate_per_1000,0,report_employment_size,217999,0.0,0.0,1
+2016,Manufacturing_accident_rate_per_1000,1497,report_employment_size,96011,15.6,15.6,1
+2016,Manufacturing_fatality_rate_per_1000,3,report_employment_size,96011,0.031,0.031,1
+2017,Manufacturing_accident_rate_per_1000,1460,report_employment_size,92860,15.7,15.7,1
+2017,Manufacturing_fatality_rate_per_1000,3,report_employment_size,92860,0.032,0.032,1
+2018,Manufacturing_accident_rate_per_1000,1322,report_employment_size,90060,14.7,14.7,1
+2018,Manufacturing_fatality_rate_per_1000,1,report_employment_size,90060,0.011,0.011,1
+2019,Manufacturing_accident_rate_per_1000,1198,report_employment_size,86910,13.8,13.8,1
+2019,Manufacturing_fatality_rate_per_1000,1,report_employment_size,86910,0.012,0.012,1
+2020,Manufacturing_accident_rate_per_1000,1046,report_employment_size,83409,12.5,12.5,1
+2020,Manufacturing_fatality_rate_per_1000,1,report_employment_size,83409,0.012,0.012,1
+2021,Manufacturing_accident_rate_per_1000,1172,report_employment_size,78807,14.9,14.9,1
+2021,Manufacturing_fatality_rate_per_1000,0,report_employment_size,78807,0.0,0.0,1
+2022,Manufacturing_accident_rate_per_1000,955,report_employment_size,74890,12.8,12.8,1
+2022,Manufacturing_fatality_rate_per_1000,4,report_employment_size,74890,0.053,0.053,1
+2023,Manufacturing_accident_rate_per_1000,998,report_employment_size,74427,13.4,13.4,1
+2023,Manufacturing_fatality_rate_per_1000,4,report_employment_size,74427,0.054,0.054,1
+2024,Manufacturing_accident_rate_per_1000,743,report_employment_size,74564,10.0,10.0,1
+2024,Manufacturing_fatality_rate_per_1000,1,report_employment_size,74564,0.013,0.013,1
+2025,Manufacturing_accident_rate_per_1000,686,report_employment_size,74980,9.1,9.1,1
+2025,Manufacturing_fatality_rate_per_1000,0,report_employment_size,74980,0.0,0.0,1
+2016,occupational_injury_rate_per_1000_total,35768,censtatd_annual_average,2980819.5,11.9,12.0,0
+2016,occupational_injury_rate_per_1000_nonfatal,35565,censtatd_annual_average,2980819.5,11.9,11.9,1
+2016,work_fatality_rate_per_1000,34,censtatd_annual_average,2980819.5,0.011,0.011,1
+2017,occupational_injury_rate_per_1000_total,35631,censtatd_annual_average,3011132.75,11.8,11.8,1
+2017,occupational_injury_rate_per_1000_nonfatal,35404,censtatd_annual_average,3011132.75,11.8,11.8,1
+2017,work_fatality_rate_per_1000,39,censtatd_annual_average,3011132.75,0.013,0.013,1
+2018,occupational_injury_rate_per_1000_total,35964,censtatd_annual_average,3044780.5,11.8,11.8,1
+2018,occupational_injury_rate_per_1000_nonfatal,35746,censtatd_annual_average,3044780.5,11.8,11.7,0
+2018,work_fatality_rate_per_1000,24,censtatd_annual_average,3044780.5,0.008,0.008,1
+2019,occupational_injury_rate_per_1000_total,32872,censtatd_annual_average,3023600.75,10.8,10.9,0
+2019,occupational_injury_rate_per_1000_nonfatal,32623,censtatd_annual_average,3023600.75,10.8,10.8,1
+2019,work_fatality_rate_per_1000,33,censtatd_annual_average,3023600.75,0.011,0.011,1
+2020,occupational_injury_rate_per_1000_total,27127,censtatd_annual_average,2896948.75,9.3,9.4,0
+2020,occupational_injury_rate_per_1000_nonfatal,26893,censtatd_annual_average,2896948.75,9.3,9.3,1
+2020,work_fatality_rate_per_1000,26,censtatd_annual_average,2896948.75,0.009,0.009,1
+2021,occupational_injury_rate_per_1000_total,30448,censtatd_annual_average,2885964.25,10.5,10.6,0
+2021,occupational_injury_rate_per_1000_nonfatal,30185,censtatd_annual_average,2885964.25,10.5,10.5,1
+2021,work_fatality_rate_per_1000,33,censtatd_annual_average,2885964.25,0.011,0.011,1
+2022,occupational_injury_rate_per_1000_total,32026,censtatd_annual_average,2860428.5,11.2,11.2,1
+2022,occupational_injury_rate_per_1000_nonfatal,31760,censtatd_annual_average,2860428.5,11.2,11.1,0
+2022,work_fatality_rate_per_1000,32,censtatd_annual_average,2860428.5,0.011,0.011,1
+2023,occupational_injury_rate_per_1000_total,29456,censtatd_annual_average,2903929.5,10.1,10.1,1
+2023,occupational_injury_rate_per_1000_nonfatal,29170,censtatd_annual_average,2903929.5,10.1,10.0,0
+2023,work_fatality_rate_per_1000,32,censtatd_annual_average,2903929.5,0.011,0.011,1
+2024,occupational_injury_rate_per_1000_total,28612,censtatd_annual_average,2895191.5,9.8,9.9,0
+2024,occupational_injury_rate_per_1000_nonfatal,28380,censtatd_annual_average,2895191.5,9.8,9.8,1
+2024,work_fatality_rate_per_1000,28,censtatd_annual_average,2895191.5,0.01,0.01,1
+2025,occupational_injury_rate_per_1000_total,26365,censtatd_annual_average,2879950.75,9.1,9.2,0
+2025,occupational_injury_rate_per_1000_nonfatal,26092,censtatd_annual_average,2879950.75,9.1,9.1,1
+2025,work_fatality_rate_per_1000,33,censtatd_annual_average,2879950.75,0.011,0.011,1

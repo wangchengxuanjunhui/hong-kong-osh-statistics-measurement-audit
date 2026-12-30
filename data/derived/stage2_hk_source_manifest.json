@@ -1,0 +1,71 @@
+{
+  "generated_at": "2026-12-31",
+  "files": [
+    {
+      "path": "_src\\round030_hongkong\\text\\annual_2025_compact.txt",
+      "role": "frozen stage1 derived",
+      "bytes": 100111,
+      "sha256": "12dac088d950ef2afed9068a1fb2e3124781a2ab04ef5b81fd6155ae6138fd33"
+    },
+    {
+      "path": "_src\\round030_hongkong\\text\\annual_2024_compact.txt",
+      "role": "frozen stage1 derived",
+      "bytes": 100411,
+      "sha256": "b385b3b33ff89537ff19aa7a7a9a5ac0e6cffd359786a2a72ff4de3f64a4056d"
+    },
+    {
+      "path": "_src\\round030_hongkong\\text\\bulletin_26_compact.txt",
+      "role": "frozen stage1 derived",
+      "bytes": 16916,
+      "sha256": "f8ea18f2d989235a0515edec1c53c0ee3f8b39d594dfe627dca1371b47df8d0e"
+    },
+    {
+      "path": "_src\\round030_hongkong\\censtatd_quarterly_totals.json",
+      "role": "frozen stage1 derived",
+      "bytes": 4883,
+      "sha256": "4e9f73c7efcf71f7c8374c221951be88ff4a021e133eb0fbbccdbb00d1bbb260"
+    },
+    {
+      "path": "_src\\round030_hongkong\\censtatd_annual_average.json",
+      "role": "frozen stage1 derived",
+      "bytes": 1358,
+      "sha256": "0fc5438ab3383247adc640b2da20bae7a28f86831434c8d26127ed09b322c1b9"
+    },
+    {
+      "path": "_src\\round030_hongkong\\stage1_hk_data_check.json",
+      "role": "frozen stage1 derived",
+      "bytes": 23869,
+      "sha256": "da0bf5cc6410b270e11132230a593873eb831c123dc84bcd14b5aea030c52cfd"
+    },
+    {
+      "path": "_src\\round030_hongkong\\stage1_hk_source_manifest.json",
+      "role": "stage1 manifest",
+      "bytes": 21746,
+      "sha256": "b8dfd4511b1f0806af792d94ca1a5a634fd7fe243d165902299ee7c3db88a50c"
+    },
+    {
+      "path": "_src\\round030_hongkong\\sources\\annual_2025",
+      "role": "frozen source PDF",
+      "bytes": 2265104,
+      "sha256": "8ebfef1be2c4fd587b4c6e85241a73ba9a544f0656f627e8acbda367487178fc"
+    },
+    {
+      "path": "_src\\round030_hongkong\\sources\\annual_2024",
+      "role": "frozen source PDF",
+      "bytes": 2037736,
+      "sha256": "b897714bebf1c441bace4231dc355fbe000ecd0f2a580494384004f6eb64a1b2"
+    },
+    {
+      "path": "阶段1-B-新加坡MOM工伤统计测量审计\\stage1_sg_audit_quantities.json",
+      "role": "frozen Singapore stage1 derived",
+      "bytes": 5805,
+      "sha256": "9e0ab46f495575afa2cc791938f98638c3c116f0b7f9ad8481a8b80218776fa5"
+    },
+    {
+      "path": "阶段1-B-韩国工作事故统计测量审计\\stage1_kr_annual2025.json",
+      "role": "frozen Korea stage1 derived",
+      "bytes": 12131,
+      "sha256": "fe6297c0c9f4957cbae535c015f24c9b36c3fa5f3950f5b01eda2885777ac667"
+    }
+  ]
+}

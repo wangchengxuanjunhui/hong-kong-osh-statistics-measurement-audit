@@ -1,0 +1,103 @@
+{
+  "generated_at": "2026-12-31",
+  "script": "_src\\round030_hongkong\\stage3\\make_figures_hk.py",
+  "script_sha256": "0b5aafd45288e42bd88aeedc9518c7b2aa55dca3d5fac7331f272a5e2c937e7f",
+  "input_panels": {
+    "hk_industrial_annual_2016_2025.csv": {
+      "bytes": 579,
+      "sha256": "731ee13a317ec89c91621c3405e6d09cfc77a001fe3afb268d3c2758e2e779bd"
+    },
+    "hk_occupational_injuries_annual_2016_2025.csv": {
+      "bytes": 388,
+      "sha256": "b85e307b5dfa5307f32650422a33150a26504b1dde0e1d048b7cbc43682fc666"
+    },
+    "hk_occupational_fatalities_2016_2025.csv": {
+      "bytes": 657,
+      "sha256": "0d7a4fc41092d448ad264d8331614455982ee8aa8307a4dfe836736ce4ca47e8"
+    },
+    "hk_work_fatalities_2016_2025.csv": {
+      "bytes": 366,
+      "sha256": "8daba36a27458bd305d4da4b9593ffce965ce9798d3beb6a920b0a3330654797"
+    },
+    "stage2_hk_results.json": {
+      "bytes": 30463,
+      "sha256": "5dca6ee692631bdda4f0e6bc3339fb0c41925b9bf9f4c8644f4566e01ce9f98f"
+    }
+  },
+  "source_csv": {
+    "Figure1_source.csv": {
+      "rows": 41,
+      "bytes": 1826,
+      "sha256": "21958aa6d3ad30be8b098bd8d83cef341c9a3a9b6786c0b1c4bc568ad00e13fe"
+    },
+    "Figure2_source.csv": {
+      "rows": 61,
+      "bytes": 3073,
+      "sha256": "cdcdd47974c90cde7a8ae42b2c8c14ca6c6a27f4d8b9acfa43aff985a1d25534"
+    }
+  },
+  "captions": {
+    "bytes": 1029,
+    "sha256": "7d76f6f8e78c00d5c1e6950fdb8765408aef533a21f410c93f3831ca7c26ab3f"
+  },
+  "Figure1": {
+    "600_gray": {
+      "png": "Figure1_600dpi_gray.png",
+      "tif": "Figure1_600dpi_gray.tif",
+      "pixels": [
+        3600,
+        2700
+      ],
+      "dpi": 600,
+      "mode": "L",
+      "png_bytes": 168320,
+      "tif_bytes": 235606,
+      "png_sha256": "8e818808aacc47f5c0fa07388c553f03fc00f584677eccefda1626027cee1880",
+      "tif_sha256": "1e3fa1dd27a4ead1e61e8d311df1bcf2d669f9964241c5ad84b7e07796c8884a"
+    },
+    "1200_line": {
+      "png": "Figure1_1200dpi_line.png",
+      "tif": "Figure1_1200dpi_line.tif",
+      "pixels": [
+        7200,
+        5400
+      ],
+      "dpi": 1200,
+      "mode": "L",
+      "png_bytes": 363610,
+      "tif_bytes": 628724,
+      "png_sha256": "da8e361599cca19e3520e9db6870c31b3a4d32ff04ce8ba26da99f637c54030a",
+      "tif_sha256": "a0f7aebe0ba6e82864c128dca095033199411fac347c2f9c9df816ef93ba8e79"
+    }
+  },
+  "Figure2": {
+    "600_gray": {
+      "png": "Figure2_600dpi_gray.png",
+      "tif": "Figure2_600dpi_gray.tif",
+      "pixels": [
+        3600,
+        2700
+      ],
+      "dpi": 600,
+      "mode": "L",
+      "png_bytes": 193263,
+      "tif_bytes": 264040,
+      "png_sha256": "9dfa19472aa7dacb3779c4772dc11ab3cf76d7020c6e5b25d2a7d80f91b14c68",
+      "tif_sha256": "0ff93838287bf3f880501a39291d11a542f14ee60629e951090166b247b528fd"
+    },
+    "1200_line": {
+      "png": "Figure2_1200dpi_line.png",
+      "tif": "Figure2_1200dpi_line.tif",
+      "pixels": [
+        7200,
+        5400
+      ],
+      "dpi": 1200,
+      "mode": "L",
+      "png_bytes": 420282,
+      "tif_bytes": 686120,
+      "png_sha256": "a1eee8cbbf24470dac91301746d441b13a43d4aaeb55e35278a833769e652f70",
+      "tif_sha256": "65b591a401e93935e713a2670feb14c60728d435a93485233b7532643a77c5bd"
+    }
+  }
+}

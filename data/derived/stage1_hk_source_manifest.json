@@ -1,0 +1,574 @@
+[
+  {
+    "file": "annual_2025",
+    "url": "https://www.labour.gov.hk/common/osh/pdf/OSH_Statistics_2025_en.pdf",
+    "bytes": 2265104,
+    "sha256": "8ebfef1be2c4fd587b4c6e85241a73ba9a544f0656f627e8acbda367487178fc",
+    "source": "cache_copy"
+  },
+  {
+    "file": "annual_2024",
+    "url": "https://www.labour.gov.hk/common/osh/pdf/OSH_Statistics_2024_en.pdf",
+    "bytes": 2037736,
+    "sha256": "b897714bebf1c441bace4231dc355fbe000ecd0f2a580494384004f6eb64a1b2",
+    "source": "cache_copy"
+  },
+  {
+    "file": "annual_2023",
+    "url": "https://www.labour.gov.hk/common/osh/pdf/OSH_Statistics_2023_en.pdf",
+    "bytes": 1990121,
+    "sha256": "7ab04e0df5a649441974e1d8789d22287c6d33a6046e831ee8c00ca6a1737df4",
+    "source": "download",
+    "http_status": 200,
+    "content_length": 1990121
+  },
+  {
+    "file": "annual_2022",
+    "url": "https://www.labour.gov.hk/common/osh/pdf/OSH_Statistics_2022_en.pdf",
+    "bytes": 2106698,
+    "sha256": "21bdd7f98105c521c5fd01b909f4cf5dce5b5aa1e4613f0dec0171069496322a",
+    "source": "download",
+    "http_status": 200,
+    "content_length": 2106698
+  },
+  {
+    "file": "annual_2021",
+    "url": "https://www.labour.gov.hk/common/osh/pdf/OSH_Statistics_2021_en.pdf",
+    "bytes": 2026158,
+    "sha256": "1b4218fe504f212620ff2a8a01ae4619e4c0933e2433cbe7fe556a17c55f9fbd",
+    "source": "download",
+    "http_status": 200,
+    "content_length": 2026158
+  },
+  {
+    "file": "annual_2020",
+    "url": "https://www.labour.gov.hk/common/osh/pdf/archive/statistics/OSH_Statistics_2020_en.pdf",
+    "bytes": 1296648,
+    "sha256": "6c9f9ed96f95230ce18914013b644375646709f95688493da592c5a9cba6234b",
+    "source": "download",
+    "http_status": 200,
+    "content_length": 1296648
+  },
+  {
+    "file": "annual_2019",
+    "url": "https://www.labour.gov.hk/eng/osh/pdf/archive/statistics/OSH_Statistics_2019_eng.pdf",
+    "bytes": 1095569,
+    "sha256": "074de1940859bfa3b20485c9c84ece0eed2acc470c7a259e8b50b71e0945a36c",
+    "source": "download",
+    "http_status": 200,
+    "content_length": 1095569
+  },
+  {
+    "file": "annual_2018",
+    "url": "https://www.labour.gov.hk/eng/osh/pdf/archive/statistics/OSH_Statistics_2018_eng.pdf",
+    "bytes": 1178983,
+    "sha256": "e8fd9cebcf69e1e727428bb23b5ae93a5881a85026430bbc500527f535c145af",
+    "source": "download",
+    "http_status": 200,
+    "content_length": 1178983
+  },
+  {
+    "file": "annual_2017",
+    "url": "https://www.labour.gov.hk/eng/osh/pdf/archive/statistics/OSH_Statistics_2017_eng.pdf",
+    "bytes": 1645189,
+    "sha256": "bf727536706aaa26881f34c7343561a70e8a0a9e0ff017d6888b2bd7a85f9d0e",
+    "source": "download",
+    "http_status": 200,
+    "content_length": 1645189
+  },
+  {
+    "file": "annual_2016",
+    "url": "https://www.labour.gov.hk/eng/osh/pdf/OSH_Statistics_2016_EN.pdf",
+    "bytes": 1370035,
+    "sha256": "4d77250e91f8e2d695bda1faa0f2b52857fb4a9d15634d4c08ecb9785e9134c0",
+    "source": "download",
+    "http_status": 200,
+    "content_length": 1370035
+  },
+  {
+    "file": "annual_2015",
+    "url": "https://www.labour.gov.hk/eng/osh/pdf/OSH_Statistics_2015_EN.pdf",
+    "bytes": 1035887,
+    "sha256": "fb9b739810d1051efdcd9c4d453634f4c088c05d5901fba2d031d0c1a164bfbd",
+    "source": "download",
+    "http_status": 200,
+    "content_length": 1035887
+  },
+  {
+    "file": "bulletin_26",
+    "url": "https://www.labour.gov.hk/common/osh/pdf/Bulletin2025_issue26_en.pdf",
+    "bytes": 460929,
+    "sha256": "eb8c8619e698b07c3a26e7a7dd69e547b2d1cdb109e45c780b3cd96f394de445",
+    "source": "cache_copy"
+  },
+  {
+    "file": "bulletin_25",
+    "url": "https://www.labour.gov.hk/common/osh/pdf/Bulletin2024_issue25_en.pdf",
+    "bytes": 478674,
+    "sha256": "80873ec78171db6b5f9d56824a4bd6efcb1862b636e2a856132369d946107404",
+    "source": "download",
+    "http_status": 200,
+    "content_length": 478674
+  },
+  {
+    "file": "bulletin_24",
+    "url": "https://www.labour.gov.hk/common/osh/pdf/Bulletin2023_issue24_en.pdf",
+    "bytes": 535957,
+    "sha256": "0bf83726e97a0abc04295e9652c3cdf3993f71883c89b1e3914fc197784ac49d",
+    "source": "download",
+    "http_status": 200,
+    "content_length": 535957
+  },
+  {
+    "file": "bulletin_23",
+    "url": "https://www.labour.gov.hk/common/osh/pdf/Bulletin2022_issue23_en.pdf",
+    "bytes": 424034,
+    "sha256": "1126aab329697c7d63e544389623844a510263771b1acc885dd3329b77166b7d",
+    "source": "download",
+    "http_status": 200,
+    "content_length": 424034
+  },
+  {
+    "file": "bulletin_22",
+    "url": "https://www.labour.gov.hk/common/osh/pdf/Bulletin2021_issue22_en.pdf",
+    "bytes": 421094,
+    "sha256": "5640b751db9ea58a7b624ad2e8f413faffaa82a9b53cff252f2a68d0d4b45674",
+    "source": "download",
+    "http_status": 200,
+    "content_length": 421094
+  },
+  {
+    "file": "bulletin_21",
+    "url": "https://www.labour.gov.hk/common/osh/pdf/Bulletin2020_issue21_en.pdf",
+    "bytes": 418298,
+    "sha256": "a767b91afd0d45f92e193399d78fd6e0846ae4065bfb8c956d8c8a20af3a2aa6",
+    "source": "download",
+    "http_status": 200,
+    "content_length": 418298
+  },
+  {
+    "file": "bulletin_20",
+    "url": "https://www.labour.gov.hk/eng/osh/pdf/Bulletin2019_issue20_eng.pdf",
+    "bytes": 245381,
+    "sha256": "3e3ed6da71e510adf494ed08ad1cd81020ef1d9c31c8652d46f9076202c3bd94",
+    "source": "download",
+    "http_status": 200,
+    "content_length": 245381
+  },
+  {
+    "file": "bulletin_19",
+    "url": "https://www.labour.gov.hk/eng/osh/pdf/Bulletin2018_issue19_eng.pdf",
+    "bytes": 428653,
+    "sha256": "d5d6b894024aa7edccfe276c7d38bf563192011ba01a5431772ba595070d097c",
+    "source": "download",
+    "http_status": 200,
+    "content_length": 428653
+  },
+  {
+    "file": "bulletin_18",
+    "url": "https://www.labour.gov.hk/eng/osh/pdf/Bulletin2017_issue18_eng.pdf",
+    "bytes": 318701,
+    "sha256": "d03c68a649caab8e359eb2e67e7bc1664356479eb07e90079f899b009a71616e",
+    "source": "download",
+    "http_status": 200,
+    "content_length": 318701
+  },
+  {
+    "file": "bulletin_17",
+    "url": "https://www.labour.gov.hk/eng/osh/pdf/Bulletin2016.pdf",
+    "bytes": 200710,
+    "sha256": "9704c0effe3ef25d6ebbc82ae2dbd67895b2542c4441a7092c40dc44d5294683",
+    "source": "download",
+    "http_status": 200,
+    "content_length": 200710
+  },
+  {
+    "file": "bulletin_16",
+    "url": "https://www.labour.gov.hk/eng/osh/pdf/Bulletin2015.pdf",
+    "bytes": 194508,
+    "sha256": "202393ce040912ec41acd66d38681451bf9c7b755347fd1342b0631b6305e4af",
+    "source": "download",
+    "http_status": 200,
+    "content_length": 194508
+  },
+  {
+    "file": "summary_osh_h1_2026",
+    "url": "https://www.labour.gov.hk/common/osh/pdf/summary_OSH_Statistics_en.pdf",
+    "bytes": 325197,
+    "sha256": "f02844c8c110563d500871463dea91a741f657b25701cb83cf66666b3a32e8d4",
+    "source": "cache_copy"
+  },
+  {
+    "file": "hk_osh_stats_archive.html",
+    "url": "cached",
+    "bytes": 7379,
+    "sha256": "72b8c2fc981d91efa18cde40df579499d58a977bbcebac0e8abb5bd95669cf69",
+    "source": "cache_copy"
+  },
+  {
+    "file": "hk_osh_bulletin_list.html",
+    "url": "cached",
+    "bytes": 7528,
+    "sha256": "2b944b0c0dc35d1d2de9cb5bf87dea40a21b17f04101e143cbda5c774f34613a",
+    "source": "cache_copy"
+  },
+  {
+    "file": "hk_osh_stats_page.html",
+    "url": "cached",
+    "bytes": 5716,
+    "sha256": "ca0f5ce7ddf84d558ad1686fa06035620cb4efc4e2baa25b4313bd806f9e3375",
+    "source": "cache_copy"
+  },
+  {
+    "file": "B10500032015QQ04B0100.pdf",
+    "url": "C&SD Quarterly Report of Employment and Vacancies Statistics (archived/current PDF)",
+    "bytes": 3968031,
+    "sha256": "eb8134262d1208d86c0d9e2a8b45bacd44ef91035fd441fb1cc06f39183c3c0b",
+    "source": "download",
+    "role": "C&SD_quarterly_employment"
+  },
+  {
+    "file": "B10500032016QQ01B0100.pdf",
+    "url": "C&SD Quarterly Report of Employment and Vacancies Statistics (archived/current PDF)",
+    "bytes": 2978304,
+    "sha256": "f5f37147e2028387af1de808214b96279b8d4cc9f5746523738cb0f33ec01eb8",
+    "source": "download",
+    "role": "C&SD_quarterly_employment"
+  },
+  {
+    "file": "B10500032016QQ02B0100.pdf",
+    "url": "C&SD Quarterly Report of Employment and Vacancies Statistics (archived/current PDF)",
+    "bytes": 4002709,
+    "sha256": "55da7e84a4b01a0f584ccaac4cab8332800caa34f81c6ce191ff64360b1ff751",
+    "source": "download",
+    "role": "C&SD_quarterly_employment"
+  },
+  {
+    "file": "B10500032016QQ03B0100.pdf",
+    "url": "C&SD Quarterly Report of Employment and Vacancies Statistics (archived/current PDF)",
+    "bytes": 4112534,
+    "sha256": "1ebd33c427816f9e9e20abbc98b06644527d64b6108363073cdb6de94c805354",
+    "source": "download",
+    "role": "C&SD_quarterly_employment"
+  },
+  {
+    "file": "B10500032016QQ04B0100.pdf",
+    "url": "C&SD Quarterly Report of Employment and Vacancies Statistics (archived/current PDF)",
+    "bytes": 3579522,
+    "sha256": "6675c89dec46586ff2afb7e7525db864c5170fd1c5a0fcbd2dcae97933a6b38e",
+    "source": "download",
+    "role": "C&SD_quarterly_employment"
+  },
+  {
+    "file": "B10500032017QQ01B0100.pdf",
+    "url": "C&SD Quarterly Report of Employment and Vacancies Statistics (archived/current PDF)",
+    "bytes": 3588330,
+    "sha256": "bc9ec6812ac70a009a24640398fcea6723f6324feb7b8eabcb2160fe77b5cb8d",
+    "source": "download",
+    "role": "C&SD_quarterly_employment"
+  },
+  {
+    "file": "B10500032017QQ02B0100.pdf",
+    "url": "C&SD Quarterly Report of Employment and Vacancies Statistics (archived/current PDF)",
+    "bytes": 3588123,
+    "sha256": "977966ceb3829303516e2d9d3bc5b57b6aebad1b37decb677a98485e0b717957",
+    "source": "download",
+    "role": "C&SD_quarterly_employment"
+  },
+  {
+    "file": "B10500032017QQ03B0100.pdf",
+    "url": "C&SD Quarterly Report of Employment and Vacancies Statistics (archived/current PDF)",
+    "bytes": 3586646,
+    "sha256": "d13406767f5eda41f965e9750ac1dea5d26d04aeb1ed8ded8f6382d02d5dd01b",
+    "source": "download",
+    "role": "C&SD_quarterly_employment"
+  },
+  {
+    "file": "B10500032017QQ04B0100.pdf",
+    "url": "C&SD Quarterly Report of Employment and Vacancies Statistics (archived/current PDF)",
+    "bytes": 3588437,
+    "sha256": "05d5d0a4b5cd8948475d063ab180b702689c96fcd323297b9e9e4356fab8d1b6",
+    "source": "download",
+    "role": "C&SD_quarterly_employment"
+  },
+  {
+    "file": "B10500032018QQ01B0100.pdf",
+    "url": "C&SD Quarterly Report of Employment and Vacancies Statistics (archived/current PDF)",
+    "bytes": 3592231,
+    "sha256": "5ba858f2055cd261d0ed1db4da42b0a07cefbcee3980b9350f2a79091ae283cc",
+    "source": "download",
+    "role": "C&SD_quarterly_employment"
+  },
+  {
+    "file": "B10500032018QQ02B0100.pdf",
+    "url": "C&SD Quarterly Report of Employment and Vacancies Statistics (archived/current PDF)",
+    "bytes": 3592695,
+    "sha256": "300ebd78866b0bb59c88a1312f8bf22c1b4f1fdc41c33a323702085ce102d313",
+    "source": "download",
+    "role": "C&SD_quarterly_employment"
+  },
+  {
+    "file": "B10500032018QQ03B0100.pdf",
+    "url": "C&SD Quarterly Report of Employment and Vacancies Statistics (archived/current PDF)",
+    "bytes": 3591365,
+    "sha256": "55a1bc0b594a9909cc55a21dce36a2fba0db4ceae5289490a5b9065c26c361a8",
+    "source": "download",
+    "role": "C&SD_quarterly_employment"
+  },
+  {
+    "file": "B10500032018QQ04B0100.pdf",
+    "url": "C&SD Quarterly Report of Employment and Vacancies Statistics (archived/current PDF)",
+    "bytes": 3592901,
+    "sha256": "621c49c985e7922663668d7ab081dba6a316ff4bd12b0ab2aebd685e1af1615d",
+    "source": "download",
+    "role": "C&SD_quarterly_employment"
+  },
+  {
+    "file": "B10500032019QQ01B0100.pdf",
+    "url": "C&SD Quarterly Report of Employment and Vacancies Statistics (archived/current PDF)",
+    "bytes": 3591574,
+    "sha256": "853d46350e8ba1a03afcfed69f8ff377f3f62aca4432b32db2a3669b071def87",
+    "source": "download",
+    "role": "C&SD_quarterly_employment"
+  },
+  {
+    "file": "B10500032019QQ02B0100.pdf",
+    "url": "C&SD Quarterly Report of Employment and Vacancies Statistics (archived/current PDF)",
+    "bytes": 3591608,
+    "sha256": "e72afcd1982b5782ff64c0e5cf52c1e98fd407a26c19e88a20a75f04e2fbb80e",
+    "source": "download",
+    "role": "C&SD_quarterly_employment"
+  },
+  {
+    "file": "B10500032019QQ03B0100.pdf",
+    "url": "C&SD Quarterly Report of Employment and Vacancies Statistics (archived/current PDF)",
+    "bytes": 3591392,
+    "sha256": "7446a12dcb0a4fa01a20a0649999379e3781b889203d786fe787f8d6f0e831a8",
+    "source": "download",
+    "role": "C&SD_quarterly_employment"
+  },
+  {
+    "file": "B10500032019QQ04B0100.pdf",
+    "url": "C&SD Quarterly Report of Employment and Vacancies Statistics (archived/current PDF)",
+    "bytes": 3595308,
+    "sha256": "b75c793273a4a2591e3eef10495e8c1e98edcf7de182d8206e26d12b73be1769",
+    "source": "download",
+    "role": "C&SD_quarterly_employment"
+  },
+  {
+    "file": "B10500032020QQ01B0100.pdf",
+    "url": "C&SD Quarterly Report of Employment and Vacancies Statistics (archived/current PDF)",
+    "bytes": 3561463,
+    "sha256": "6de5269511210a18a63aabe648b66f0b998f5e4ef3c134182d0442a0ca40be76",
+    "source": "download",
+    "role": "C&SD_quarterly_employment"
+  },
+  {
+    "file": "B10500032020QQ02B0100.pdf",
+    "url": "C&SD Quarterly Report of Employment and Vacancies Statistics (archived/current PDF)",
+    "bytes": 3559739,
+    "sha256": "0b6645da98ecf89db204dabe312b3f941356634d8e4b347fcac67857a38d4ed7",
+    "source": "download",
+    "role": "C&SD_quarterly_employment"
+  },
+  {
+    "file": "B10500032020QQ03B0100.pdf",
+    "url": "C&SD Quarterly Report of Employment and Vacancies Statistics (archived/current PDF)",
+    "bytes": 3542590,
+    "sha256": "ebfc831c9957c83cd0d9784c5544dd87026af38a7e8052a6502212a8bfb7abc8",
+    "source": "download",
+    "role": "C&SD_quarterly_employment"
+  },
+  {
+    "file": "B10500032020QQ04B0100.pdf",
+    "url": "C&SD Quarterly Report of Employment and Vacancies Statistics (archived/current PDF)",
+    "bytes": 3984059,
+    "sha256": "79a1b8adc1eb20e2ba6f44c77fd4d2df9d0d8b63e6d55999663aabe71a89bc92",
+    "source": "download",
+    "role": "C&SD_quarterly_employment"
+  },
+  {
+    "file": "B10500032021QQ01B0100.pdf",
+    "url": "C&SD Quarterly Report of Employment and Vacancies Statistics (archived/current PDF)",
+    "bytes": 3942499,
+    "sha256": "0d336721d71ea67b8ee70c504d51c0e0ee2f72ab726f44cd3224b358d4d5397f",
+    "source": "download",
+    "role": "C&SD_quarterly_employment"
+  },
+  {
+    "file": "B10500032021QQ02B0100.pdf",
+    "url": "C&SD Quarterly Report of Employment and Vacancies Statistics (archived/current PDF)",
+    "bytes": 3940350,
+    "sha256": "8832ecfb748177280b83104eb4e755ac97d9f1be2d38fbabc31d034e783a1c8e",
+    "source": "download",
+    "role": "C&SD_quarterly_employment"
+  },
+  {
+    "file": "B10500032021QQ03B0100.pdf",
+    "url": "C&SD Quarterly Report of Employment and Vacancies Statistics (archived/current PDF)",
+    "bytes": 4960047,
+    "sha256": "f2dcfbfd72d07bde0f35a2b105264adafd5aa5cfb6f6a8f923845d14e8d9fcf3",
+    "source": "download",
+    "role": "C&SD_quarterly_employment"
+  },
+  {
+    "file": "B10500032021QQ04B0100.pdf",
+    "url": "C&SD Quarterly Report of Employment and Vacancies Statistics (archived/current PDF)",
+    "bytes": 4953936,
+    "sha256": "a369cba218b223d833d3f890a3b14e980f2278b6e08d9230e33a5254de3f8db0",
+    "source": "download",
+    "role": "C&SD_quarterly_employment"
+  },
+  {
+    "file": "B10500032022QQ01B0100.pdf",
+    "url": "C&SD Quarterly Report of Employment and Vacancies Statistics (archived/current PDF)",
+    "bytes": 5733172,
+    "sha256": "99a691ffcf814aef38abfa8d81aaf74ba096341d841992d570d49703c1e5261f",
+    "source": "download",
+    "role": "C&SD_quarterly_employment"
+  },
+  {
+    "file": "B10500032022QQ02B0100.pdf",
+    "url": "C&SD Quarterly Report of Employment and Vacancies Statistics (archived/current PDF)",
+    "bytes": 5306988,
+    "sha256": "2d7ce571695d57a64c3abc4d75b9e2e5d81ab3974e1a85e5aa8d223789be0660",
+    "source": "download",
+    "role": "C&SD_quarterly_employment"
+  },
+  {
+    "file": "B10500032022QQ03B0100.pdf",
+    "url": "C&SD Quarterly Report of Employment and Vacancies Statistics (archived/current PDF)",
+    "bytes": 5304282,
+    "sha256": "91e1193d3d1b1bc477f7d52f587159834ddc4bb8791a6eda83c1e7bd5a8d8770",
+    "source": "download",
+    "role": "C&SD_quarterly_employment"
+  },
+  {
+    "file": "B10500032022QQ04B0100.pdf",
+    "url": "C&SD Quarterly Report of Employment and Vacancies Statistics (archived/current PDF)",
+    "bytes": 5306862,
+    "sha256": "f6c971e8e32bf8bae2c3048aafe92f7763723e5bc37358d2d2c4b2dd284abb1d",
+    "source": "download",
+    "role": "C&SD_quarterly_employment"
+  },
+  {
+    "file": "B10500032023QQ01.pdf",
+    "url": "C&SD Quarterly Report of Employment and Vacancies Statistics (archived/current PDF)",
+    "bytes": 2360567,
+    "sha256": "7b98b2042a3edc4855751ea3c5d8a8ff1511c5b7b3a979c8ccf174844112d123",
+    "source": "download",
+    "role": "C&SD_quarterly_employment"
+  },
+  {
+    "file": "B10500032023QQ02.pdf",
+    "url": "C&SD Quarterly Report of Employment and Vacancies Statistics (archived/current PDF)",
+    "bytes": 2367980,
+    "sha256": "be93fa25be6cfaeb6c4fa177b36590ce0e2c988190fb136b6e8c93b546aba56b",
+    "source": "download",
+    "role": "C&SD_quarterly_employment"
+  },
+  {
+    "file": "B10500032023QQ03.pdf",
+    "url": "C&SD Quarterly Report of Employment and Vacancies Statistics (archived/current PDF)",
+    "bytes": 2365408,
+    "sha256": "b764063e790e251a22e1e09a367f52bee759ac191a9db3d9dd390f872200a01b",
+    "source": "download",
+    "role": "C&SD_quarterly_employment"
+  },
+  {
+    "file": "B10500032023QQ04.pdf",
+    "url": "C&SD Quarterly Report of Employment and Vacancies Statistics (archived/current PDF)",
+    "bytes": 2363499,
+    "sha256": "7b95934b19d93c6be1e10c53e409083aac42b1e15b87885dd2d169900285b82f",
+    "source": "download",
+    "role": "C&SD_quarterly_employment"
+  },
+  {
+    "file": "B10500032024QQ01.pdf",
+    "url": "C&SD Quarterly Report of Employment and Vacancies Statistics (archived/current PDF)",
+    "bytes": 2363327,
+    "sha256": "b9f875a7a2c3f5490dbb3620e2b9bd42e257f86e57e481c9c31181aa9858d77d",
+    "source": "download",
+    "role": "C&SD_quarterly_employment"
+  },
+  {
+    "file": "B10500032024QQ02.pdf",
+    "url": "C&SD Quarterly Report of Employment and Vacancies Statistics (archived/current PDF)",
+    "bytes": 2364397,
+    "sha256": "8f15575aa3d56833172179f8f9a405f117dc5d0a377fb7f09ca8b4028e8f4061",
+    "source": "download",
+    "role": "C&SD_quarterly_employment"
+  },
+  {
+    "file": "B10500032024QQ03.pdf",
+    "url": "C&SD Quarterly Report of Employment and Vacancies Statistics (archived/current PDF)",
+    "bytes": 2361772,
+    "sha256": "f0481505826ee7520984e2234088f13e6eb3e7ed019bd98c998615bb82e2343d",
+    "source": "download",
+    "role": "C&SD_quarterly_employment"
+  },
+  {
+    "file": "B10500032024QQ04.pdf",
+    "url": "C&SD Quarterly Report of Employment and Vacancies Statistics (archived/current PDF)",
+    "bytes": 2360564,
+    "sha256": "344c633eafb588a966b4e49c8714a302b2b881587a79bdc176b08b93f1ef4671",
+    "source": "download",
+    "role": "C&SD_quarterly_employment"
+  },
+  {
+    "file": "B10500032025QQ01.pdf",
+    "url": "C&SD Quarterly Report of Employment and Vacancies Statistics (archived/current PDF)",
+    "bytes": 2368095,
+    "sha256": "34bc2535a860c5dcf194b4322f1af0c56e7adc1729dadc4d056877a7fe6a9e82",
+    "source": "download",
+    "role": "C&SD_quarterly_employment"
+  },
+  {
+    "file": "B10500032025QQ02.pdf",
+    "url": "C&SD Quarterly Report of Employment and Vacancies Statistics (archived/current PDF)",
+    "bytes": 2363772,
+    "sha256": "cf767b671770d777900e0c8f9155048f29e895d03cf2fb98256d0da63384e92b",
+    "source": "download",
+    "role": "C&SD_quarterly_employment"
+  },
+  {
+    "file": "B10500032025QQ03.pdf",
+    "url": "C&SD Quarterly Report of Employment and Vacancies Statistics (archived/current PDF)",
+    "bytes": 2407708,
+    "sha256": "095381be38b0212b6324520f81ee5dd7f131eeb56e3422ffbbd313e92f2d71ee",
+    "source": "download",
+    "role": "C&SD_quarterly_employment"
+  },
+  {
+    "file": "B10500032025QQ04.pdf",
+    "url": "C&SD Quarterly Report of Employment and Vacancies Statistics (archived/current PDF)",
+    "bytes": 2411273,
+    "sha256": "31539f4570bf75529796141eaf3667eb7120440335cb255e216224d193a9439b",
+    "source": "download",
+    "role": "C&SD_quarterly_employment"
+  },
+  {
+    "file": "Shafique_Rafiq_2019_applsci.pdf",
+    "url": "https://www.mdpi.com/2076-3417/9/10/2069/pdf?version=1558341116",
+    "bytes": 1575221,
+    "sha256": "e79fdae859207f3e544b1fb765186ad734b91854f61ece789142c5afdc8b430d",
+    "source": "download",
+    "role": "nearest_prior_study_fulltext"
+  },
+  {
+    "file": "censtatd_quarterly_totals.json",
+    "url": "derived from C&SD quarterly reports",
+    "bytes": 4883,
+    "sha256": "4e9f73c7efcf71f7c8374c221951be88ff4a021e133eb0fbbccdbb00d1bbb260",
+    "source": "derived",
+    "role": "C&SD_derived_totals"
+  },
+  {
+    "file": "censtatd_annual_average.json",
+    "url": "derived from C&SD quarterly reports",
+    "bytes": 1358,
+    "sha256": "0fc5438ab3383247adc640b2da20bae7a28f86831434c8d26127ed09b322c1b9",
+    "source": "derived",
+    "role": "C&SD_derived_totals"
+  }
+]

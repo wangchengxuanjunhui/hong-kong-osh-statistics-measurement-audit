@@ -1,0 +1,124 @@
+{
+  "docs": {
+    "分析计划.md": {
+      "writing_check": {
+        "ok": true,
+        "returncode": 0,
+        "log": "C:\\Users\\ThinkBook\\Desktop\\MyAIWork\\论文流水线\\_src\\round030_hongkong\\stage2\\logs\\writing_check_分析计划.log"
+      },
+      "gate_text": {
+        "ok": true,
+        "returncode": 0,
+        "log": "C:\\Users\\ThinkBook\\Desktop\\MyAIWork\\论文流水线\\_src\\round030_hongkong\\stage2\\logs\\gate_text_分析计划.log"
+      },
+      "writing_gate": {
+        "ok": true,
+        "returncode": 0,
+        "log": "C:\\Users\\ThinkBook\\Desktop\\MyAIWork\\论文流水线\\_src\\round030_hongkong\\stage2\\logs\\writing_gate_分析计划.log"
+      }
+    },
+    "数字对账.md": {
+      "writing_check": {
+        "ok": true,
+        "returncode": 0,
+        "log": "C:\\Users\\ThinkBook\\Desktop\\MyAIWork\\论文流水线\\_src\\round030_hongkong\\stage2\\logs\\writing_check_数字对账.log"
+      },
+      "gate_text": {
+        "ok": true,
+        "returncode": 0,
+        "log": "C:\\Users\\ThinkBook\\Desktop\\MyAIWork\\论文流水线\\_src\\round030_hongkong\\stage2\\logs\\gate_text_数字对账.log"
+      },
+      "writing_gate": {
+        "ok": true,
+        "returncode": 0,
+        "log": "C:\\Users\\ThinkBook\\Desktop\\MyAIWork\\论文流水线\\_src\\round030_hongkong\\stage2\\logs\\writing_gate_数字对账.log"
+      }
+    },
+    "数据字典.md": {
+      "writing_check": {
+        "ok": true,
+        "returncode": 0,
+        "log": "C:\\Users\\ThinkBook\\Desktop\\MyAIWork\\论文流水线\\_src\\round030_hongkong\\stage2\\logs\\writing_check_数据字典.log"
+      },
+      "gate_text": {
+        "ok": true,
+        "returncode": 0,
+        "log": "C:\\Users\\ThinkBook\\Desktop\\MyAIWork\\论文流水线\\_src\\round030_hongkong\\stage2\\logs\\gate_text_数据字典.log"
+      },
+      "writing_gate": {
+        "ok": true,
+        "returncode": 0,
+        "log": "C:\\Users\\ThinkBook\\Desktop\\MyAIWork\\论文流水线\\_src\\round030_hongkong\\stage2\\logs\\writing_gate_数据字典.log"
+      }
+    },
+    "稳健性与外部对照.md": {
+      "writing_check": {
+        "ok": true,
+        "returncode": 0,
+        "log": "C:\\Users\\ThinkBook\\Desktop\\MyAIWork\\论文流水线\\_src\\round030_hongkong\\stage2\\logs\\writing_check_稳健性与外部对照.log"
+      },
+      "gate_text": {
+        "ok": true,
+        "returncode": 0,
+        "log": "C:\\Users\\ThinkBook\\Desktop\\MyAIWork\\论文流水线\\_src\\round030_hongkong\\stage2\\logs\\gate_text_稳健性与外部对照.log"
+      },
+      "writing_gate": {
+        "ok": true,
+        "returncode": 0,
+        "log": "C:\\Users\\ThinkBook\\Desktop\\MyAIWork\\论文流水线\\_src\\round030_hongkong\\stage2\\logs\\writing_gate_稳健性与外部对照.log"
+      }
+    },
+    "结果.md": {
+      "writing_check": {
+        "ok": true,
+        "returncode": 0,
+        "log": "C:\\Users\\ThinkBook\\Desktop\\MyAIWork\\论文流水线\\_src\\round030_hongkong\\stage2\\logs\\writing_check_结果.log"
+      },
+      "gate_text": {
+        "ok": true,
+        "returncode": 0,
+        "log": "C:\\Users\\ThinkBook\\Desktop\\MyAIWork\\论文流水线\\_src\\round030_hongkong\\stage2\\logs\\gate_text_结果.log"
+      },
+      "writing_gate": {
+        "ok": true,
+        "returncode": 0,
+        "log": "C:\\Users\\ThinkBook\\Desktop\\MyAIWork\\论文流水线\\_src\\round030_hongkong\\stage2\\logs\\writing_gate_结果.log"
+      }
+    },
+    "阶段2_香港劳工处职业安全及健康统计测量审计_面板与复核记录_20261231.md": {
+      "writing_check": {
+        "ok": true,
+        "returncode": 0,
+        "log": "C:\\Users\\ThinkBook\\Desktop\\MyAIWork\\论文流水线\\_src\\round030_hongkong\\stage2\\logs\\writing_check_阶段2_香港劳工处职业安全及健康统计测量审计_面板与复核记录_20261231.log"
+      },
+      "gate_text": {
+        "ok": true,
+        "returncode": 0,
+        "log": "C:\\Users\\ThinkBook\\Desktop\\MyAIWork\\论文流水线\\_src\\round030_hongkong\\stage2\\logs\\gate_text_阶段2_香港劳工处职业安全及健康统计测量审计_面板与复核记录_20261231.log"
+      },
+      "writing_gate": {
+        "ok": true,
+        "returncode": 0,
+        "log": "C:\\Users\\ThinkBook\\Desktop\\MyAIWork\\论文流水线\\_src\\round030_hongkong\\stage2\\logs\\writing_gate_阶段2_香港劳工处职业安全及健康统计测量审计_面板与复核记录_20261231.log"
+      }
+    },
+    "阶段2判定.md": {
+      "writing_check": {
+        "ok": true,
+        "returncode": 0,
+        "log": "C:\\Users\\ThinkBook\\Desktop\\MyAIWork\\论文流水线\\_src\\round030_hongkong\\stage2\\logs\\writing_check_阶段2判定.log"
+      },
+      "gate_text": {
+        "ok": true,
+        "returncode": 0,
+        "log": "C:\\Users\\ThinkBook\\Desktop\\MyAIWork\\论文流水线\\_src\\round030_hongkong\\stage2\\logs\\gate_text_阶段2判定.log"
+      },
+      "writing_gate": {
+        "ok": true,
+        "returncode": 0,
+        "log": "C:\\Users\\ThinkBook\\Desktop\\MyAIWork\\论文流水线\\_src\\round030_hongkong\\stage2\\logs\\writing_gate_阶段2判定.log"
+      }
+    }
+  },
+  "all_pass": true
+}

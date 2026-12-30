@@ -1,0 +1,303 @@
+{
+  "repository": "hong-kong-osh-statistics-measurement-audit",
+  "generated_at": "2026-12-31",
+  "file_count": 74,
+  "files": {
+    "README.md": {
+      "bytes": 3805,
+      "sha256": "6fedf37c67f3628c4ce82946d74d085889d02ff63e324417b93f422a75a66058"
+    },
+    "data/derived/cross_edition_results.json": {
+      "bytes": 4177,
+      "sha256": "55a0a051f5d29db37c8edd26cfa7d9bac16a7c36420be64e7746ee4537e42dcb"
+    },
+    "data/derived/stage1_hk_data_check.json": {
+      "bytes": 23869,
+      "sha256": "da0bf5cc6410b270e11132230a593873eb831c123dc84bcd14b5aea030c52cfd"
+    },
+    "data/derived/stage1_hk_lit_search.json": {
+      "bytes": 5537,
+      "sha256": "9bb81c388f8d1a7ee249ccfb296a7cadefa05b1b67c022e9e3b6e7ab340d5a51"
+    },
+    "data/derived/stage1_hk_result.json": {
+      "bytes": 1796,
+      "sha256": "acf8744244c5432fbd56aec1f6b101e8b4b29166b4737491c614c36cf37e889b"
+    },
+    "data/derived/stage1_hk_source_manifest.json": {
+      "bytes": 21746,
+      "sha256": "b8dfd4511b1f0806af792d94ca1a5a634fd7fe243d165902299ee7c3db88a50c"
+    },
+    "data/derived/stage2_hk_check.json": {
+      "bytes": 20199,
+      "sha256": "15c0e9bc0f0008c72cb2a328692cf0348d0cde5add0329f6f6f90b54a50951e5"
+    },
+    "data/derived/stage2_hk_gates_log.json": {
+      "bytes": 5364,
+      "sha256": "3f717e01f218c50c2e3241362a602ea893274ebf4ecd6f74232660a1d7df8792"
+    },
+    "data/derived/stage2_hk_output_manifest.json": {
+      "bytes": 5048,
+      "sha256": "9cf7f2036dcb490a133cd55eeab5b7a24b17b862f23b39d016a54ad00b68a7af"
+    },
+    "data/derived/stage2_hk_results.json": {
+      "bytes": 30463,
+      "sha256": "5dca6ee692631bdda4f0e6bc3339fb0c41925b9bf9f4c8644f4566e01ce9f98f"
+    },
+    "data/derived/stage2_hk_source_manifest.json": {
+      "bytes": 2668,
+      "sha256": "e865f7705be4f22c1a1e3690de74155a4ae4ad19b0b79f974f576c6596a42df7"
+    },
+    "data/derived/stage2_hk_verify.json": {
+      "bytes": 9130,
+      "sha256": "8f7e3ece993d3e2eecb212eeaae06717431f4d74bb4f70accec186c084ed5191"
+    },
+    "data/docs/分析计划.md": {
+      "bytes": 10390,
+      "sha256": "59d67d7488e56194503dcafca2886d5fccb4631fb8c1d9927a4bd2ba45c69871"
+    },
+    "data/docs/数字对账.md": {
+      "bytes": 6200,
+      "sha256": "f36d5cb3423253c3fcb366db9c5f8f92bd1d4799eb14c12b8b2552c14e6ea2f0"
+    },
+    "data/docs/数据字典.md": {
+      "bytes": 9842,
+      "sha256": "c65c21d21928b55459bba1fccc396798e2686a1e6ec74a8876b93da06637dce5"
+    },
+    "data/docs/稳健性与外部对照.md": {
+      "bytes": 6291,
+      "sha256": "d2bdbb8dd47ba3e6a639902899ab74f26e8beb32d854afa383cf379c86bf16cb"
+    },
+    "data/docs/结果.md": {
+      "bytes": 12812,
+      "sha256": "8980c644ebd75193365855c21294f94fbbcf10f13c620520759d5dfa6b20d4e0"
+    },
+    "data/docs/阶段2_香港劳工处职业安全及健康统计测量审计_面板与复核记录_20261231.md": {
+      "bytes": 3810,
+      "sha256": "a716b959b5b59f44d86e4427cf98bd404f05974f4f1f27a9804b0bfa82809f1e"
+    },
+    "data/docs/阶段2判定.md": {
+      "bytes": 2872,
+      "sha256": "a59fe9175e3d03a1df4cf472d206cb64ea79d5444f77da363a3597a00e250086"
+    },
+    "data/panels/hk_censtatd_employment_quarterly_2016_2025.csv": {
+      "bytes": 2553,
+      "sha256": "5c32cccda543d440863a47a774ba3af0a98d39a5b5a76083b24dc61c563fe6cd"
+    },
+    "data/panels/hk_disease_exclusion_reconciliation_2016_2025.csv": {
+      "bytes": 302,
+      "sha256": "94cd543fd34a4488b91f77e2fa06248d49436eea189e86b3c8ca0c4ab3468068"
+    },
+    "data/panels/hk_external_benchmark_2025.csv": {
+      "bytes": 1698,
+      "sha256": "9a5e6ffc76edfc15ab0549c41756b878f864090da8203a0c693d3d406d31f353"
+    },
+    "data/panels/hk_industrial_annual_2016_2025.csv": {
+      "bytes": 579,
+      "sha256": "731ee13a317ec89c91621c3405e6d09cfc77a001fe3afb268d3c2758e2e779bd"
+    },
+    "data/panels/hk_industrial_by_accident_type_2024_2025.csv": {
+      "bytes": 1413,
+      "sha256": "759b1a8422356dd7290b136a255af25e35951738349fb8dc80744d3cf6e6b1cb"
+    },
+    "data/panels/hk_industrial_by_industry_2024_2025.csv": {
+      "bytes": 830,
+      "sha256": "4be6ef04fc0deaea50586872bb9818cb59b50e592c97fefacf9c4ff1dbfc2d6e"
+    },
+    "data/panels/hk_industrial_construction_2016_2025.csv": {
+      "bytes": 590,
+      "sha256": "4f0c6f4bcbeab113554e523799718779f09e031f105bf242a7cd31695d068498"
+    },
+    "data/panels/hk_industrial_food_beverage_2016_2025.csv": {
+      "bytes": 546,
+      "sha256": "495b56c57c997ca074f3cf3ff3f70ad8ca266ad5155773a9d6b2b534c7587ec2"
+    },
+    "data/panels/hk_industrial_major_industries_2016_2025.csv": {
+      "bytes": 1555,
+      "sha256": "12262e305d1b0748d684c1ba86044af72f8885ce14950cb2e84b5b3eb2d88eda"
+    },
+    "data/panels/hk_industrial_manufacturing_2016_2025.csv": {
+      "bytes": 547,
+      "sha256": "7bc2b2bee5ab021c5f0068ce8c17bd976b966941c5848fb147f8a5133043abc3"
+    },
+    "data/panels/hk_occupational_diseases_2025_detail.csv": {
+      "bytes": 565,
+      "sha256": "3e41d6bec7b6f8909c8c1a2bfda6136de47ae0b67aca26aa4a57b85ff3e198df"
+    },
+    "data/panels/hk_occupational_diseases_by_industry_2024_2025.csv": {
+      "bytes": 1228,
+      "sha256": "e55e44b6c26e1afb07c862da3b8185ad2ab56416d8fabc24035e9337a4c27fde"
+    },
+    "data/panels/hk_occupational_diseases_by_type_2016_2025.csv": {
+      "bytes": 11731,
+      "sha256": "252c1d46773d01bcaa92100e9f8a02be7b8737d6645c3ce531a1ed28e1b89bf6"
+    },
+    "data/panels/hk_occupational_fatalities_2016_2025.csv": {
+      "bytes": 657,
+      "sha256": "0d7a4fc41092d448ad264d8331614455982ee8aa8307a4dfe836736ce4ca47e8"
+    },
+    "data/panels/hk_occupational_injuries_annual_2016_2025.csv": {
+      "bytes": 388,
+      "sha256": "b85e307b5dfa5307f32650422a33150a26504b1dde0e1d048b7cbc43682fc666"
+    },
+    "data/panels/hk_occupational_injuries_by_accident_type_2024_2025.csv": {
+      "bytes": 1475,
+      "sha256": "410f0a06f0c86cbb4e26252025efd20bcc28000a6659e93c1b573145449ff9d3"
+    },
+    "data/panels/hk_occupational_injuries_by_industry_2024_2025.csv": {
+      "bytes": 996,
+      "sha256": "9a63235c8d57c41bf14ff3a98400bce01b3102bb82ec6a407ad5b081c165a797"
+    },
+    "data/panels/hk_rate_recheck_2016_2025.csv": {
+      "bytes": 10219,
+      "sha256": "517b2b48aaada186356f1f3b055a8113da5c4eceb0f8180a400a920847bf677b"
+    },
+    "data/panels/hk_work_fatalities_2016_2025.csv": {
+      "bytes": 366,
+      "sha256": "8daba36a27458bd305d4da4b9593ffce965ce9798d3beb6a920b0a3330654797"
+    },
+    "docs/AI使用记录.md": {
+      "bytes": 14953,
+      "sha256": "541c02b1ed592169cb9282c76d1020bd5d3d851aaf1fd096c80bc89ad671caa9"
+    },
+    "docs/Numbers_traceability_stage3_v02_HK.md": {
+      "bytes": 872,
+      "sha256": "61649788d51475ef707ff870c7ac37411a604b24c61ba4ece4cb0dcc559c0963"
+    },
+    "docs/STROBE_checklist_en_v2_HK.md": {
+      "bytes": 6938,
+      "sha256": "c383c83036bdada4efcce561798b6c2c77255108100af512bfd7217bd98aca40"
+    },
+    "docs/Supplementary_Tables_S1_S7_HK.md": {
+      "bytes": 20337,
+      "sha256": "d37c53fb408911edbbc18dab67e7b69557a580735b55a81cd08e09be546445b7"
+    },
+    "docs/主张与证据提纲.md": {
+      "bytes": 23122,
+      "sha256": "301bb1454461895bcc3c4feff945aec349b77855d77051c36457f508ad279838"
+    },
+    "docs/创新性评估.md": {
+      "bytes": 21585,
+      "sha256": "c7087c00777a66ae2fecb2709e4f46aaa31127129198e2451fdc9f0ddf8b26ed"
+    },
+    "docs/对抗自审_en_v01_HK.md": {
+      "bytes": 26720,
+      "sha256": "7abd2cd0e4258931885cca201d917f8835b56bac307c71d8a3800c9c9648f2a7"
+    },
+    "docs/目标刊推荐.md": {
+      "bytes": 26733,
+      "sha256": "ac2f4cd4a61e572cb482fed9c46939e2b883c189c0c6cae49a4af8386e1d941e"
+    },
+    "docs/论证链自检.md": {
+      "bytes": 38066,
+      "sha256": "0469a6845369a2e2be8e2c044e277253fbfff8c47084a5483ec30cd8b4466502"
+    },
+    "figures/Figure1_1200dpi_line.png": {
+      "bytes": 363610,
+      "sha256": "da8e361599cca19e3520e9db6870c31b3a4d32ff04ce8ba26da99f637c54030a"
+    },
+    "figures/Figure1_1200dpi_line.tif": {
+      "bytes": 628724,
+      "sha256": "a0f7aebe0ba6e82864c128dca095033199411fac347c2f9c9df816ef93ba8e79"
+    },
+    "figures/Figure1_600dpi_gray.png": {
+      "bytes": 168320,
+      "sha256": "8e818808aacc47f5c0fa07388c553f03fc00f584677eccefda1626027cee1880"
+    },
+    "figures/Figure1_600dpi_gray.tif": {
+      "bytes": 235606,
+      "sha256": "1e3fa1dd27a4ead1e61e8d311df1bcf2d669f9964241c5ad84b7e07796c8884a"
+    },
+    "figures/Figure1_source.csv": {
+      "bytes": 1826,
+      "sha256": "21958aa6d3ad30be8b098bd8d83cef341c9a3a9b6786c0b1c4bc568ad00e13fe"
+    },
+    "figures/Figure2_1200dpi_line.png": {
+      "bytes": 420282,
+      "sha256": "a1eee8cbbf24470dac91301746d441b13a43d4aaeb55e35278a833769e652f70"
+    },
+    "figures/Figure2_1200dpi_line.tif": {
+      "bytes": 686120,
+      "sha256": "65b591a401e93935e713a2670feb14c60728d435a93485233b7532643a77c5bd"
+    },
+    "figures/Figure2_600dpi_gray.png": {
+      "bytes": 193263,
+      "sha256": "9dfa19472aa7dacb3779c4772dc11ab3cf76d7020c6e5b25d2a7d80f91b14c68"
+    },
+    "figures/Figure2_600dpi_gray.tif": {
+      "bytes": 264040,
+      "sha256": "0ff93838287bf3f880501a39291d11a542f14ee60629e951090166b247b528fd"
+    },
+    "figures/Figure2_source.csv": {
+      "bytes": 3073,
+      "sha256": "cdcdd47974c90cde7a8ae42b2c8c14ca6c6a27f4d8b9acfa43aff985a1d25534"
+    },
+    "figures/figure_captions.md": {
+      "bytes": 1029,
+      "sha256": "7d76f6f8e78c00d5c1e6950fdb8765408aef533a21f410c93f3831ca7c26ab3f"
+    },
+    "figures/figure_sources.json": {
+      "bytes": 3294,
+      "sha256": "0ad271f5bc9c64c2a938e222859472351613772f3a7726c881e6cb70dbecf4ff"
+    },
+    "gates/Quality_gate_report.md": {
+      "bytes": 326,
+      "sha256": "77df7f9efdb4dcb11f9d6830c36c6c09f91d8b703b1fa78554da30120ad0d09e"
+    },
+    "gates/gateB_hk_v1_meta.json": {
+      "bytes": 5416,
+      "sha256": "7bf66892d0fffe78d1cdc14a0630f41e07e28f2b8f40e5036dd4636209ddfb1e"
+    },
+    "gates/paper_quality_gate_stage3_v02.txt": {
+      "bytes": 339,
+      "sha256": "b22c9d2f1b48dbbfbaf365686adec3643092c8ec0c223afaeb760774696aeb94"
+    },
+    "gates/stage3_v02_doc_gates_hk.json": {
+      "bytes": 117851,
+      "sha256": "e217d9f8f886b65ff78f28ea3c3f60175cb00b1fa0ef70535b43ac99df374c27"
+    },
+    "gates/stage3_v02_numbers_reconciliation.json": {
+      "bytes": 108685,
+      "sha256": "4613fdf53e3c9d988056b48165ac8e02fb1f4185eb970904a3c118a34580a893"
+    },
+    "scripts/stage1/cross_edition.py": {
+      "bytes": 3255,
+      "sha256": "3d3ecad190362a8c5f09fb0a5927b2a0a230f19510c3fab1caf70e7412c9292e"
+    },
+    "scripts/stage1/stage1_data_check.py": {
+      "bytes": 24496,
+      "sha256": "0974a8503a09698350e7f166c334251f3bb7c83006018ca7e67abe309ba33541"
+    },
+    "scripts/stage2/build_hk_stage2_panel.py": {
+      "bytes": 45808,
+      "sha256": "825472611926df312281581f1fcdc94660774805ba80c6210e63de52f64e951c"
+    },
+    "scripts/stage2/verify_hk_stage2.py": {
+      "bytes": 19347,
+      "sha256": "5129e317e8d428a57231e132cc113417fc90632ee33ccaf52c3afdd948fe6c35"
+    },
+    "scripts/stage3/build_manuscript_hk_v02.py": {
+      "bytes": 61229,
+      "sha256": "fbbaf67e9a0c0fa8620fb95ca450d8c34fcfc7bc1e846810970ea4acaf5c7aa1"
+    },
+    "scripts/stage3/build_strobe_hk_v02.py": {
+      "bytes": 12742,
+      "sha256": "e0b449f8f65c9c74038ac9d8d4f3905ef169ada05dba2beb5159b8981a57dd33"
+    },
+    "scripts/stage3/build_supplementary_hk_v02.py": {
+      "bytes": 13698,
+      "sha256": "233ed48e3c6c40b8551fd95dc1fecf5b0db6c5f96b97f3cd8fcf6078e419efa5"
+    },
+    "scripts/stage3/make_figures_hk.py": {
+      "bytes": 12891,
+      "sha256": "0b5aafd45288e42bd88aeedc9518c7b2aa55dca3d5fac7331f272a5e2c937e7f"
+    },
+    "scripts/stage3/reconcile_hk_v02_numbers.py": {
+      "bytes": 35364,
+      "sha256": "19f5727790c5daa42847924c543c8132923abbd194ec95b4aad758d15760d810"
+    },
+    "scripts/stage3/run_stage3_v02_doc_gates_hk.py": {
+      "bytes": 3345,
+      "sha256": "aa31ff68cafce6d823f8ebd157905d10519af93cfe0a8a7cd2a581c5193c7f13"
+    }
+  }
+}

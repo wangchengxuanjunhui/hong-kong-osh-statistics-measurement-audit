@@ -1,0 +1,41 @@
+figure,panel,series,year,value
+Figure1,A,Industrial accident deaths,2016,18
+Figure1,A,Work fatalities,2016,34
+Figure1,A,Occupational injury deaths,2016,203
+Figure1,A,Industrial accident deaths,2017,29
+Figure1,A,Work fatalities,2017,39
+Figure1,A,Occupational injury deaths,2017,227
+Figure1,A,Industrial accident deaths,2018,16
+Figure1,A,Work fatalities,2018,24
+Figure1,A,Occupational injury deaths,2018,218
+Figure1,A,Industrial accident deaths,2019,22
+Figure1,A,Work fatalities,2019,33
+Figure1,A,Occupational injury deaths,2019,249
+Figure1,A,Industrial accident deaths,2020,21
+Figure1,A,Work fatalities,2020,26
+Figure1,A,Occupational injury deaths,2020,234
+Figure1,A,Industrial accident deaths,2021,25
+Figure1,A,Work fatalities,2021,33
+Figure1,A,Occupational injury deaths,2021,263
+Figure1,A,Industrial accident deaths,2022,25
+Figure1,A,Work fatalities,2022,32
+Figure1,A,Occupational injury deaths,2022,266
+Figure1,A,Industrial accident deaths,2023,24
+Figure1,A,Work fatalities,2023,32
+Figure1,A,Occupational injury deaths,2023,286
+Figure1,A,Industrial accident deaths,2024,22
+Figure1,A,Work fatalities,2024,28
+Figure1,A,Occupational injury deaths,2024,232
+Figure1,A,Industrial accident deaths,2025,22
+Figure1,A,Work fatalities,2025,33
+Figure1,A,Occupational injury deaths,2025,273
+Figure1,B,Work minus industrial fatalities,2016,16
+Figure1,B,Work minus industrial fatalities,2017,10
+Figure1,B,Work minus industrial fatalities,2018,8
+Figure1,B,Work minus industrial fatalities,2019,11
+Figure1,B,Work minus industrial fatalities,2020,5
+Figure1,B,Work minus industrial fatalities,2021,8
+Figure1,B,Work minus industrial fatalities,2022,7
+Figure1,B,Work minus industrial fatalities,2023,8
+Figure1,B,Work minus industrial fatalities,2024,6
+Figure1,B,Work minus industrial fatalities,2025,11

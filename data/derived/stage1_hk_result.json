@@ -1,0 +1,60 @@
+{
+  "date": "2026-12-31",
+  "candidate": "round-030 候选 1 香港劳工处 Occupational Safety and Health Statistics 2015–2025 测量审计",
+  "decision": "CONDITIONAL GO",
+  "innovation_score": "36/40 (9+9+9+9)",
+  "checks": {
+    "total": 106,
+    "pass": 106,
+    "fail": 0
+  },
+  "manifest_entries": 70,
+  "cross_edition": {
+    "adjacent_pairs": 10,
+    "revisions": 0,
+    "overlap_years": 87,
+    "metric_year_cells": 241
+  },
+  "key_values": {
+    "industrial_2025": {
+      "accidents": 6486,
+      "fatalities": 22,
+      "rate": 11.1,
+      "fatality_rate": 0.038
+    },
+    "occupational_injuries_2025": {
+      "cases": 26365,
+      "fatalities": 273,
+      "published_rate": 9.1
+    },
+    "work_fatalities_2025": 33,
+    "occupational_diseases_2025": {
+      "total": 332,
+      "industry_table": 23,
+      "excluded_five_categories": 309
+    },
+    "injury_rate_denominator_gap_2025": {
+      "annual_avg_persons_engaged": 2879950.75,
+      "total_over_avg": 9.1547,
+      "nonfatal_over_avg": 9.0599,
+      "implied_denominator_total": 2897252.7,
+      "gap_vs_avg": 17302,
+      "gap_pct": 0.6
+    }
+  },
+  "target_journal": "Journal of Occupational and Environmental Hygiene (JOEH)",
+  "docs": {
+    "2026-12-31-香港劳工处职业安全及健康统计测量审计-阶段1正式查新与可行性简报.md": {
+      "bytes": 16466,
+      "sha256": "69eb354c4a7e4c5b177e7964cbbfef990398c272a7caca08bd2f7397759658ac"
+    },
+    "创新性评估.md": {
+      "bytes": 14788,
+      "sha256": "b6d803d50171098d4c03fee0eccc9677205ab12b2a5dffe6d9e76e558fe51243"
+    },
+    "目标刊预核_JOEH.md": {
+      "bytes": 11101,
+      "sha256": "3cd18bd7d06a2564df9098bc1a4ade941d3aa409bcb87b4e8e120004667f21df"
+    }
+  }
+}

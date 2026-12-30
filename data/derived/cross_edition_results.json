@@ -1,0 +1,239 @@
+{
+  "metrics": {
+    "diseases.Asbestosis": {
+      "years": 20,
+      "mismatch_years": 0,
+      "mismatches": []
+    },
+    "diseases.Gas Poisoning": {
+      "years": 20,
+      "mismatch_years": 0,
+      "mismatches": []
+    },
+    "diseases.Mesothelioma": {
+      "years": 20,
+      "mismatch_years": 0,
+      "mismatches": []
+    },
+    "diseases.Occupational Deafness": {
+      "years": 20,
+      "mismatch_years": 0,
+      "mismatches": []
+    },
+    "diseases.Silicosis": {
+      "years": 20,
+      "mismatch_years": 0,
+      "mismatches": []
+    },
+    "diseases.total": {
+      "years": 20,
+      "mismatch_years": 0,
+      "mismatches": []
+    },
+    "fatalities.fatality_rate": {
+      "years": 11,
+      "mismatch_years": 0,
+      "mismatches": []
+    },
+    "fatalities.work_fatalities": {
+      "years": 11,
+      "mismatch_years": 0,
+      "mismatches": []
+    },
+    "industrial.acc_rate": {
+      "years": 17,
+      "mismatch_years": 0,
+      "mismatches": []
+    },
+    "industrial.accidents": {
+      "years": 17,
+      "mismatch_years": 0,
+      "mismatches": []
+    },
+    "industrial.employment": {
+      "years": 17,
+      "mismatch_years": 0,
+      "mismatches": []
+    },
+    "industrial.fat_rate": {
+      "years": 17,
+      "mismatch_years": 0,
+      "mismatches": []
+    },
+    "industrial.fatalities": {
+      "years": 17,
+      "mismatch_years": 0,
+      "mismatches": []
+    },
+    "injuries.injuries": {
+      "years": 20,
+      "mismatch_years": 0,
+      "mismatches": []
+    },
+    "injuries.injury_rate": {
+      "years": 20,
+      "mismatch_years": 0,
+      "mismatches": []
+    }
+  },
+  "revisions": [],
+  "adjacent": [
+    {
+      "older": 2015,
+      "newer": 2016,
+      "overlap_years": [
+        2009,
+        2010,
+        2011,
+        2012,
+        2013,
+        2014,
+        2015
+      ],
+      "diffs": []
+    },
+    {
+      "older": 2016,
+      "newer": 2017,
+      "overlap_years": [
+        2009,
+        2010,
+        2011,
+        2012,
+        2013,
+        2014,
+        2015,
+        2016
+      ],
+      "diffs": []
+    },
+    {
+      "older": 2017,
+      "newer": 2018,
+      "overlap_years": [
+        2009,
+        2010,
+        2011,
+        2012,
+        2013,
+        2014,
+        2015,
+        2016,
+        2017
+      ],
+      "diffs": []
+    },
+    {
+      "older": 2018,
+      "newer": 2019,
+      "overlap_years": [
+        2010,
+        2011,
+        2012,
+        2013,
+        2014,
+        2015,
+        2016,
+        2017,
+        2018
+      ],
+      "diffs": []
+    },
+    {
+      "older": 2019,
+      "newer": 2020,
+      "overlap_years": [
+        2011,
+        2012,
+        2013,
+        2014,
+        2015,
+        2016,
+        2017,
+        2018,
+        2019
+      ],
+      "diffs": []
+    },
+    {
+      "older": 2020,
+      "newer": 2021,
+      "overlap_years": [
+        2012,
+        2013,
+        2014,
+        2015,
+        2016,
+        2017,
+        2018,
+        2019,
+        2020
+      ],
+      "diffs": []
+    },
+    {
+      "older": 2021,
+      "newer": 2022,
+      "overlap_years": [
+        2013,
+        2014,
+        2015,
+        2016,
+        2017,
+        2018,
+        2019,
+        2020,
+        2021
+      ],
+      "diffs": []
+    },
+    {
+      "older": 2022,
+      "newer": 2023,
+      "overlap_years": [
+        2014,
+        2015,
+        2016,
+        2017,
+        2018,
+        2019,
+        2020,
+        2021,
+        2022
+      ],
+      "diffs": []
+    },
+    {
+      "older": 2023,
+      "newer": 2024,
+      "overlap_years": [
+        2015,
+        2016,
+        2017,
+        2018,
+        2019,
+        2020,
+        2021,
+        2022,
+        2023
+      ],
+      "diffs": []
+    },
+    {
+      "older": 2024,
+      "newer": 2025,
+      "overlap_years": [
+        2016,
+        2017,
+        2018,
+        2019,
+        2020,
+        2021,
+        2022,
+        2023,
+        2024
+      ],
+      "diffs": []
+    }
+  ]
+}

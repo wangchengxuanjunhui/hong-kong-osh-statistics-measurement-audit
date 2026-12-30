@@ -1,0 +1,355 @@
+{
+  "checks": [
+    {
+      "group": "pdf",
+      "name": "p3 13 rows and CSV 13 rows",
+      "pass": true,
+      "detail": "(13, 13)"
+    },
+    {
+      "group": "pdf",
+      "name": "p3 all 13 rows match PDF",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "pdf",
+      "name": "p4 24 rows and CSV 24 rows",
+      "pass": true,
+      "detail": "(24, 24)"
+    },
+    {
+      "group": "pdf",
+      "name": "p4 all 23 types and total match PDF",
+      "pass": true,
+      "detail": "[]"
+    },
+    {
+      "group": "pdf",
+      "name": "p15 15 rows and CSV 15 rows",
+      "pass": true,
+      "detail": "(15, 15)"
+    },
+    {
+      "group": "pdf",
+      "name": "p15 all 14 sections and total match PDF",
+      "pass": true,
+      "detail": "[]"
+    },
+    {
+      "group": "pdf",
+      "name": "p16 24 rows and CSV 24 rows",
+      "pass": true,
+      "detail": "(24, 24)"
+    },
+    {
+      "group": "pdf",
+      "name": "p16 all 23 types and total match PDF",
+      "pass": true,
+      "detail": "[]"
+    },
+    {
+      "group": "pdf",
+      "name": "p33 15 rows and CSV 15 rows",
+      "pass": true,
+      "detail": "(15, 15)"
+    },
+    {
+      "group": "pdf",
+      "name": "p33 all 14 sections and total match PDF",
+      "pass": true,
+      "detail": "[]"
+    },
+    {
+      "group": "pdf",
+      "name": "p34 11 rows and CSV 11 rows",
+      "pass": true,
+      "detail": "(11, 11)"
+    },
+    {
+      "group": "pdf",
+      "name": "p34 all 10 diseases and total match PDF",
+      "pass": true,
+      "detail": "[]"
+    },
+    {
+      "group": "pdf",
+      "name": "page 36 has 50 numbers",
+      "pass": true,
+      "detail": "50"
+    },
+    {
+      "group": "pdf",
+      "name": "page 36 hk_industrial_construction_2016_2025.csv matches PDF",
+      "pass": true,
+      "detail": "[]"
+    },
+    {
+      "group": "pdf",
+      "name": "page 37 has 50 numbers",
+      "pass": true,
+      "detail": "50"
+    },
+    {
+      "group": "pdf",
+      "name": "page 37 hk_industrial_food_beverage_2016_2025.csv matches PDF",
+      "pass": true,
+      "detail": "[]"
+    },
+    {
+      "group": "pdf",
+      "name": "page 38 has 50 numbers",
+      "pass": true,
+      "detail": "50"
+    },
+    {
+      "group": "pdf",
+      "name": "page 38 hk_industrial_manufacturing_2016_2025.csv matches PDF",
+      "pass": true,
+      "detail": "[]"
+    },
+    {
+      "group": "pdf",
+      "name": "p38 has 60 numbers",
+      "pass": true,
+      "detail": "60"
+    },
+    {
+      "group": "pdf",
+      "name": "p38 accidents match CSV",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "pdf",
+      "name": "p38 rates match CSV",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "pdf",
+      "name": "p39 has 50 numbers",
+      "pass": true,
+      "detail": "50"
+    },
+    {
+      "group": "pdf",
+      "name": "p39 accidents matches CSV",
+      "pass": true,
+      "detail": "([10883.0, 11077.0, 10602.0, 9254.0, 7202.0, 8865.0, 7762.0, 8134.0, 7371.0, 6486.0], [10883.0, 11077.0, 10602.0, 9254.0, 7202.0, 8865.0, 7762.0, 8134.0, 7371.0, 6486.0])"
+    },
+    {
+      "group": "pdf",
+      "name": "p39 fatalities matches CSV",
+      "pass": true,
+      "detail": "([18.0, 29.0, 16.0, 22.0, 21.0, 25.0, 25.0, 24.0, 22.0, 22.0], [18.0, 29.0, 16.0, 22.0, 21.0, 25.0, 25.0, 24.0, 22.0, 22.0])"
+    },
+    {
+      "group": "pdf",
+      "name": "p39 employment matches CSV",
+      "pass": true,
+      "detail": "([635930.0, 645498.0, 643592.0, 626457.0, 581307.0, 584255.0, 576843.0, 590955.0, 598137.0, 581925.0], [635930.0, 645498.0, 643592.0, 626457.0, 581307.0, 584255.0, 576843.0, 590955.0, 598137.0, 581925.0])"
+    },
+    {
+      "group": "pdf",
+      "name": "p39 accident_rate_per_1000 matches CSV",
+      "pass": true,
+      "detail": "([17.1, 17.2, 16.5, 14.8, 12.4, 15.2, 13.5, 13.8, 12.3, 11.1], [17.1, 17.2, 16.5, 14.8, 12.4, 15.2, 13.5, 13.8, 12.3, 11.1])"
+    },
+    {
+      "group": "pdf",
+      "name": "p39 fatality_rate_per_1000 matches CSV",
+      "pass": true,
+      "detail": "([0.028, 0.045, 0.025, 0.035, 0.036, 0.043, 0.043, 0.041, 0.037, 0.038], [0.028, 0.045, 0.025, 0.035, 0.036, 0.043, 0.043, 0.041, 0.037, 0.038])"
+    },
+    {
+      "group": "pdf",
+      "name": "p40 20 numbers",
+      "pass": true,
+      "detail": "20"
+    },
+    {
+      "group": "pdf",
+      "name": "p40 injuries match CSV",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "pdf",
+      "name": "p40 injury rate match CSV",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "pdf",
+      "name": "p41 20 numbers",
+      "pass": true,
+      "detail": "20"
+    },
+    {
+      "group": "pdf",
+      "name": "p41 work fatalities match CSV",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "pdf",
+      "name": "p41 work fatality rate match CSV",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "pdf",
+      "name": "p42 23 disease rows",
+      "pass": true,
+      "detail": "23"
+    },
+    {
+      "group": "pdf",
+      "name": "p42 disease CSV 230 rows",
+      "pass": true,
+      "detail": "230"
+    },
+    {
+      "group": "pdf",
+      "name": "p42 all 230 disease cells match CSV",
+      "pass": true,
+      "detail": "0"
+    },
+    {
+      "group": "pdf",
+      "name": "p43 gas poisoning incidents 10 values parsed",
+      "pass": true,
+      "detail": "10"
+    },
+    {
+      "group": "pdf",
+      "name": "p43 gas incidents match CSV",
+      "pass": true,
+      "detail": "([6, 1, 3, 4, 1, 2, 2, 9, 10, 2], ['14 (6)', '1 (1)', '4 (3)', '17 (4)', '3 (1)', '5 (2)', '6 (2)', '23 (9)', '16 (10)', '3 (2)'])"
+    },
+    {
+      "group": "pdf2024",
+      "name": "p3 2024 edition right column matches panel 2024",
+      "pass": true,
+      "detail": "[]"
+    },
+    {
+      "group": "pdf2024",
+      "name": "p4 2024 edition right column matches panel 2024",
+      "pass": true,
+      "detail": "[]"
+    },
+    {
+      "group": "pdf2024",
+      "name": "p15 2024 edition right column matches panel 2024",
+      "pass": true,
+      "detail": "[]"
+    },
+    {
+      "group": "pdf2024",
+      "name": "p16 2024 edition right column matches panel 2024",
+      "pass": true,
+      "detail": "[]"
+    },
+    {
+      "group": "pdf2024",
+      "name": "p33 2024 edition right column matches panel 2024",
+      "pass": true,
+      "detail": "[]"
+    },
+    {
+      "group": "rate",
+      "name": "rate recheck panel 110 rows",
+      "pass": true,
+      "detail": "110"
+    },
+    {
+      "group": "rate",
+      "name": "all rows recompute with Decimal half-up",
+      "pass": true,
+      "detail": "(9, 9, [('2016', 'occupational_injury_rate_per_1000_total', 12.0, 11.9, '0'), ('2018', 'occupational_injury_rate_per_1000_nonfatal', 11.7, 11.8, '0'), ('2019', 'occupational_injury_rate_per_1000_total', 10.9, 10.8, '0'), ('2020', 'occupational_injury_rate_per_1000_total', 9.4, 9.3, '0'), ('2021', 'occupational_injury_rate_per_1000_total', 10.6, 10.5, '0')])"
+    },
+    {
+      "group": "rate",
+      "name": "occupational injury total matches 4/10 and nonfatal 7/10",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "rate",
+      "name": "work fatality 10/10 and industrial 20/20 and subindustry 60/60",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "employment",
+      "name": "40 quarterly rows",
+      "pass": true,
+      "detail": "40"
+    },
+    {
+      "group": "employment",
+      "name": "all 10 annual averages recomputed from quarters",
+      "pass": true,
+      "detail": "[]"
+    },
+    {
+      "group": "recon",
+      "name": "10 reconciliation rows",
+      "pass": true,
+      "detail": "10"
+    },
+    {
+      "group": "recon",
+      "name": "2023/2024/2025 exact closure",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "external",
+      "name": "9 benchmark rows",
+      "pass": true,
+      "detail": "9"
+    },
+    {
+      "group": "external",
+      "name": "Singapore values match frozen JSON",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "external",
+      "name": "Korea converted rates match frozen JSON",
+      "pass": true,
+      "detail": "(3.83, 9.9)"
+    },
+    {
+      "group": "external",
+      "name": "HK converted rates match report",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "external",
+      "name": "Eurostat HK probe recorded empty and ILO probe recorded failure",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "completeness",
+      "name": "all 19 CSV panels exist",
+      "pass": true,
+      "detail": "[]"
+    },
+    {
+      "group": "completeness",
+      "name": "results JSON headline 2025 matches panels",
+      "pass": true,
+      "detail": ""
+    }
+  ],
+  "pass": 58,
+  "fail": 0,
+  "total": 58
+}

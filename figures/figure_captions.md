@@ -1,0 +1,5 @@
+# Figure captions
+
+Figure 1. Three official work-related death counts and their difference, Hong Kong, 2016-2025. Panel A shows industrial accident deaths and work fatalities (left axis) and occupational injury deaths (right axis). Panel B shows work fatalities minus industrial accident deaths. Data are from the Labour Department Occupational Safety and Health Statistics 2025 (annual report pages 39 to 41) and the occupational fatality series in the 2025 bulletin.
+
+Figure 2. Industrial accident and death indices and occupational injury rate recomputation, Hong Kong, 2016-2025. Panel A shows industrial accidents, industrial accident deaths, and the industrial fatality rate indexed to 2016 = 100. Panel B compares the published occupational injury rate with recomputations using annual average employment as denominator and total injuries or non-fatal injuries as numerator. Published rate values are from the 2025 annual report page 40; employment values are from Census and Statistics Department quarterly reports.

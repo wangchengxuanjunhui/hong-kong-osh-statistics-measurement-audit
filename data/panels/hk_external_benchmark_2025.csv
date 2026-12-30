@@ -1,0 +1,10 @@
+economy,indicator,value,unit,year,source,scope_note
+Hong Kong,work_fatality_rate,0.011,per 1000 employees,2025,LD 2025 annual report p41 (p42 PDF),FIUO industrial undertakings plus OSHO workplaces
+Hong Kong,work_fatality_rate_per_100000,1.1,per 100000 employees,2025,LD 2025 annual report p41 converted x100,FIUO plus OSHO workplaces
+Hong Kong,industrial_fatality_rate_per_100000,3.8,per 100000 industrial workers,2025,LD 2025 annual report p39 converted x100,FIUO industrial undertakings only
+Hong Kong,occupational_injury_rate_per_100000,910.0,per 100000 employees,2025,LD 2025 annual report p40 converted x100,"ECO reported injuries over 3 days, all workplaces"
+Singapore,fatal_injury_rate_per_100000,0.96,per 100000 workers,2025,MOM WSH National Statistics 2025 via frozen stage1_sg_audit_quantities.json,"WSH report fatal injuries, all workplaces"
+Singapore,major_injury_rate_per_100000,15.7,per 100000 workers,2025,MOM WSH National Statistics 2025 via frozen stage1_sg_audit_quantities.json,"WSH report major injuries, excluding platform workers"
+Singapore,minor_injury_rate_new_per_100000,592.0,per 100000 workers,2025,MOM WSH National Statistics 2025 via frozen stage1_sg_audit_quantities.json,post-2021 WICA new definition
+Korea,accident_death_rate_per_100000,3.83,per 100000 insured workers,2025,2025 industrial accident summary via frozen stage1_kr_annual2025.json (0.383 per 10000),"establishment accident deaths, insured workers, excludes commuting and disease deaths"
+Korea,all_death_rate_per_100000,9.9,per 100000 insured workers,2025,2025 industrial accident summary via frozen stage1_kr_annual2025.json (0.99 per 10000),"all accident and disease deaths, insured workers"

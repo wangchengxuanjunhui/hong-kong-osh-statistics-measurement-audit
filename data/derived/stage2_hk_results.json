@@ -1,0 +1,1062 @@
+{
+  "generated_at": "2026-12-31",
+  "candidate": "round-030 candidate 1 Hong Kong Labour Department OSH statistics measurement audit",
+  "headline": {
+    "industrial_2025": {
+      "accidents": 6486,
+      "fatalities": 22,
+      "employment": 581925,
+      "acc_rate": 11.1,
+      "fat_rate": 0.038
+    },
+    "industrial_2016": {
+      "accidents": 10883,
+      "fatalities": 18,
+      "employment": 635930,
+      "acc_rate": 17.1,
+      "fat_rate": 0.028
+    },
+    "accidents_change_2016_2025_pct": -40.4,
+    "occupational_injuries_2025": {
+      "injuries": 26365,
+      "fatalities": 273,
+      "rate": 9.1
+    },
+    "occupational_injuries_2016": {
+      "injuries": 35768,
+      "rate": 11.9
+    },
+    "work_fatalities_2025": {
+      "count": 33,
+      "rate": 0.011
+    },
+    "diseases_2025": {
+      "total": 332,
+      "excluded_five": 309,
+      "residual_industry_table": 23
+    },
+    "diseases_2016": {
+      "total": 334
+    },
+    "three_death_counts_2025": {
+      "industrial_fatalities": 22,
+      "work_fatalities": 33,
+      "occupational_injury_fatalities": 273
+    }
+  },
+  "industrial_by_industry": [
+    {
+      "industry": "Manufacturing",
+      "accidents_2024": 743,
+      "fatalities_2024": 1,
+      "accidents_2025": 686,
+      "fatalities_2025": 0
+    },
+    {
+      "industry": "Manufacturing: Textiles",
+      "accidents_2024": 6,
+      "fatalities_2024": 0,
+      "accidents_2025": 2,
+      "fatalities_2025": 0
+    },
+    {
+      "industry": "Manufacturing: Wearing apparel",
+      "accidents_2024": 4,
+      "fatalities_2024": 0,
+      "accidents_2025": 1,
+      "fatalities_2025": 0
+    },
+    {
+      "industry": "Manufacturing: Electronics",
+      "accidents_2024": 8,
+      "fatalities_2024": 0,
+      "accidents_2025": 3,
+      "fatalities_2025": 0
+    },
+    {
+      "industry": "Manufacturing: Fabricated metal products",
+      "accidents_2024": 17,
+      "fatalities_2024": 0,
+      "accidents_2025": 26,
+      "fatalities_2025": 0
+    },
+    {
+      "industry": "Manufacturing: Rubber and plastics products",
+      "accidents_2024": 4,
+      "fatalities_2024": 0,
+      "accidents_2025": 3,
+      "fatalities_2025": 0
+    },
+    {
+      "industry": "Manufacturing: Shipbuilding and shiprepairing",
+      "accidents_2024": 9,
+      "fatalities_2024": 0,
+      "accidents_2025": 17,
+      "fatalities_2025": 0
+    },
+    {
+      "industry": "Manufacturing: Printing and reproduction of recorded media",
+      "accidents_2024": 21,
+      "fatalities_2024": 0,
+      "accidents_2025": 24,
+      "fatalities_2025": 0
+    },
+    {
+      "industry": "Manufacturing: Other Manufacturing Industries",
+      "accidents_2024": 674,
+      "fatalities_2024": 1,
+      "accidents_2025": 610,
+      "fatalities_2025": 0
+    },
+    {
+      "industry": "Construction",
+      "accidents_2024": 3037,
+      "fatalities_2024": 14,
+      "accidents_2025": 2425,
+      "fatalities_2025": 21
+    },
+    {
+      "industry": "Food and beverage services",
+      "accidents_2024": 3105,
+      "fatalities_2024": 0,
+      "accidents_2025": 2823,
+      "fatalities_2025": 0
+    },
+    {
+      "industry": "Other industries",
+      "accidents_2024": 486,
+      "fatalities_2024": 7,
+      "accidents_2025": 552,
+      "fatalities_2025": 1
+    },
+    {
+      "industry": "TOTAL",
+      "accidents_2024": 7371,
+      "fatalities_2024": 22,
+      "accidents_2025": 6486,
+      "fatalities_2025": 22
+    }
+  ],
+  "industrial_by_accident_type": [
+    {
+      "accident_type": "Trapped in or between objects",
+      "accidents_2024": 222,
+      "fatalities_2024": 5,
+      "accidents_2025": 202,
+      "fatalities_2025": 3
+    },
+    {
+      "accident_type": "Injured whilst lifting or carrying",
+      "accidents_2024": 1246,
+      "fatalities_2024": 0,
+      "accidents_2025": 1034,
+      "fatalities_2025": 0
+    },
+    {
+      "accident_type": "Slip, trip or fall on same level",
+      "accidents_2024": 2048,
+      "fatalities_2024": 0,
+      "accidents_2025": 1786,
+      "fatalities_2025": 0
+    },
+    {
+      "accident_type": "Fall of person from height",
+      "accidents_2024": 276,
+      "fatalities_2024": 5,
+      "accidents_2025": 278,
+      "fatalities_2025": 6
+    },
+    {
+      "accident_type": "Striking against fixed or stationary object",
+      "accidents_2024": 659,
+      "fatalities_2024": 0,
+      "accidents_2025": 532,
+      "fatalities_2025": 0
+    },
+    {
+      "accident_type": "Striking against or struck by moving object",
+      "accidents_2024": 660,
+      "fatalities_2024": 5,
+      "accidents_2025": 581,
+      "fatalities_2025": 2
+    },
+    {
+      "accident_type": "Stepping on object",
+      "accidents_2024": 56,
+      "fatalities_2024": 0,
+      "accidents_2025": 43,
+      "fatalities_2025": 0
+    },
+    {
+      "accident_type": "Exposure to or contact with harmful substance",
+      "accidents_2024": 71,
+      "fatalities_2024": 2,
+      "accidents_2025": 61,
+      "fatalities_2025": 0
+    },
+    {
+      "accident_type": "Contact with electricity or electric discharge",
+      "accidents_2024": 13,
+      "fatalities_2024": 0,
+      "accidents_2025": 5,
+      "fatalities_2025": 0
+    },
+    {
+      "accident_type": "Trapped by collapsing or overturning object",
+      "accidents_2024": 14,
+      "fatalities_2024": 0,
+      "accidents_2025": 21,
+      "fatalities_2025": 1
+    },
+    {
+      "accident_type": "Struck by falling object",
+      "accidents_2024": 139,
+      "fatalities_2024": 3,
+      "accidents_2025": 136,
+      "fatalities_2025": 3
+    },
+    {
+      "accident_type": "Struck by moving vehicle",
+      "accidents_2024": 43,
+      "fatalities_2024": 1,
+      "accidents_2025": 49,
+      "fatalities_2025": 0
+    },
+    {
+      "accident_type": "Contact with moving machinery or object being machined",
+      "accidents_2024": 355,
+      "fatalities_2024": 0,
+      "accidents_2025": 329,
+      "fatalities_2025": 1
+    },
+    {
+      "accident_type": "Drowning",
+      "accidents_2024": 1,
+      "fatalities_2024": 1,
+      "accidents_2025": 1,
+      "fatalities_2025": 1
+    },
+    {
+      "accident_type": "Exposure to fire",
+      "accidents_2024": 11,
+      "fatalities_2024": 0,
+      "accidents_2025": 4,
+      "fatalities_2025": 0
+    },
+    {
+      "accident_type": "Exposure to explosion",
+      "accidents_2024": 6,
+      "fatalities_2024": 0,
+      "accidents_2025": 1,
+      "fatalities_2025": 0
+    },
+    {
+      "accident_type": "Injured by hand tool",
+      "accidents_2024": 659,
+      "fatalities_2024": 0,
+      "accidents_2025": 583,
+      "fatalities_2025": 0
+    },
+    {
+      "accident_type": "Injured by fall of ground",
+      "accidents_2024": 0,
+      "fatalities_2024": 0,
+      "accidents_2025": 0,
+      "fatalities_2025": 0
+    },
+    {
+      "accident_type": "Asphyxiation",
+      "accidents_2024": 0,
+      "fatalities_2024": 0,
+      "accidents_2025": 4,
+      "fatalities_2025": 4
+    },
+    {
+      "accident_type": "Contact with hot surface or substance",
+      "accidents_2024": 773,
+      "fatalities_2024": 0,
+      "accidents_2025": 777,
+      "fatalities_2025": 0
+    },
+    {
+      "accident_type": "Injured by animal",
+      "accidents_2024": 22,
+      "fatalities_2024": 0,
+      "accidents_2025": 9,
+      "fatalities_2025": 0
+    },
+    {
+      "accident_type": "Injured in workplace violence",
+      "accidents_2024": 0,
+      "fatalities_2024": 0,
+      "accidents_2025": 0,
+      "fatalities_2025": 0
+    },
+    {
+      "accident_type": "Others",
+      "accidents_2024": 97,
+      "fatalities_2024": 0,
+      "accidents_2025": 50,
+      "fatalities_2025": 1
+    },
+    {
+      "accident_type": "TOTAL",
+      "accidents_2024": 7371,
+      "fatalities_2024": 22,
+      "accidents_2025": 6486,
+      "fatalities_2025": 22
+    }
+  ],
+  "occupational_injuries_by_industry": [
+    {
+      "industry_section": "Agriculture, forestry and fishing",
+      "injuries_2024": 27,
+      "fatalities_2024": 0,
+      "injuries_2025": 18,
+      "fatalities_2025": 0
+    },
+    {
+      "industry_section": "Mining and quarrying",
+      "injuries_2024": 0,
+      "fatalities_2024": 0,
+      "injuries_2025": 0,
+      "fatalities_2025": 0
+    },
+    {
+      "industry_section": "Manufacturing",
+      "injuries_2024": 988,
+      "fatalities_2024": 7,
+      "injuries_2025": 955,
+      "fatalities_2025": 12
+    },
+    {
+      "industry_section": "Electricity, gas and waste management",
+      "injuries_2024": 116,
+      "fatalities_2024": 1,
+      "injuries_2025": 119,
+      "fatalities_2025": 2
+    },
+    {
+      "industry_section": "Construction",
+      "injuries_2024": 3215,
+      "fatalities_2024": 51,
+      "injuries_2025": 2699,
+      "fatalities_2025": 51
+    },
+    {
+      "industry_section": "Import/export, wholesale and retail trades",
+      "injuries_2024": 2129,
+      "fatalities_2024": 22,
+      "injuries_2025": 1949,
+      "fatalities_2025": 19
+    },
+    {
+      "industry_section": "Transportation, storage, postal and courier services",
+      "injuries_2024": 3036,
+      "fatalities_2024": 38,
+      "injuries_2025": 2702,
+      "fatalities_2025": 35
+    },
+    {
+      "industry_section": "Accommodation and food services",
+      "injuries_2024": 4484,
+      "fatalities_2024": 18,
+      "injuries_2025": 4093,
+      "fatalities_2025": 17
+    },
+    {
+      "industry_section": "Information and communications",
+      "injuries_2024": 200,
+      "fatalities_2024": 1,
+      "injuries_2025": 168,
+      "fatalities_2025": 3
+    },
+    {
+      "industry_section": "Financing and insurance",
+      "injuries_2024": 270,
+      "fatalities_2024": 3,
+      "injuries_2025": 227,
+      "fatalities_2025": 1
+    },
+    {
+      "industry_section": "Real estate",
+      "injuries_2024": 2417,
+      "fatalities_2024": 27,
+      "injuries_2025": 2521,
+      "fatalities_2025": 30
+    },
+    {
+      "industry_section": "Professional and business services",
+      "injuries_2024": 4087,
+      "fatalities_2024": 44,
+      "injuries_2025": 3995,
+      "fatalities_2025": 47
+    },
+    {
+      "industry_section": "Public administration, and social and personal services",
+      "injuries_2024": 7441,
+      "fatalities_2024": 15,
+      "injuries_2025": 6718,
+      "fatalities_2025": 31
+    },
+    {
+      "industry_section": "Other industries",
+      "injuries_2024": 202,
+      "fatalities_2024": 5,
+      "injuries_2025": 201,
+      "fatalities_2025": 25
+    },
+    {
+      "industry_section": "TOTAL",
+      "injuries_2024": 28612,
+      "fatalities_2024": 232,
+      "injuries_2025": 26365,
+      "fatalities_2025": 273
+    }
+  ],
+  "occupational_injuries_by_accident_type": [
+    {
+      "accident_type": "Trapped in or between objects",
+      "injuries_2024": 818,
+      "fatalities_2024": 5,
+      "injuries_2025": 789,
+      "fatalities_2025": 4
+    },
+    {
+      "accident_type": "Injured whilst lifting or carrying",
+      "injuries_2024": 4942,
+      "fatalities_2024": 0,
+      "injuries_2025": 4228,
+      "fatalities_2025": 0
+    },
+    {
+      "accident_type": "Slip, trip or fall on same level",
+      "injuries_2024": 9962,
+      "fatalities_2024": 0,
+      "injuries_2025": 9406,
+      "fatalities_2025": 2
+    },
+    {
+      "accident_type": "Fall of person from height",
+      "injuries_2024": 794,
+      "fatalities_2024": 9,
+      "injuries_2025": 731,
+      "fatalities_2025": 8
+    },
+    {
+      "accident_type": "Striking against fixed or stationary object",
+      "injuries_2024": 1917,
+      "fatalities_2024": 0,
+      "injuries_2025": 1719,
+      "fatalities_2025": 0
+    },
+    {
+      "accident_type": "Striking against or struck by moving object",
+      "injuries_2024": 2327,
+      "fatalities_2024": 6,
+      "injuries_2025": 1981,
+      "fatalities_2025": 5
+    },
+    {
+      "accident_type": "Stepping on object",
+      "injuries_2024": 193,
+      "fatalities_2024": 0,
+      "injuries_2025": 159,
+      "fatalities_2025": 0
+    },
+    {
+      "accident_type": "Exposure to or contact with harmful substance",
+      "injuries_2024": 223,
+      "fatalities_2024": 2,
+      "injuries_2025": 212,
+      "fatalities_2025": 0
+    },
+    {
+      "accident_type": "Contact with electricity or electric discharge",
+      "injuries_2024": 31,
+      "fatalities_2024": 0,
+      "injuries_2025": 17,
+      "fatalities_2025": 1
+    },
+    {
+      "accident_type": "Trapped by collapsing or overturning object",
+      "injuries_2024": 35,
+      "fatalities_2024": 0,
+      "injuries_2025": 30,
+      "fatalities_2025": 1
+    },
+    {
+      "accident_type": "Struck by falling object",
+      "injuries_2024": 433,
+      "fatalities_2024": 4,
+      "injuries_2025": 392,
+      "fatalities_2025": 3
+    },
+    {
+      "accident_type": "Struck by moving vehicle",
+      "injuries_2024": 1286,
+      "fatalities_2024": 13,
+      "injuries_2025": 1194,
+      "fatalities_2025": 14
+    },
+    {
+      "accident_type": "Contact with moving machinery or object being machined",
+      "injuries_2024": 469,
+      "fatalities_2024": 0,
+      "injuries_2025": 434,
+      "fatalities_2025": 1
+    },
+    {
+      "accident_type": "Drowning",
+      "injuries_2024": 2,
+      "fatalities_2024": 2,
+      "injuries_2025": 1,
+      "fatalities_2025": 1
+    },
+    {
+      "accident_type": "Exposure to fire",
+      "injuries_2024": 19,
+      "fatalities_2024": 0,
+      "injuries_2025": 16,
+      "fatalities_2025": 0
+    },
+    {
+      "accident_type": "Exposure to explosion",
+      "injuries_2024": 11,
+      "fatalities_2024": 0,
+      "injuries_2025": 7,
+      "fatalities_2025": 0
+    },
+    {
+      "accident_type": "Injured by hand tool",
+      "injuries_2024": 1262,
+      "fatalities_2024": 0,
+      "injuries_2025": 1076,
+      "fatalities_2025": 1
+    },
+    {
+      "accident_type": "Injured by fall of ground",
+      "injuries_2024": 1,
+      "fatalities_2024": 0,
+      "injuries_2025": 0,
+      "fatalities_2025": 0
+    },
+    {
+      "accident_type": "Asphyxiation",
+      "injuries_2024": 0,
+      "fatalities_2024": 0,
+      "injuries_2025": 4,
+      "fatalities_2025": 4
+    },
+    {
+      "accident_type": "Contact with hot surface or substance",
+      "injuries_2024": 1156,
+      "fatalities_2024": 0,
+      "injuries_2025": 1109,
+      "fatalities_2025": 0
+    },
+    {
+      "accident_type": "Injured by animal",
+      "injuries_2024": 378,
+      "fatalities_2024": 0,
+      "injuries_2025": 401,
+      "fatalities_2025": 0
+    },
+    {
+      "accident_type": "Injured in workplace violence",
+      "injuries_2024": 865,
+      "fatalities_2024": 1,
+      "injuries_2025": 783,
+      "fatalities_2025": 0
+    },
+    {
+      "accident_type": "Others",
+      "injuries_2024": 1488,
+      "fatalities_2024": 190,
+      "injuries_2025": 1676,
+      "fatalities_2025": 228
+    },
+    {
+      "accident_type": "TOTAL",
+      "injuries_2024": 28612,
+      "fatalities_2024": 232,
+      "injuries_2025": 26365,
+      "fatalities_2025": 273
+    }
+  ],
+  "disease_detail_2025": [
+    {
+      "disease": "Occupational Deafness",
+      "cases_2024": 160,
+      "incidents_2024": 0,
+      "cases_2025": 186,
+      "incidents_2025": 0
+    },
+    {
+      "disease": "Silicosis",
+      "cases_2024": 79,
+      "incidents_2024": 0,
+      "cases_2025": 89,
+      "incidents_2025": 0
+    },
+    {
+      "disease": "Tenosynovitis of the Hand or Forearm",
+      "cases_2024": 18,
+      "incidents_2024": 0,
+      "cases_2025": 13,
+      "incidents_2025": 0
+    },
+    {
+      "disease": "Mesothelioma",
+      "cases_2024": 8,
+      "incidents_2024": 0,
+      "cases_2025": 22,
+      "incidents_2025": 0
+    },
+    {
+      "disease": "Tuberculosis",
+      "cases_2024": 3,
+      "incidents_2024": 0,
+      "cases_2025": 4,
+      "incidents_2025": 0
+    },
+    {
+      "disease": "Asbestosis",
+      "cases_2024": 3,
+      "incidents_2024": 0,
+      "cases_2025": 9,
+      "incidents_2025": 0
+    },
+    {
+      "disease": "Streptococcus suis Infection",
+      "cases_2024": 0,
+      "incidents_2024": 0,
+      "cases_2025": 1,
+      "incidents_2025": 0
+    },
+    {
+      "disease": "Compressed Air Illness",
+      "cases_2024": 1,
+      "incidents_2024": 0,
+      "cases_2025": 4,
+      "incidents_2025": 0
+    },
+    {
+      "disease": "Occupational Dermatitis",
+      "cases_2024": 1,
+      "incidents_2024": 0,
+      "cases_2025": 1,
+      "incidents_2025": 0
+    },
+    {
+      "disease": "Gas Poisoning",
+      "cases_2024": 16,
+      "incidents_2024": 10,
+      "cases_2025": 3,
+      "incidents_2025": 2
+    },
+    {
+      "disease": "Total",
+      "cases_2024": 289,
+      "incidents_2024": 0,
+      "cases_2025": 332,
+      "incidents_2025": 0
+    }
+  ],
+  "disease_trend_totals": {
+    "2016": 334,
+    "2017": 304,
+    "2018": 400,
+    "2019": 442,
+    "2020": 216,
+    "2021": 534,
+    "2022": 464,
+    "2023": 383,
+    "2024": 289,
+    "2025": 332
+  },
+  "disease_excluded_five": {
+    "2016": 252,
+    "2017": 250,
+    "2018": 350,
+    "2019": 394,
+    "2020": 193,
+    "2021": 493,
+    "2022": 439,
+    "2023": 359,
+    "2024": 266,
+    "2025": 309
+  },
+  "disease_reconciliation": [
+    {
+      "year": 2016,
+      "total_disease_cases": 334,
+      "excluded_five_cases": 252,
+      "residual_total_minus_excluded": 82,
+      "industry_table_total": null,
+      "match": null
+    },
+    {
+      "year": 2017,
+      "total_disease_cases": 304,
+      "excluded_five_cases": 250,
+      "residual_total_minus_excluded": 54,
+      "industry_table_total": null,
+      "match": null
+    },
+    {
+      "year": 2018,
+      "total_disease_cases": 400,
+      "excluded_five_cases": 350,
+      "residual_total_minus_excluded": 50,
+      "industry_table_total": null,
+      "match": null
+    },
+    {
+      "year": 2019,
+      "total_disease_cases": 442,
+      "excluded_five_cases": 394,
+      "residual_total_minus_excluded": 48,
+      "industry_table_total": null,
+      "match": null
+    },
+    {
+      "year": 2020,
+      "total_disease_cases": 216,
+      "excluded_five_cases": 193,
+      "residual_total_minus_excluded": 23,
+      "industry_table_total": null,
+      "match": null
+    },
+    {
+      "year": 2021,
+      "total_disease_cases": 534,
+      "excluded_five_cases": 493,
+      "residual_total_minus_excluded": 41,
+      "industry_table_total": null,
+      "match": null
+    },
+    {
+      "year": 2022,
+      "total_disease_cases": 464,
+      "excluded_five_cases": 439,
+      "residual_total_minus_excluded": 25,
+      "industry_table_total": null,
+      "match": null
+    },
+    {
+      "year": 2023,
+      "total_disease_cases": 383,
+      "excluded_five_cases": 359,
+      "residual_total_minus_excluded": 24,
+      "industry_table_total": 24,
+      "match": 1
+    },
+    {
+      "year": 2024,
+      "total_disease_cases": 289,
+      "excluded_five_cases": 266,
+      "residual_total_minus_excluded": 23,
+      "industry_table_total": 23,
+      "match": 1
+    },
+    {
+      "year": 2025,
+      "total_disease_cases": 332,
+      "excluded_five_cases": 309,
+      "residual_total_minus_excluded": 23,
+      "industry_table_total": 23,
+      "match": 1
+    }
+  ],
+  "disease_industry_code_set_note": "The 2016 edition page 33 lists disease codes 3, 8, 14, 16, 22, 40, 44 and 48, while the 2025 edition page 33 lists 3, 8, 14, 16 and 40, so the industry-table disease coverage changed across editions.",
+  "rate_recheck": {
+    "industrial_cells": 20,
+    "industrial_match": 20,
+    "subindustry_cells": 60,
+    "subindustry_match": 60,
+    "occupational_injury_total_match": 4,
+    "occupational_injury_nonfatal_match": 7,
+    "work_fatality_match": 10,
+    "occupational_injury_rows": [
+      {
+        "year": 2016,
+        "total_injuries": 35768,
+        "occupational_fatalities": 203,
+        "nonfatal_injuries": 35565,
+        "censtatd_annual_average": 2980819.5,
+        "published_injury_rate_per_1000": 11.9,
+        "total_over_avg": 11.9994,
+        "nonfatal_over_avg": 11.9313,
+        "round_total_1dp": 12.0,
+        "round_nonfatal_1dp": 11.9,
+        "match_total": 0,
+        "match_nonfatal": 1,
+        "implied_denominator_total": 3005714.3,
+        "implied_denominator_nonfatal": 2988655.5,
+        "implied_gap_total": 24894.8
+      },
+      {
+        "year": 2017,
+        "total_injuries": 35631,
+        "occupational_fatalities": 227,
+        "nonfatal_injuries": 35404,
+        "censtatd_annual_average": 3011132.75,
+        "published_injury_rate_per_1000": 11.8,
+        "total_over_avg": 11.8331,
+        "nonfatal_over_avg": 11.7577,
+        "round_total_1dp": 11.8,
+        "round_nonfatal_1dp": 11.8,
+        "match_total": 1,
+        "match_nonfatal": 1,
+        "implied_denominator_total": 3019576.3,
+        "implied_denominator_nonfatal": 3000339.0,
+        "implied_gap_total": 8443.5
+      },
+      {
+        "year": 2018,
+        "total_injuries": 35964,
+        "occupational_fatalities": 218,
+        "nonfatal_injuries": 35746,
+        "censtatd_annual_average": 3044780.5,
+        "published_injury_rate_per_1000": 11.8,
+        "total_over_avg": 11.8117,
+        "nonfatal_over_avg": 11.7401,
+        "round_total_1dp": 11.8,
+        "round_nonfatal_1dp": 11.7,
+        "match_total": 1,
+        "match_nonfatal": 0,
+        "implied_denominator_total": 3047796.6,
+        "implied_denominator_nonfatal": 3029322.0,
+        "implied_gap_total": 3016.1
+      },
+      {
+        "year": 2019,
+        "total_injuries": 32872,
+        "occupational_fatalities": 249,
+        "nonfatal_injuries": 32623,
+        "censtatd_annual_average": 3023600.75,
+        "published_injury_rate_per_1000": 10.8,
+        "total_over_avg": 10.8718,
+        "nonfatal_over_avg": 10.7895,
+        "round_total_1dp": 10.9,
+        "round_nonfatal_1dp": 10.8,
+        "match_total": 0,
+        "match_nonfatal": 1,
+        "implied_denominator_total": 3043703.7,
+        "implied_denominator_nonfatal": 3020648.1,
+        "implied_gap_total": 20103.0
+      },
+      {
+        "year": 2020,
+        "total_injuries": 27127,
+        "occupational_fatalities": 234,
+        "nonfatal_injuries": 26893,
+        "censtatd_annual_average": 2896948.75,
+        "published_injury_rate_per_1000": 9.3,
+        "total_over_avg": 9.364,
+        "nonfatal_over_avg": 9.2832,
+        "round_total_1dp": 9.4,
+        "round_nonfatal_1dp": 9.3,
+        "match_total": 0,
+        "match_nonfatal": 1,
+        "implied_denominator_total": 2916881.7,
+        "implied_denominator_nonfatal": 2891720.4,
+        "implied_gap_total": 19933.0
+      },
+      {
+        "year": 2021,
+        "total_injuries": 30448,
+        "occupational_fatalities": 263,
+        "nonfatal_injuries": 30185,
+        "censtatd_annual_average": 2885964.25,
+        "published_injury_rate_per_1000": 10.5,
+        "total_over_avg": 10.5504,
+        "nonfatal_over_avg": 10.4592,
+        "round_total_1dp": 10.6,
+        "round_nonfatal_1dp": 10.5,
+        "match_total": 0,
+        "match_nonfatal": 1,
+        "implied_denominator_total": 2899809.5,
+        "implied_denominator_nonfatal": 2874761.9,
+        "implied_gap_total": 13845.3
+      },
+      {
+        "year": 2022,
+        "total_injuries": 32026,
+        "occupational_fatalities": 266,
+        "nonfatal_injuries": 31760,
+        "censtatd_annual_average": 2860428.5,
+        "published_injury_rate_per_1000": 11.2,
+        "total_over_avg": 11.1962,
+        "nonfatal_over_avg": 11.1032,
+        "round_total_1dp": 11.2,
+        "round_nonfatal_1dp": 11.1,
+        "match_total": 1,
+        "match_nonfatal": 0,
+        "implied_denominator_total": 2859464.3,
+        "implied_denominator_nonfatal": 2835714.3,
+        "implied_gap_total": -964.2
+      },
+      {
+        "year": 2023,
+        "total_injuries": 29456,
+        "occupational_fatalities": 286,
+        "nonfatal_injuries": 29170,
+        "censtatd_annual_average": 2903929.5,
+        "published_injury_rate_per_1000": 10.1,
+        "total_over_avg": 10.1435,
+        "nonfatal_over_avg": 10.045,
+        "round_total_1dp": 10.1,
+        "round_nonfatal_1dp": 10.0,
+        "match_total": 1,
+        "match_nonfatal": 0,
+        "implied_denominator_total": 2916435.6,
+        "implied_denominator_nonfatal": 2888118.8,
+        "implied_gap_total": 12506.1
+      },
+      {
+        "year": 2024,
+        "total_injuries": 28612,
+        "occupational_fatalities": 232,
+        "nonfatal_injuries": 28380,
+        "censtatd_annual_average": 2895191.5,
+        "published_injury_rate_per_1000": 9.8,
+        "total_over_avg": 9.8826,
+        "nonfatal_over_avg": 9.8025,
+        "round_total_1dp": 9.9,
+        "round_nonfatal_1dp": 9.8,
+        "match_total": 0,
+        "match_nonfatal": 1,
+        "implied_denominator_total": 2919591.8,
+        "implied_denominator_nonfatal": 2895918.4,
+        "implied_gap_total": 24400.3
+      },
+      {
+        "year": 2025,
+        "total_injuries": 26365,
+        "occupational_fatalities": 273,
+        "nonfatal_injuries": 26092,
+        "censtatd_annual_average": 2879950.75,
+        "published_injury_rate_per_1000": 9.1,
+        "total_over_avg": 9.1547,
+        "nonfatal_over_avg": 9.0599,
+        "round_total_1dp": 9.2,
+        "round_nonfatal_1dp": 9.1,
+        "match_total": 0,
+        "match_nonfatal": 1,
+        "implied_denominator_total": 2897252.7,
+        "implied_denominator_nonfatal": 2867252.7,
+        "implied_gap_total": 17302.0
+      }
+    ]
+  },
+  "external_benchmark": [
+    {
+      "economy": "Hong Kong",
+      "indicator": "work_fatality_rate",
+      "value": 0.011,
+      "unit": "per 1000 employees",
+      "year": 2025,
+      "source": "LD 2025 annual report p41 (p42 PDF)",
+      "scope_note": "FIUO industrial undertakings plus OSHO workplaces"
+    },
+    {
+      "economy": "Hong Kong",
+      "indicator": "work_fatality_rate_per_100000",
+      "value": 1.1,
+      "unit": "per 100000 employees",
+      "year": 2025,
+      "source": "LD 2025 annual report p41 converted x100",
+      "scope_note": "FIUO plus OSHO workplaces"
+    },
+    {
+      "economy": "Hong Kong",
+      "indicator": "industrial_fatality_rate_per_100000",
+      "value": 3.8,
+      "unit": "per 100000 industrial workers",
+      "year": 2025,
+      "source": "LD 2025 annual report p39 converted x100",
+      "scope_note": "FIUO industrial undertakings only"
+    },
+    {
+      "economy": "Hong Kong",
+      "indicator": "occupational_injury_rate_per_100000",
+      "value": 910.0,
+      "unit": "per 100000 employees",
+      "year": 2025,
+      "source": "LD 2025 annual report p40 converted x100",
+      "scope_note": "ECO reported injuries over 3 days, all workplaces"
+    },
+    {
+      "economy": "Singapore",
+      "indicator": "fatal_injury_rate_per_100000",
+      "value": 0.96,
+      "unit": "per 100000 workers",
+      "year": 2025,
+      "source": "MOM WSH National Statistics 2025 via frozen stage1_sg_audit_quantities.json",
+      "scope_note": "WSH report fatal injuries, all workplaces"
+    },
+    {
+      "economy": "Singapore",
+      "indicator": "major_injury_rate_per_100000",
+      "value": 15.7,
+      "unit": "per 100000 workers",
+      "year": 2025,
+      "source": "MOM WSH National Statistics 2025 via frozen stage1_sg_audit_quantities.json",
+      "scope_note": "WSH report major injuries, excluding platform workers"
+    },
+    {
+      "economy": "Singapore",
+      "indicator": "minor_injury_rate_new_per_100000",
+      "value": 592.0,
+      "unit": "per 100000 workers",
+      "year": 2025,
+      "source": "MOM WSH National Statistics 2025 via frozen stage1_sg_audit_quantities.json",
+      "scope_note": "post-2021 WICA new definition"
+    },
+    {
+      "economy": "Korea",
+      "indicator": "accident_death_rate_per_100000",
+      "value": 3.83,
+      "unit": "per 100000 insured workers",
+      "year": 2025,
+      "source": "2025 industrial accident summary via frozen stage1_kr_annual2025.json (0.383 per 10000)",
+      "scope_note": "establishment accident deaths, insured workers, excludes commuting and disease deaths"
+    },
+    {
+      "economy": "Korea",
+      "indicator": "all_death_rate_per_100000",
+      "value": 9.9,
+      "unit": "per 100000 insured workers",
+      "year": 2025,
+      "source": "2025 industrial accident summary via frozen stage1_kr_annual2025.json (0.99 per 10000)",
+      "scope_note": "all accident and disease deaths, insured workers"
+    }
+  ],
+  "eurostat_probe": {
+    "probed_at": "2026-12-31",
+    "endpoint": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/hsw_n2_01?format=JSON&lang=EN&geo=HK&time=2023",
+    "http_status": 200,
+    "geo_hk_dimension_size": 0,
+    "value": {},
+    "conclusion": "Eurostat ESAW hsw_n2_01 returns no Hong Kong cells (geo dimension size 0); ESAW does not cover Hong Kong.",
+    "be_control_status": 200,
+    "be_control_geo_hk_dimension_size": null,
+    "be_control_note": "geo=BE&time=2023 returned 200 with 18359 bytes, confirming API works and HK is simply absent."
+  },
+  "ilo_probe": {
+    "probed_at": "2026-12-31",
+    "attempts": [
+      {
+        "url": "https://sdmx.ilo.org/rest/data/ILO,DF_INJ_FATAL_SEX_RT,1.0/HKG.?startPeriod=2015&endPeriod=2025&format=jsondata",
+        "result": "timeout after 25 seconds"
+      },
+      {
+        "url": "https://rplumber.ilo.org/data/indicator/?id=INJ_FATAL_SEX_RT_A&ref_area=HKG&format=.json",
+        "result": "HTTP 400"
+      }
+    ],
+    "conclusion": "ILOSTAT HKG series not obtained in single probe; no retry loop. Neighbouring-economy frozen official series used instead."
+  }
+}

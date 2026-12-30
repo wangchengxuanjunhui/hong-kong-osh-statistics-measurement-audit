@@ -1,0 +1,130 @@
+{
+  "generated_at": "2026-12-31",
+  "n_files": 31,
+  "files": {
+    "hk_censtatd_employment_quarterly_2016_2025.csv": {
+      "bytes": 2553,
+      "sha256": "5c32cccda543d440863a47a774ba3af0a98d39a5b5a76083b24dc61c563fe6cd"
+    },
+    "hk_disease_exclusion_reconciliation_2016_2025.csv": {
+      "bytes": 302,
+      "sha256": "94cd543fd34a4488b91f77e2fa06248d49436eea189e86b3c8ca0c4ab3468068"
+    },
+    "hk_external_benchmark_2025.csv": {
+      "bytes": 1698,
+      "sha256": "9a5e6ffc76edfc15ab0549c41756b878f864090da8203a0c693d3d406d31f353"
+    },
+    "hk_industrial_annual_2016_2025.csv": {
+      "bytes": 579,
+      "sha256": "731ee13a317ec89c91621c3405e6d09cfc77a001fe3afb268d3c2758e2e779bd"
+    },
+    "hk_industrial_by_accident_type_2024_2025.csv": {
+      "bytes": 1413,
+      "sha256": "759b1a8422356dd7290b136a255af25e35951738349fb8dc80744d3cf6e6b1cb"
+    },
+    "hk_industrial_by_industry_2024_2025.csv": {
+      "bytes": 830,
+      "sha256": "4be6ef04fc0deaea50586872bb9818cb59b50e592c97fefacf9c4ff1dbfc2d6e"
+    },
+    "hk_industrial_construction_2016_2025.csv": {
+      "bytes": 590,
+      "sha256": "4f0c6f4bcbeab113554e523799718779f09e031f105bf242a7cd31695d068498"
+    },
+    "hk_industrial_food_beverage_2016_2025.csv": {
+      "bytes": 546,
+      "sha256": "495b56c57c997ca074f3cf3ff3f70ad8ca266ad5155773a9d6b2b534c7587ec2"
+    },
+    "hk_industrial_major_industries_2016_2025.csv": {
+      "bytes": 1555,
+      "sha256": "12262e305d1b0748d684c1ba86044af72f8885ce14950cb2e84b5b3eb2d88eda"
+    },
+    "hk_industrial_manufacturing_2016_2025.csv": {
+      "bytes": 547,
+      "sha256": "7bc2b2bee5ab021c5f0068ce8c17bd976b966941c5848fb147f8a5133043abc3"
+    },
+    "hk_occupational_diseases_2025_detail.csv": {
+      "bytes": 565,
+      "sha256": "3e41d6bec7b6f8909c8c1a2bfda6136de47ae0b67aca26aa4a57b85ff3e198df"
+    },
+    "hk_occupational_diseases_by_industry_2024_2025.csv": {
+      "bytes": 1228,
+      "sha256": "e55e44b6c26e1afb07c862da3b8185ad2ab56416d8fabc24035e9337a4c27fde"
+    },
+    "hk_occupational_diseases_by_type_2016_2025.csv": {
+      "bytes": 11731,
+      "sha256": "252c1d46773d01bcaa92100e9f8a02be7b8737d6645c3ce531a1ed28e1b89bf6"
+    },
+    "hk_occupational_fatalities_2016_2025.csv": {
+      "bytes": 657,
+      "sha256": "0d7a4fc41092d448ad264d8331614455982ee8aa8307a4dfe836736ce4ca47e8"
+    },
+    "hk_occupational_injuries_annual_2016_2025.csv": {
+      "bytes": 388,
+      "sha256": "b85e307b5dfa5307f32650422a33150a26504b1dde0e1d048b7cbc43682fc666"
+    },
+    "hk_occupational_injuries_by_accident_type_2024_2025.csv": {
+      "bytes": 1475,
+      "sha256": "410f0a06f0c86cbb4e26252025efd20bcc28000a6659e93c1b573145449ff9d3"
+    },
+    "hk_occupational_injuries_by_industry_2024_2025.csv": {
+      "bytes": 996,
+      "sha256": "9a63235c8d57c41bf14ff3a98400bce01b3102bb82ec6a407ad5b081c165a797"
+    },
+    "hk_rate_recheck_2016_2025.csv": {
+      "bytes": 10219,
+      "sha256": "517b2b48aaada186356f1f3b055a8113da5c4eceb0f8180a400a920847bf677b"
+    },
+    "hk_work_fatalities_2016_2025.csv": {
+      "bytes": 366,
+      "sha256": "8daba36a27458bd305d4da4b9593ffce965ce9798d3beb6a920b0a3330654797"
+    },
+    "stage2_hk_check.json": {
+      "bytes": 20199,
+      "sha256": "15c0e9bc0f0008c72cb2a328692cf0348d0cde5add0329f6f6f90b54a50951e5"
+    },
+    "stage2_hk_gates_log.json": {
+      "bytes": 5364,
+      "sha256": "3f717e01f218c50c2e3241362a602ea893274ebf4ecd6f74232660a1d7df8792"
+    },
+    "stage2_hk_results.json": {
+      "bytes": 30463,
+      "sha256": "5dca6ee692631bdda4f0e6bc3339fb0c41925b9bf9f4c8644f4566e01ce9f98f"
+    },
+    "stage2_hk_source_manifest.json": {
+      "bytes": 2668,
+      "sha256": "e865f7705be4f22c1a1e3690de74155a4ae4ad19b0b79f974f576c6596a42df7"
+    },
+    "stage2_hk_verify.json": {
+      "bytes": 9130,
+      "sha256": "8f7e3ece993d3e2eecb212eeaae06717431f4d74bb4f70accec186c084ed5191"
+    },
+    "分析计划.md": {
+      "bytes": 10390,
+      "sha256": "59d67d7488e56194503dcafca2886d5fccb4631fb8c1d9927a4bd2ba45c69871"
+    },
+    "数字对账.md": {
+      "bytes": 6200,
+      "sha256": "f36d5cb3423253c3fcb366db9c5f8f92bd1d4799eb14c12b8b2552c14e6ea2f0"
+    },
+    "数据字典.md": {
+      "bytes": 9842,
+      "sha256": "c65c21d21928b55459bba1fccc396798e2686a1e6ec74a8876b93da06637dce5"
+    },
+    "稳健性与外部对照.md": {
+      "bytes": 6291,
+      "sha256": "d2bdbb8dd47ba3e6a639902899ab74f26e8beb32d854afa383cf379c86bf16cb"
+    },
+    "结果.md": {
+      "bytes": 12812,
+      "sha256": "8980c644ebd75193365855c21294f94fbbcf10f13c620520759d5dfa6b20d4e0"
+    },
+    "阶段2_香港劳工处职业安全及健康统计测量审计_面板与复核记录_20261231.md": {
+      "bytes": 3810,
+      "sha256": "a716b959b5b59f44d86e4427cf98bd404f05974f4f1f27a9804b0bfa82809f1e"
+    },
+    "阶段2判定.md": {
+      "bytes": 2872,
+      "sha256": "a59fe9175e3d03a1df4cf472d206cb64ea79d5444f77da363a3597a00e250086"
+    }
+  }
+}

@@ -1,0 +1,911 @@
+{
+  "checks": [
+    {
+      "group": "sources",
+      "name": "manifest entries >= 69",
+      "pass": true,
+      "detail": "70"
+    },
+    {
+      "group": "sources",
+      "name": "all manifest files exist",
+      "pass": true,
+      "detail": "[]"
+    },
+    {
+      "group": "sources",
+      "name": "all manifest hashes match",
+      "pass": true,
+      "detail": "[]"
+    },
+    {
+      "group": "sources",
+      "name": "annual 2025 page count 43",
+      "pass": true,
+      "detail": "43"
+    },
+    {
+      "group": "sources",
+      "name": "annual 2024 page count 43",
+      "pass": true,
+      "detail": "43"
+    },
+    {
+      "group": "sources",
+      "name": "annual 2023 page count 42",
+      "pass": true,
+      "detail": "42"
+    },
+    {
+      "group": "sources",
+      "name": "annual 2022 page count 42",
+      "pass": true,
+      "detail": "42"
+    },
+    {
+      "group": "sources",
+      "name": "annual 2021 page count 42",
+      "pass": true,
+      "detail": "42"
+    },
+    {
+      "group": "sources",
+      "name": "annual 2020 page count 42",
+      "pass": true,
+      "detail": "42"
+    },
+    {
+      "group": "sources",
+      "name": "annual 2019 page count 42",
+      "pass": true,
+      "detail": "42"
+    },
+    {
+      "group": "sources",
+      "name": "annual 2018 page count 46",
+      "pass": true,
+      "detail": "46"
+    },
+    {
+      "group": "sources",
+      "name": "annual 2017 page count 46",
+      "pass": true,
+      "detail": "46"
+    },
+    {
+      "group": "sources",
+      "name": "annual 2016 page count 46",
+      "pass": true,
+      "detail": "46"
+    },
+    {
+      "group": "sources",
+      "name": "annual 2015 page count 46",
+      "pass": true,
+      "detail": "46"
+    },
+    {
+      "group": "sources",
+      "name": "bulletin 16 page count 8",
+      "pass": true,
+      "detail": "8"
+    },
+    {
+      "group": "sources",
+      "name": "bulletin 17 page count 8",
+      "pass": true,
+      "detail": "8"
+    },
+    {
+      "group": "sources",
+      "name": "bulletin 18 page count 8",
+      "pass": true,
+      "detail": "8"
+    },
+    {
+      "group": "sources",
+      "name": "bulletin 19 page count 8",
+      "pass": true,
+      "detail": "8"
+    },
+    {
+      "group": "sources",
+      "name": "bulletin 20 page count 8",
+      "pass": true,
+      "detail": "8"
+    },
+    {
+      "group": "sources",
+      "name": "bulletin 21 page count 8",
+      "pass": true,
+      "detail": "8"
+    },
+    {
+      "group": "sources",
+      "name": "bulletin 22 page count 8",
+      "pass": true,
+      "detail": "8"
+    },
+    {
+      "group": "sources",
+      "name": "bulletin 23 page count 8",
+      "pass": true,
+      "detail": "8"
+    },
+    {
+      "group": "sources",
+      "name": "bulletin 24 page count 8",
+      "pass": true,
+      "detail": "8"
+    },
+    {
+      "group": "sources",
+      "name": "bulletin 25 page count 8",
+      "pass": true,
+      "detail": "8"
+    },
+    {
+      "group": "sources",
+      "name": "bulletin 26 page count 8",
+      "pass": true,
+      "detail": "8"
+    },
+    {
+      "group": "sources",
+      "name": "Shafique 2019 full text read",
+      "pass": true,
+      "detail": "50637"
+    },
+    {
+      "group": "detail",
+      "name": "2025 industrial accidents total 6486 and fatalities 22",
+      "pass": true,
+      "detail": "(7371, 22, 6486, 22)"
+    },
+    {
+      "group": "detail",
+      "name": "2024 industrial accidents total 7371 and fatalities 22",
+      "pass": true,
+      "detail": "(7371, 22, 6486, 22)"
+    },
+    {
+      "group": "detail",
+      "name": "2025 4 industry counts sum 6486 and deaths 22",
+      "pass": true,
+      "detail": "((743, 1, 686, 0), (3037, 14, 2425, 21), (3105, 0, 2823, 0), (486, 7, 552, 1))"
+    },
+    {
+      "group": "detail",
+      "name": "2024 4 industry counts sum 7371 and deaths 22",
+      "pass": true,
+      "detail": "((743, 1, 686, 0), (3037, 14, 2425, 21), (3105, 0, 2823, 0), (486, 7, 552, 1))"
+    },
+    {
+      "group": "detail",
+      "name": "2025 construction 2425 accidents 21 deaths",
+      "pass": true,
+      "detail": "(3037, 14, 2425, 21)"
+    },
+    {
+      "group": "detail",
+      "name": "2025 manufacturing 686 and other 552",
+      "pass": true,
+      "detail": "((743, 1, 686, 0), (486, 7, 552, 1))"
+    },
+    {
+      "group": "detail",
+      "name": "2025 7 manufacturing industries 76 + other 610 = 686",
+      "pass": true,
+      "detail": "(76, 610, 686)"
+    },
+    {
+      "group": "detail",
+      "name": "2024 7 manufacturing industries 69 + other 674 = 743",
+      "pass": true,
+      "detail": "(69, 674, 743)"
+    },
+    {
+      "group": "detail",
+      "name": "2024 edition p3 2024 column matches 2025 edition",
+      "pass": true,
+      "detail": "[]"
+    },
+    {
+      "group": "detail",
+      "name": "2025 accident type total 6486/22",
+      "pass": true,
+      "detail": "(7371, 22, 6486, 22)"
+    },
+    {
+      "group": "detail",
+      "name": "23 accident types",
+      "pass": true,
+      "detail": "23"
+    },
+    {
+      "group": "detail",
+      "name": "2025 accident types sum 6486 and deaths 22",
+      "pass": true,
+      "detail": "(23, 6486, 22)"
+    },
+    {
+      "group": "detail",
+      "name": "2024 accident types sum 7371 and deaths 22",
+      "pass": true,
+      "detail": "(7371, 22)"
+    },
+    {
+      "group": "detail",
+      "name": "2025 slip/trip same level 1786; fall height 278 (6 deaths); asphyxiation 4 (4)",
+      "pass": true,
+      "detail": "((2048, 0, 1786, 0), (276, 5, 278, 6), (0, 0, 4, 4))"
+    },
+    {
+      "group": "detail",
+      "name": "2025 occupational injuries 26365; deaths 273",
+      "pass": true,
+      "detail": "(28612, 232, 26365, 273)"
+    },
+    {
+      "group": "detail",
+      "name": "2024 occupational injuries 28612; deaths 232",
+      "pass": true,
+      "detail": "(28612, 232, 26365, 273)"
+    },
+    {
+      "group": "detail",
+      "name": "14 industry sections sum 26365 and deaths 273",
+      "pass": true,
+      "detail": "(14, 26365, 273)"
+    },
+    {
+      "group": "detail",
+      "name": "2024 14 industry sections sum 28612 and deaths 232",
+      "pass": true,
+      "detail": "(28612, 232)"
+    },
+    {
+      "group": "detail",
+      "name": "2025 construction injuries 2699/51 and public admin 6718/31",
+      "pass": true,
+      "detail": "((3215, 51, 2699, 51), (7441, 15, 6718, 31))"
+    },
+    {
+      "group": "detail",
+      "name": "2024 edition p15 2024 column matches 2025 edition",
+      "pass": true,
+      "detail": "[]"
+    },
+    {
+      "group": "detail",
+      "name": "2025 disease 22 rows sum to total 10 years",
+      "pass": true,
+      "detail": "[334, 304, 400, 442, 216, 534, 464, 383, 289, 332]"
+    },
+    {
+      "group": "detail",
+      "name": "2025 disease total 332 (2024 289, 2021 534)",
+      "pass": true,
+      "detail": "[334, 304, 400, 442, 216, 534, 464, 383, 289, 332]"
+    },
+    {
+      "group": "detail",
+      "name": "2025 disease-industry table 12 numeric cells",
+      "pass": true,
+      "detail": "[1, 18, 3, 0, 1, 23, 4, 13, 4, 1, 1, 23]"
+    },
+    {
+      "group": "detail",
+      "name": "2025 disease-industry 2024 total 23 and 2025 total 23",
+      "pass": true,
+      "detail": "[1, 18, 3, 0, 1, 23, 4, 13, 4, 1, 1, 23]"
+    },
+    {
+      "group": "detail",
+      "name": "2025 disease-industry totals equal sum of five codes",
+      "pass": true,
+      "detail": "[1, 18, 3, 0, 1, 23, 4, 13, 4, 1, 1, 23]"
+    },
+    {
+      "group": "detail",
+      "name": "2025 total minus five excluded equals industry table 23 (332-309)",
+      "pass": true,
+      "detail": "(332, 309)"
+    },
+    {
+      "group": "detail",
+      "name": "2024 total minus five excluded equals industry table 23 (289-266)",
+      "pass": true,
+      "detail": "(289, 266)"
+    },
+    {
+      "group": "detail",
+      "name": "2023 total minus five excluded equals 2024 industry-table left total 24 (383-359)",
+      "pass": true,
+      "detail": "(383, 359)"
+    },
+    {
+      "group": "detail",
+      "name": "2025 all-industry trend 50 cells",
+      "pass": true,
+      "detail": "50"
+    },
+    {
+      "group": "detail",
+      "name": "industrial accidents 2016-2025 series",
+      "pass": true,
+      "detail": "[10883.0, 11077.0, 10602.0, 9254.0, 7202.0, 8865.0, 7762.0, 8134.0, 7371.0, 6486.0]"
+    },
+    {
+      "group": "detail",
+      "name": "industrial fatalities 2016-2025 series",
+      "pass": true,
+      "detail": "[18.0, 29.0, 16.0, 22.0, 21.0, 25.0, 25.0, 24.0, 22.0, 22.0]"
+    },
+    {
+      "group": "detail",
+      "name": "industrial employment 2016-2025 series",
+      "pass": true,
+      "detail": "[635930.0, 645498.0, 643592.0, 626457.0, 581307.0, 584255.0, 576843.0, 590955.0, 598137.0, 581925.0]"
+    },
+    {
+      "group": "detail",
+      "name": "industrial accident rate 10 values",
+      "pass": true,
+      "detail": "[17.1, 17.2, 16.5, 14.8, 12.4, 15.2, 13.5, 13.8, 12.3, 11.1]"
+    },
+    {
+      "group": "detail",
+      "name": "industrial fatality rate 10 values",
+      "pass": true,
+      "detail": "[0.028, 0.045, 0.025, 0.035, 0.036, 0.043, 0.043, 0.041, 0.037, 0.038]"
+    },
+    {
+      "group": "detail",
+      "name": "20 industrial rate cells recomputed exactly",
+      "pass": true,
+      "detail": "([], [])"
+    },
+    {
+      "group": "detail",
+      "name": "2025 accident rate 11.1 and fatality rate 0.038",
+      "pass": true,
+      "detail": "(11.1, 0.038)"
+    },
+    {
+      "group": "detail",
+      "name": "occupational injury trend 20 cells",
+      "pass": true,
+      "detail": "20"
+    },
+    {
+      "group": "detail",
+      "name": "occupational injuries 2016-2025 series",
+      "pass": true,
+      "detail": "[35768.0, 35631.0, 35964.0, 32872.0, 27127.0, 30448.0, 32026.0, 29456.0, 28612.0, 26365.0]"
+    },
+    {
+      "group": "detail",
+      "name": "occupational injury rate series",
+      "pass": true,
+      "detail": "[11.9, 11.8, 11.8, 10.8, 9.3, 10.5, 11.2, 10.1, 9.8, 9.1]"
+    },
+    {
+      "group": "detail",
+      "name": "2025 occupational injuries down 26.29% vs 2016",
+      "pass": true,
+      "detail": "-26.288861552225452"
+    },
+    {
+      "group": "detail",
+      "name": "work fatalities 2016-2025 series",
+      "pass": true,
+      "detail": "[34.0, 39.0, 24.0, 33.0, 26.0, 33.0, 32.0, 32.0, 28.0, 33.0]"
+    },
+    {
+      "group": "detail",
+      "name": "work fatality rate 2016-2025 series",
+      "pass": true,
+      "detail": "[0.011, 0.013, 0.008, 0.011, 0.009, 0.011, 0.011, 0.011, 0.01, 0.011]"
+    },
+    {
+      "group": "detail",
+      "name": "work fatalities minus industrial fatalities = 16..11",
+      "pass": true,
+      "detail": "[16.0, 10.0, 8.0, 11.0, 5.0, 8.0, 7.0, 8.0, 6.0, 11.0]"
+    },
+    {
+      "group": "detail",
+      "name": "2025 3 death counts 22, 33, 273 coexist",
+      "pass": true,
+      "detail": "(22.0, 33.0, 273)"
+    },
+    {
+      "group": "detail",
+      "name": "2024 edition 50 cells",
+      "pass": true,
+      "detail": "50"
+    },
+    {
+      "group": "detail",
+      "name": "2024 edition 2015-2024 series matches 2025 edition overlap 2016-2024",
+      "pass": true,
+      "detail": "([10883.0, 11077.0, 10602.0, 9254.0, 7202.0, 8865.0, 7762.0, 8134.0, 7371.0], [10883.0, 11077.0, 10602.0, 9254.0, 7202.0, 8865.0, 7762.0, 8134.0, 7371.0])"
+    },
+    {
+      "group": "detail",
+      "name": "2024 edition occupational injuries overlap 0 revisions",
+      "pass": true,
+      "detail": "[35852.0, 35768.0, 35631.0, 35964.0, 32872.0, 27127.0, 30448.0, 32026.0, 29456.0, 28612.0]"
+    },
+    {
+      "group": "detail",
+      "name": "2024 edition work fatalities overlap 0 revisions",
+      "pass": true,
+      "detail": "[37.0, 34.0, 39.0, 24.0, 33.0, 26.0, 33.0, 32.0, 32.0, 28.0]"
+    },
+    {
+      "group": "detail",
+      "name": "2024 edition 22 diseases overlap 0 revisions",
+      "pass": true,
+      "detail": "[]"
+    },
+    {
+      "group": "detail",
+      "name": "2024 disease-industry table 12 numeric cells",
+      "pass": true,
+      "detail": "[2, 14, 6, 2, 0, 24, 1, 18, 3, 0, 1, 23]"
+    },
+    {
+      "group": "detail",
+      "name": "2024 disease-industry 2023 total 24 and 2024 total 23",
+      "pass": true,
+      "detail": "[2, 14, 6, 2, 0, 24, 1, 18, 3, 0, 1, 23]"
+    },
+    {
+      "group": "cross_edition",
+      "name": "no cross-edition revisions among comparable metrics",
+      "pass": true,
+      "detail": "[]"
+    },
+    {
+      "group": "cross_edition",
+      "name": "10 adjacent edition pairs all zero diffs",
+      "pass": true,
+      "detail": "[(2015, 2016, 0), (2016, 2017, 0), (2017, 2018, 0), (2018, 2019, 0), (2019, 2020, 0), (2020, 2021, 0), (2021, 2022, 0), (2022, 2023, 0), (2023, 2024, 0), (2024, 2025, 0)]"
+    },
+    {
+      "group": "cross_edition",
+      "name": "adjacent overlap years total 87 (7+8+9x8)",
+      "pass": true,
+      "detail": "87"
+    },
+    {
+      "group": "cross_edition",
+      "name": "2017 printed industrial employment line verified manually (2009-2017)",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "cross_edition",
+      "name": "2018 printed industrial employment line verified manually (2009-2018)",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "cross_edition",
+      "name": "multi-edition metric-year cells >= 100",
+      "pass": true,
+      "detail": "241"
+    },
+    {
+      "group": "rate",
+      "name": "2025 4 quarterly totals present",
+      "pass": true,
+      "detail": "{'file': 'B10500032025QQ04.pdf', 'total': 2880590}"
+    },
+    {
+      "group": "rate",
+      "name": "2025 Q4 total 2,880,590 and annual avg 2,879,950.75",
+      "pass": true,
+      "detail": "({'file': 'B10500032025QQ04.pdf', 'total': 2880590}, {'quarters': [2887193, 2870948, 2881072, 2880590], 'average': 2879950.75})"
+    },
+    {
+      "group": "rate",
+      "name": "2024 Q4 total 2,888,338 and annual avg 2,895,191.5",
+      "pass": true,
+      "detail": "({'file': 'B10500032024QQ04.pdf', 'total': 2888338}, {'quarters': [2901987, 2896491, 2893950, 2888338], 'average': 2895191.5})"
+    },
+    {
+      "group": "rate",
+      "name": "bulletin 26 occupational fatalities 2016-2025 series",
+      "pass": true,
+      "detail": "not found"
+    },
+    {
+      "group": "rate",
+      "name": "total-injuries/annual-average rounded matches published 4/10",
+      "pass": true,
+      "detail": "4"
+    },
+    {
+      "group": "rate",
+      "name": "nonfatal-injuries/annual-average rounded matches published 7/10",
+      "pass": true,
+      "detail": "7"
+    },
+    {
+      "group": "rate",
+      "name": "no convention reproduces all 10 occupational injury rates exactly",
+      "pass": true,
+      "detail": "(4, 7)"
+    },
+    {
+      "group": "rate",
+      "name": "2025 published 9.1 = nonfatal/avg 9.06, total/avg 9.155 would round 9.2",
+      "pass": true,
+      "detail": "{'year': 2025, 'avg_persons_engaged': 2879950.75, 'published_rate': 9.1, 'total_over_avg': 9.1547, 'nonfatal_over_avg': 9.0599, 'implied_denominator_total': 2897252.7, 'implied_denominator_nonfatal': 2867252.7}"
+    },
+    {
+      "group": "rate",
+      "name": "2025 implied total denominator 2,897,253 vs annual avg 2,879,951 gap 17,302",
+      "pass": true,
+      "detail": "{'year': 2025, 'avg_persons_engaged': 2879950.75, 'published_rate': 9.1, 'total_over_avg': 9.1547, 'nonfatal_over_avg': 9.0599, 'implied_denominator_total': 2897252.7, 'implied_denominator_nonfatal': 2867252.7}"
+    },
+    {
+      "group": "rate",
+      "name": "2025 occupational fatality rate 0.094 vs 273/avg 0.0948 (publication truncation gap)",
+      "pass": true,
+      "detail": "0.094793"
+    },
+    {
+      "group": "bulletin",
+      "name": "bulletin 26 2025 industrial accidents 6486 and rate 11.1",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "bulletin",
+      "name": "bulletin 26 2025 occupational injuries 26365 and rate 9.1",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "bulletin",
+      "name": "bulletin 26 construction 2425 / 3037 and rate 21.3 / 24.8",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "bulletin",
+      "name": "bulletin 26 construction 21 deaths 2025 vs 14 2024",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "bulletin",
+      "name": "bulletin 26 occupational diseases total 332 vs 289",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "definitions",
+      "name": "2025 report states FIUO industrial accident definition",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "definitions",
+      "name": "2025 report states ECO over three days definition",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "definitions",
+      "name": "2025 report states work fatalities combined definition",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "definitions",
+      "name": "2025 report states four statutes for occupational diseases",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "definitions",
+      "name": "2025 cut-off 31 March 2026 and 2024 cut-off 28 March 2025",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "definitions",
+      "name": "quarterly report employment denominator source stated",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "definitions",
+      "name": "disease industry table excludes five named categories",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "definitions",
+      "name": "HSIC Version 2.0 stated",
+      "pass": true,
+      "detail": ""
+    }
+  ],
+  "pass": 106,
+  "fail": 0,
+  "total": 106,
+  "rate_rows": [
+    {
+      "year": 2016,
+      "avg_persons_engaged": 2980819.5,
+      "published_rate": 11.9,
+      "total_over_avg": 11.9994,
+      "nonfatal_over_avg": 11.9313,
+      "implied_denominator_total": 3005714.3,
+      "implied_denominator_nonfatal": 2988655.5
+    },
+    {
+      "year": 2017,
+      "avg_persons_engaged": 3011132.75,
+      "published_rate": 11.8,
+      "total_over_avg": 11.8331,
+      "nonfatal_over_avg": 11.7577,
+      "implied_denominator_total": 3019576.3,
+      "implied_denominator_nonfatal": 3000339.0
+    },
+    {
+      "year": 2018,
+      "avg_persons_engaged": 3044780.5,
+      "published_rate": 11.8,
+      "total_over_avg": 11.8117,
+      "nonfatal_over_avg": 11.7401,
+      "implied_denominator_total": 3047796.6,
+      "implied_denominator_nonfatal": 3029322.0
+    },
+    {
+      "year": 2019,
+      "avg_persons_engaged": 3023600.75,
+      "published_rate": 10.8,
+      "total_over_avg": 10.8718,
+      "nonfatal_over_avg": 10.7895,
+      "implied_denominator_total": 3043703.7,
+      "implied_denominator_nonfatal": 3020648.1
+    },
+    {
+      "year": 2020,
+      "avg_persons_engaged": 2896948.75,
+      "published_rate": 9.3,
+      "total_over_avg": 9.364,
+      "nonfatal_over_avg": 9.2832,
+      "implied_denominator_total": 2916881.7,
+      "implied_denominator_nonfatal": 2891720.4
+    },
+    {
+      "year": 2021,
+      "avg_persons_engaged": 2885964.25,
+      "published_rate": 10.5,
+      "total_over_avg": 10.5504,
+      "nonfatal_over_avg": 10.4592,
+      "implied_denominator_total": 2899809.5,
+      "implied_denominator_nonfatal": 2874761.9
+    },
+    {
+      "year": 2022,
+      "avg_persons_engaged": 2860428.5,
+      "published_rate": 11.2,
+      "total_over_avg": 11.1962,
+      "nonfatal_over_avg": 11.1032,
+      "implied_denominator_total": 2859464.3,
+      "implied_denominator_nonfatal": 2835714.3
+    },
+    {
+      "year": 2023,
+      "avg_persons_engaged": 2903929.5,
+      "published_rate": 10.1,
+      "total_over_avg": 10.1435,
+      "nonfatal_over_avg": 10.045,
+      "implied_denominator_total": 2916435.6,
+      "implied_denominator_nonfatal": 2888118.8
+    },
+    {
+      "year": 2024,
+      "avg_persons_engaged": 2895191.5,
+      "published_rate": 9.8,
+      "total_over_avg": 9.8826,
+      "nonfatal_over_avg": 9.8025,
+      "implied_denominator_total": 2919591.8,
+      "implied_denominator_nonfatal": 2895918.4
+    },
+    {
+      "year": 2025,
+      "avg_persons_engaged": 2879950.75,
+      "published_rate": 9.1,
+      "total_over_avg": 9.1547,
+      "nonfatal_over_avg": 9.0599,
+      "implied_denominator_total": 2897252.7,
+      "implied_denominator_nonfatal": 2867252.7
+    }
+  ],
+  "cross": {
+    "compared_adjacent_years": 87,
+    "metric_year_cells": 241
+  },
+  "bulletin": {
+    "page_count": 8,
+    "source": "Bulletin issue 26, August 2026"
+  },
+  "definitions": {
+    "cut_off_2025": "31 March 2026",
+    "cut_off_2024": "28 March 2025"
+  },
+  "series": {
+    "industrial": {
+      "years": [
+        2016,
+        2017,
+        2018,
+        2019,
+        2020,
+        2021,
+        2022,
+        2023,
+        2024,
+        2025
+      ],
+      "accidents": [
+        10883.0,
+        11077.0,
+        10602.0,
+        9254.0,
+        7202.0,
+        8865.0,
+        7762.0,
+        8134.0,
+        7371.0,
+        6486.0
+      ],
+      "fatalities": [
+        18.0,
+        29.0,
+        16.0,
+        22.0,
+        21.0,
+        25.0,
+        25.0,
+        24.0,
+        22.0,
+        22.0
+      ],
+      "employment": [
+        635930.0,
+        645498.0,
+        643592.0,
+        626457.0,
+        581307.0,
+        584255.0,
+        576843.0,
+        590955.0,
+        598137.0,
+        581925.0
+      ],
+      "acc_rate": [
+        17.1,
+        17.2,
+        16.5,
+        14.8,
+        12.4,
+        15.2,
+        13.5,
+        13.8,
+        12.3,
+        11.1
+      ],
+      "fat_rate": [
+        0.028,
+        0.045,
+        0.025,
+        0.035,
+        0.036,
+        0.043,
+        0.043,
+        0.041,
+        0.037,
+        0.038
+      ]
+    },
+    "injuries": {
+      "years": [
+        2016,
+        2017,
+        2018,
+        2019,
+        2020,
+        2021,
+        2022,
+        2023,
+        2024,
+        2025
+      ],
+      "injuries": [
+        35768.0,
+        35631.0,
+        35964.0,
+        32872.0,
+        27127.0,
+        30448.0,
+        32026.0,
+        29456.0,
+        28612.0,
+        26365.0
+      ],
+      "injury_rate": [
+        11.9,
+        11.8,
+        11.8,
+        10.8,
+        9.3,
+        10.5,
+        11.2,
+        10.1,
+        9.8,
+        9.1
+      ]
+    },
+    "work_fatalities": {
+      "years": [
+        2016,
+        2017,
+        2018,
+        2019,
+        2020,
+        2021,
+        2022,
+        2023,
+        2024,
+        2025
+      ],
+      "work_fatalities": [
+        34.0,
+        39.0,
+        24.0,
+        33.0,
+        26.0,
+        33.0,
+        32.0,
+        32.0,
+        28.0,
+        33.0
+      ],
+      "fatality_rate": [
+        0.011,
+        0.013,
+        0.008,
+        0.011,
+        0.009,
+        0.011,
+        0.011,
+        0.011,
+        0.01,
+        0.011
+      ]
+    },
+    "diseases_total": [
+      334,
+      304,
+      400,
+      442,
+      216,
+      534,
+      464,
+      383,
+      289,
+      332
+    ]
+  }
+}

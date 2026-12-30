@@ -1,0 +1,829 @@
+{
+  "checks": [
+    {
+      "group": "p4",
+      "name": "13 data rows",
+      "pass": true,
+      "detail": "13"
+    },
+    {
+      "group": "p4",
+      "name": "2024 total 7371/22, 2025 total 6486/22",
+      "pass": true,
+      "detail": "(7371, 22, 6486, 22)"
+    },
+    {
+      "group": "p4",
+      "name": "2025 four sectors sum 6486 deaths 22",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "p4",
+      "name": "2024 four sectors sum 7371 deaths 22",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "p4",
+      "name": "2025 seven selected manufacturing 76 + other 610 = 686",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "p4",
+      "name": "2024 seven selected manufacturing 69 + other 674 = 743",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "p4",
+      "name": "2024 edition 2024 column matches 2025 edition left column",
+      "pass": true,
+      "detail": "[]"
+    },
+    {
+      "group": "p5",
+      "name": "24 rows (23 types + TOTAL)",
+      "pass": true,
+      "detail": "24"
+    },
+    {
+      "group": "p5",
+      "name": "2025 total 6486/22 and 2024 total 7371/22",
+      "pass": true,
+      "detail": "(7371, 22, 6486, 22)"
+    },
+    {
+      "group": "p5",
+      "name": "2025 23 types sum 6486/22",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "p5",
+      "name": "2024 23 types sum 7371/22",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "p5",
+      "name": "2025 slip 1786, fall 278/6, asphyxiation 4/4",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "p5",
+      "name": "2024 edition 2024 column matches 2025 edition left column",
+      "pass": true,
+      "detail": "[]"
+    },
+    {
+      "group": "p16",
+      "name": "15 rows (14 sections + TOTAL)",
+      "pass": true,
+      "detail": "15"
+    },
+    {
+      "group": "p16",
+      "name": "2025 total 26365/273 and 2024 total 28612/232",
+      "pass": true,
+      "detail": "(28612, 232, 26365, 273)"
+    },
+    {
+      "group": "p16",
+      "name": "2025 14 sections sum 26365/273",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "p16",
+      "name": "2024 14 sections sum 28612/232",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "p16",
+      "name": "2025 construction 2699/51 and public admin 6718/31",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "p16",
+      "name": "2024 edition 2024 column matches 2025 edition left column",
+      "pass": true,
+      "detail": "[]"
+    },
+    {
+      "group": "p17",
+      "name": "24 rows (23 types + TOTAL)",
+      "pass": true,
+      "detail": "24"
+    },
+    {
+      "group": "p17",
+      "name": "2025 total 26365/273 and 2024 total 28612/232",
+      "pass": true,
+      "detail": "(28612, 232, 26365, 273)"
+    },
+    {
+      "group": "p17",
+      "name": "2025 23 types sum 26365/273",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "p17",
+      "name": "2024 23 types sum 28612/232",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "p17",
+      "name": "2025 others 1676/228, violence 783, slip 9406/2",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "p17",
+      "name": "2024 edition 2024 column matches 2025 edition left column",
+      "pass": true,
+      "detail": "[]"
+    },
+    {
+      "group": "p34",
+      "name": "15 rows (14 sections + Total)",
+      "pass": true,
+      "detail": "15"
+    },
+    {
+      "group": "p34",
+      "name": "row Agriculture, forestry and fishing has 12 cells",
+      "pass": true,
+      "detail": "12"
+    },
+    {
+      "group": "p34",
+      "name": "row Mining and quarrying has 12 cells",
+      "pass": true,
+      "detail": "12"
+    },
+    {
+      "group": "p34",
+      "name": "row Manufacturing has 12 cells",
+      "pass": true,
+      "detail": "12"
+    },
+    {
+      "group": "p34",
+      "name": "row Electricity, gas and waste management has 12 cells",
+      "pass": true,
+      "detail": "12"
+    },
+    {
+      "group": "p34",
+      "name": "row Construction has 12 cells",
+      "pass": true,
+      "detail": "12"
+    },
+    {
+      "group": "p34",
+      "name": "row Import/export, wholesale and retail trades has 12 cells",
+      "pass": true,
+      "detail": "12"
+    },
+    {
+      "group": "p34",
+      "name": "row Transportation, storage, postal and courier services has 12 cells",
+      "pass": true,
+      "detail": "12"
+    },
+    {
+      "group": "p34",
+      "name": "row Accommodation and food services has 12 cells",
+      "pass": true,
+      "detail": "12"
+    },
+    {
+      "group": "p34",
+      "name": "row Information and communications has 12 cells",
+      "pass": true,
+      "detail": "12"
+    },
+    {
+      "group": "p34",
+      "name": "row Financing and insurance has 12 cells",
+      "pass": true,
+      "detail": "12"
+    },
+    {
+      "group": "p34",
+      "name": "row Real estate has 12 cells",
+      "pass": true,
+      "detail": "12"
+    },
+    {
+      "group": "p34",
+      "name": "row Professional and business services has 12 cells",
+      "pass": true,
+      "detail": "12"
+    },
+    {
+      "group": "p34",
+      "name": "row Public administration, and social and personal services has 12 cells",
+      "pass": true,
+      "detail": "12"
+    },
+    {
+      "group": "p34",
+      "name": "row Other industries has 12 cells",
+      "pass": true,
+      "detail": "12"
+    },
+    {
+      "group": "p34",
+      "name": "row Total has 12 cells",
+      "pass": true,
+      "detail": "12"
+    },
+    {
+      "group": "p34",
+      "name": "2024 total 23 and 2025 total 23",
+      "pass": true,
+      "detail": "[1, 18, 3, 0, 1, 23, 4, 13, 4, 1, 1, 23]"
+    },
+    {
+      "group": "p34",
+      "name": "2025 five codes sum 23 and 2024 five codes sum 23",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "p34",
+      "name": "2024 code column 0 sums to total",
+      "pass": true,
+      "detail": "(1, 1)"
+    },
+    {
+      "group": "p34",
+      "name": "2024 code column 1 sums to total",
+      "pass": true,
+      "detail": "(18, 18)"
+    },
+    {
+      "group": "p34",
+      "name": "2024 code column 2 sums to total",
+      "pass": true,
+      "detail": "(3, 3)"
+    },
+    {
+      "group": "p34",
+      "name": "2024 code column 3 sums to total",
+      "pass": true,
+      "detail": "(0, 0)"
+    },
+    {
+      "group": "p34",
+      "name": "2024 code column 4 sums to total",
+      "pass": true,
+      "detail": "(1, 1)"
+    },
+    {
+      "group": "p34",
+      "name": "2025 code column 0 sums to total",
+      "pass": true,
+      "detail": "(4, 4)"
+    },
+    {
+      "group": "p34",
+      "name": "2025 code column 1 sums to total",
+      "pass": true,
+      "detail": "(13, 13)"
+    },
+    {
+      "group": "p34",
+      "name": "2025 code column 2 sums to total",
+      "pass": true,
+      "detail": "(4, 4)"
+    },
+    {
+      "group": "p34",
+      "name": "2025 code column 3 sums to total",
+      "pass": true,
+      "detail": "(1, 1)"
+    },
+    {
+      "group": "p34",
+      "name": "2025 code column 4 sums to total",
+      "pass": true,
+      "detail": "(1, 1)"
+    },
+    {
+      "group": "p34",
+      "name": "2024 edition 2024 column matches 2025 edition left column",
+      "pass": true,
+      "detail": "[]"
+    },
+    {
+      "group": "p34",
+      "name": "2024 edition 2023 total 24",
+      "pass": true,
+      "detail": "[2, 14, 6, 2, 0, 24]"
+    },
+    {
+      "group": "p35",
+      "name": "11 rows (10 diseases + Total)",
+      "pass": true,
+      "detail": "11"
+    },
+    {
+      "group": "p35",
+      "name": "2024 total 289, 2025 total 332",
+      "pass": true,
+      "detail": "(289, 0, 332, 0)"
+    },
+    {
+      "group": "p35",
+      "name": "2025 ten listed types sum 332",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "p35",
+      "name": "2025 deafness 186, silicosis 89, mesothelioma 22, gas 3/2",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "p43",
+      "name": "23 rows (22 diseases + Total)",
+      "pass": true,
+      "detail": "23"
+    },
+    {
+      "group": "p43",
+      "name": "row Compressed Air Illness has 10 cells",
+      "pass": true,
+      "detail": "10"
+    },
+    {
+      "group": "p43",
+      "name": "row Tenosynovitis of the Hand or Forearm has 10 cells",
+      "pass": true,
+      "detail": "10"
+    },
+    {
+      "group": "p43",
+      "name": "row Carpal Tunnel Syndrome has 10 cells",
+      "pass": true,
+      "detail": "10"
+    },
+    {
+      "group": "p43",
+      "name": "row Beat Knee has 10 cells",
+      "pass": true,
+      "detail": "10"
+    },
+    {
+      "group": "p43",
+      "name": "row Tuberculosis has 10 cells",
+      "pass": true,
+      "detail": "10"
+    },
+    {
+      "group": "p43",
+      "name": "row Streptococcus suis Infection has 10 cells",
+      "pass": true,
+      "detail": "10"
+    },
+    {
+      "group": "p43",
+      "name": "row Cadmium Poisoning has 10 cells",
+      "pass": true,
+      "detail": "10"
+    },
+    {
+      "group": "p43",
+      "name": "row Occupational Dermatitis has 10 cells",
+      "pass": true,
+      "detail": "10"
+    },
+    {
+      "group": "p43",
+      "name": "row Poisoning by Halogen Derivatives of Hydrocarbons of the Aliphatic Series has 10 cells",
+      "pass": true,
+      "detail": "10"
+    },
+    {
+      "group": "p43",
+      "name": "row Inflammation or Ulceration of the Mucous Membrane of the Upper Respiratory Passages or Mouth produced by Dust, Liquid or Vapour has 10 cells",
+      "pass": true,
+      "detail": "10"
+    },
+    {
+      "group": "p43",
+      "name": "row Brucellosis has 10 cells",
+      "pass": true,
+      "detail": "10"
+    },
+    {
+      "group": "p43",
+      "name": "row Phosphorous Poisoning has 10 cells",
+      "pass": true,
+      "detail": "10"
+    },
+    {
+      "group": "p43",
+      "name": "row Leptospirosis has 10 cells",
+      "pass": true,
+      "detail": "10"
+    },
+    {
+      "group": "p43",
+      "name": "row Avian chlamydiosis has 10 cells",
+      "pass": true,
+      "detail": "10"
+    },
+    {
+      "group": "p43",
+      "name": "row Occupational Asthma has 10 cells",
+      "pass": true,
+      "detail": "10"
+    },
+    {
+      "group": "p43",
+      "name": "row Silicosis has 10 cells",
+      "pass": true,
+      "detail": "10"
+    },
+    {
+      "group": "p43",
+      "name": "row Asbestosis has 10 cells",
+      "pass": true,
+      "detail": "10"
+    },
+    {
+      "group": "p43",
+      "name": "row Mesothelioma has 10 cells",
+      "pass": true,
+      "detail": "10"
+    },
+    {
+      "group": "p43",
+      "name": "row Occupational Deafness has 10 cells",
+      "pass": true,
+      "detail": "10"
+    },
+    {
+      "group": "p43",
+      "name": "row Legionnaires' Disease has 10 cells",
+      "pass": true,
+      "detail": "10"
+    },
+    {
+      "group": "p43",
+      "name": "row Gas Poisoning has 10 cells",
+      "pass": true,
+      "detail": "10"
+    },
+    {
+      "group": "p43",
+      "name": "row Mercury Poisoning has 10 cells",
+      "pass": true,
+      "detail": "10"
+    },
+    {
+      "group": "p43",
+      "name": "row Total has 10 cells",
+      "pass": true,
+      "detail": "10"
+    },
+    {
+      "group": "p43",
+      "name": "2025 total 332, 2024 289, 2021 534",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "p43",
+      "name": "2016 22 diseases sum to total 334",
+      "pass": true,
+      "detail": "334"
+    },
+    {
+      "group": "p43",
+      "name": "2017 22 diseases sum to total 304",
+      "pass": true,
+      "detail": "304"
+    },
+    {
+      "group": "p43",
+      "name": "2018 22 diseases sum to total 400",
+      "pass": true,
+      "detail": "400"
+    },
+    {
+      "group": "p43",
+      "name": "2019 22 diseases sum to total 442",
+      "pass": true,
+      "detail": "442"
+    },
+    {
+      "group": "p43",
+      "name": "2020 22 diseases sum to total 216",
+      "pass": true,
+      "detail": "216"
+    },
+    {
+      "group": "p43",
+      "name": "2021 22 diseases sum to total 534",
+      "pass": true,
+      "detail": "534"
+    },
+    {
+      "group": "p43",
+      "name": "2022 22 diseases sum to total 464",
+      "pass": true,
+      "detail": "464"
+    },
+    {
+      "group": "p43",
+      "name": "2023 22 diseases sum to total 383",
+      "pass": true,
+      "detail": "383"
+    },
+    {
+      "group": "p43",
+      "name": "2024 22 diseases sum to total 289",
+      "pass": true,
+      "detail": "289"
+    },
+    {
+      "group": "p43",
+      "name": "2025 22 diseases sum to total 332",
+      "pass": true,
+      "detail": "332"
+    },
+    {
+      "group": "p43",
+      "name": "gas poisoning 2025 cases 3 incidents 2",
+      "pass": true,
+      "detail": "(3, 2)"
+    },
+    {
+      "group": "p43",
+      "name": "2024 edition 2024 column matches 2025 edition 2024 column",
+      "pass": true,
+      "detail": "[]"
+    },
+    {
+      "group": "trend",
+      "name": "p36-38 each 5 rows x 10 years",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "trend",
+      "name": "p39 6 rows x 10, p40 5 rows x 10",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "trend",
+      "name": "p41/p42 each 2 rows x 10",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "trend",
+      "name": "construction 2025 accidents 2425 fatalities 21",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "trend",
+      "name": "food 2025 accidents 2823 fatalities 0",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "trend",
+      "name": "manufacturing 2025 accidents 686 fatalities 0",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "trend",
+      "name": "p36-38 2025 match p4 2025",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "trend",
+      "name": "p39 matches p36-38 accidents and rates",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "trend",
+      "name": "p40 industrial 2025 6486/22 and 2016 10883/18",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "trend",
+      "name": "p40 2025 matches p4 total 2025",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "trend",
+      "name": "p41 2025 injuries 26365 rate 9.1; 2016 35768 rate 11.9",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "trend",
+      "name": "p42 work fatalities 2016-2025",
+      "pass": true,
+      "detail": "[34, 39, 24, 33, 26, 33, 32, 32, 28, 33]"
+    },
+    {
+      "group": "trend",
+      "name": "p42 2025 work fatalities 33 rate 0.011",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "employment",
+      "name": "40 quarters 2016Q1-2025Q4",
+      "pass": true,
+      "detail": "40"
+    },
+    {
+      "group": "employment",
+      "name": "private and civil_service split available for 2016-2022 28 quarters",
+      "pass": true,
+      "detail": "28"
+    },
+    {
+      "group": "employment",
+      "name": "2016 annual average",
+      "pass": true,
+      "detail": "([2973305, 2973164, 2980424, 2996385], 2980819.5)"
+    },
+    {
+      "group": "employment",
+      "name": "2017 annual average",
+      "pass": true,
+      "detail": "([3004190, 2999301, 3012797, 3028243], 3011132.75)"
+    },
+    {
+      "group": "employment",
+      "name": "2018 annual average",
+      "pass": true,
+      "detail": "([3038841, 3042875, 3044361, 3053045], 3044780.5)"
+    },
+    {
+      "group": "employment",
+      "name": "2019 annual average",
+      "pass": true,
+      "detail": "([3049174, 3038989, 3008957, 2997283], 3023600.75)"
+    },
+    {
+      "group": "employment",
+      "name": "2020 annual average",
+      "pass": true,
+      "detail": "([2941974, 2896312, 2884250, 2865259], 2896948.75)"
+    },
+    {
+      "group": "employment",
+      "name": "2021 annual average",
+      "pass": true,
+      "detail": "([2868263, 2884187, 2891920, 2899487], 2885964.25)"
+    },
+    {
+      "group": "employment",
+      "name": "2022 annual average",
+      "pass": true,
+      "detail": "([2856772, 2848372, 2860903, 2875667], 2860428.5)"
+    },
+    {
+      "group": "employment",
+      "name": "2023 annual average",
+      "pass": true,
+      "detail": "([2893459, 2911015, 2915866, 2895378], 2903929.5)"
+    },
+    {
+      "group": "employment",
+      "name": "2024 annual average",
+      "pass": true,
+      "detail": "([2901987, 2896491, 2893950, 2888338], 2895191.5)"
+    },
+    {
+      "group": "employment",
+      "name": "2025 annual average",
+      "pass": true,
+      "detail": "([2887193, 2870948, 2881072, 2880590], 2879950.75)"
+    },
+    {
+      "group": "employment",
+      "name": "2025 average 2,879,950.75",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "rate",
+      "name": "industrial 20 rate cells match rounding",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "rate",
+      "name": "subindustry 60 rate cells match rounding",
+      "pass": true,
+      "detail": "[]"
+    },
+    {
+      "group": "rate",
+      "name": "bulletin 26 occupational fatalities series present",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "rate",
+      "name": "occupational injury rate total/avg matches 4/10",
+      "pass": true,
+      "detail": "4"
+    },
+    {
+      "group": "rate",
+      "name": "occupational injury rate nonfatal/avg matches 7/10",
+      "pass": true,
+      "detail": "7"
+    },
+    {
+      "group": "rate",
+      "name": "occupational injury rate not fully reproducible by either convention",
+      "pass": true,
+      "detail": "(4, 7)"
+    },
+    {
+      "group": "rate",
+      "name": "2025 total 26365/avg = 9.1547 publishes 9.1 (nonfatal 9.0599)",
+      "pass": true,
+      "detail": "{'year': 2025, 'total_injuries': 26365, 'occupational_fatalities': 273, 'nonfatal_injuries': 26092, 'censtatd_annual_average': 2879950.75, 'published_injury_rate_per_1000': 9.1, 'total_over_avg': 9.1547, 'nonfatal_over_avg': 9.0599, 'round_total_1dp': 9.2, 'round_nonfatal_1dp': 9.1, 'match_total': 0, 'match_nonfatal': 1, 'implied_denominator_total': 2897252.7, 'implied_denominator_nonfatal': 2867252.7, 'implied_gap_total': 17302.0}"
+    },
+    {
+      "group": "rate",
+      "name": "work fatality rate 10/10 matches annual average",
+      "pass": true,
+      "detail": "[]"
+    },
+    {
+      "group": "disease",
+      "name": "2025 332-309=23 industry table",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "disease",
+      "name": "2024 289-266=23 industry table",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "disease",
+      "name": "2023 383-359=24 industry table",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "external",
+      "name": "Singapore 2025 fatal 36 rate 0.96 and major 586 rate 15.7",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "external",
+      "name": "Korea 2025 accident death rate 0.383 per 10000",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "external",
+      "name": "Eurostat ESAW HK probe recorded as empty",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "sources",
+      "name": "annual_2025 and annual_2024 hashes match stage1 manifest",
+      "pass": true,
+      "detail": ""
+    }
+  ],
+  "pass": 137,
+  "fail": 0,
+  "total": 137
+}

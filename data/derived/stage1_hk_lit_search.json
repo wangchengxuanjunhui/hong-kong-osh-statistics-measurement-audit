@@ -1,0 +1,55 @@
+{
+  "date": "2026-12-31",
+  "tool": "paper_search/paper_get (OpenAlex, Crossref, PubMed; DBLP returned browser check; Semantic Scholar not used due rate limit)",
+  "queries": [
+    {"q": "Hong Kong occupational safety and health statistics measurement audit", "answered": ["OpenAlex", "Crossref", "PubMed"], "unanswered": ["DBLP (browser check)"], "key_hits": ["Chu 1999 thesis DOI 10.5353/th_b3196581", "Robson & Bigelow 2010 audit measurement review DOI 10.1007/bf03403844"]},
+    {"q": "Hong Kong work-related injuries fatalities surveillance Labour Department", "answered": ["Crossref", "PubMed"], "unanswered": ["DBLP (browser check)", "OpenAlex (429 rate limit)"], "key_hits": ["Lai et al. 2007 work-related crushing injuries DOI 10.1177/102490790701400105"]},
+    {"q": "Hong Kong construction occupational accidents statistics reporting", "answered": ["OpenAlex", "Crossref", "PubMed"], "unanswered": ["DBLP (browser check)"], "key_hits": ["Shafique & Rafiq 2019 DOI 10.3390/app9102069", "Rowlinson 2019 DOI 10.31705/wcs.2019.28", "Cao et al. 2025 DOI 10.1186/s12889-025-21583-0"]},
+    {"q": "occupational injury surveillance data quality completeness official statistics audit", "answered": ["OpenAlex", "Crossref"], "unanswered": ["DBLP (browser check)"], "key_hits": ["Zhang 2023 audit sampling DOI 10.37830/sjs.2023.1.05", "Ueland 1990 hospital surveillance missing reports DOI 10.1016/0376-6349(90)90111-8", "Wiatrowski 2014 completeness DOI 10.21916/mlr.2014.24"]},
+    {"q": "work accident statistics revisions reporting cutoff denominator reproducibility", "answered": ["OpenAlex", "Crossref"], "unanswered": ["DBLP (browser check)"], "key_hits": ["no direct Hong Kong audit; method references on official statistics"]},
+    {"q": "Hong Kong occupational diseases surveillance silicosis mesothelioma statistics", "answered": ["OpenAlex", "Crossref"], "unanswered": ["DBLP (browser check)"], "key_hits": ["Lung cancer among workers compensated for silicosis in Hong Kong (JOEM 2000) DOI 10.1097/00043764-200009000-00002"]}
+  ],
+  "closest_works": [
+    {
+      "citation": "Shafique M, Rafiq M. An Overview of Construction Occupational Accidents in Hong Kong: A Recent Trend and Future Perspectives. Applied Sciences. 2019;9(10):2069.",
+      "doi": "10.3390/app9102069",
+      "role": "nearest_prior_study_fulltext_read",
+      "scope": "Hong Kong construction industry only, 2011-2017, Labour Department annual reports",
+      "sample": "25,182 occupational injuries and 140 fatalities (authors' Table 1-2)",
+      "methods": "descriptive rates per 100 workers and per 100,000 workers, one-way ANOVA across accident types",
+      "difference": "no audit of definitions, three fatality universes, denominator provenance, cross-edition revisions, all-industry tables or occupational disease table exclusions; 2011 injury numerator 3,188 differs from the 2011 construction industrial accident total 3,112 in the 2019 Labour Department edition and the two series are not reconciled"
+    },
+    {
+      "citation": "Chu CW. A study of the occupational safety and health in the construction industry in Hong Kong. PhD thesis, The University of Hong Kong, 1999.",
+      "doi": "10.5353/th_b3196581",
+      "role": "historical_thesis_metadata_only",
+      "difference": "pre-2015 construction OSH thesis; not a measurement audit of 2016-2025 official tables"
+    },
+    {
+      "citation": "Rowlinson S. Development of a roadmap for occupational health, safety and wellbeing in the Hong Kong construction industry: an institutional analysis. World Construction Symposium 2019.",
+      "doi": "10.31705/wcs.2019.28",
+      "role": "policy_commentary_abstract_only",
+      "difference": "argues the industrial accident rate has plateaued and fatality rate has been flat for over 15 years and points to under-reporting; uses institutional analysis, not table-by-table measurement audit"
+    },
+    {
+      "citation": "Zhang LC. Audit sampling as a quality standard for multisource official statistics. Spanish Journal of Statistics. 2023.",
+      "doi": "10.37830/sjs.2023.1.05",
+      "role": "methodological_reference",
+      "difference": "proposes audit sampling for multisource official statistics; no Hong Kong OSH application"
+    },
+    {
+      "citation": "Wiatrowski WJ. Examining the completeness of occupational injury and illness data: an update on current research. Monthly Labor Review. 2014.",
+      "doi": "10.21916/mlr.2014.24",
+      "role": "methodological_reference",
+      "difference": "US under-reporting filter model; no Hong Kong official series audit"
+    },
+    {
+      "citation": "Ueland O. The use of hospital based injury surveillance systems in determining missing reports on the official occupational accident registers. Journal of Occupational Accidents. 1990.",
+      "doi": "10.1016/0376-6349(90)90111-8",
+      "role": "methodological_reference",
+      "difference": "hospital-based capture of missing reports; no Hong Kong audit"
+    }
+  ],
+  "novelty_conclusion": "No peer-reviewed measurement audit of the Hong Kong Labour Department Occupational Safety and Health Statistics 2015-2025 was found in the six queries; closest work is a 2011-2017 construction-only descriptive study.",
+  "limitations": ["DBLP asked for a browser check and was not answered", "OpenAlex rate-limited one query", "Semantic Scholar was not queried", "CNKI, Scopus, Web of Science and Embase were not searched", "only Shafique & Rafiq 2019 full text was read; other closest works are metadata/abstract level"]
+}
